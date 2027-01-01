@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_bottom_rh",
+  "textures": {
+    "bottom": "mod_ilx:blocks/yt",
+    "top": "mod_ilx:blocks/trtg"
+  }
+}

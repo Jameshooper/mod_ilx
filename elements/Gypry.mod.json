@@ -1,0 +1,133 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": -18,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "popiiiyy.png",
+          "use1Xscale": false,
+          "name": "popiiiyy.png",
+          "x": 222,
+          "y": 71
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "color": {
+            "value": -16716033,
+            "falpha": 0.0
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 178,
+          "y": 69
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "erytreyh.png",
+          "use1Xscale": false,
+          "name": "erytreyh.png",
+          "x": 198,
+          "y": 70
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "popiiiyy.png",
+          "use1Xscale": false,
+          "name": "popiiiyy.png",
+          "x": 213,
+          "y": 79
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "popiiiyy.png",
+          "use1Xscale": false,
+          "name": "popiiiyy.png",
+          "x": 213,
+          "y": 62
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "etgrhyt.png",
+          "use1Xscale": false,
+          "name": "etgrhyt.png",
+          "x": 160,
+          "y": 69
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "z",
+          "onClick": {
+            "name": "Elektroniikkajutu"
+          },
+          "width": 30,
+          "height": 20,
+          "name": "z",
+          "x": 260,
+          "y": 69
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 1,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #1",
+          "x": 139,
+          "y": 68
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "color": {
+            "value": -8466185,
+            "falpha": 0.0
+          },
+          "id": 2,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #2",
+          "x": 239,
+          "y": 69
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

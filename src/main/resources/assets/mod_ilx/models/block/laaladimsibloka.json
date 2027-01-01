@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/rergre",
+    "up": "mod_ilx:blocks/rergre",
+    "north": "mod_ilx:blocks/rergre",
+    "east": "mod_ilx:blocks/rergre",
+    "south": "mod_ilx:blocks/rergre",
+    "west": "mod_ilx:blocks/rergre",
+    "particle": "mod_ilx:blocks/rergre"
+  }
+}

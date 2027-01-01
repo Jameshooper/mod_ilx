@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "1": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "2": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "3": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "5": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "7": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:hyhyliiniarmor_helmet",
+    "count": 1
+  }
+}

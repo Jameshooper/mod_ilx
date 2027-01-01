@@ -1,0 +1,48 @@
+{
+  "_fv": 28,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "stunball",
+    "customModelName": "Normal",
+    "name": "Stun Ball Ranged",
+    "specialInfo": [
+      "you shouldnt have this in ur inv"
+    ],
+    "creativeTab": {
+      "value": "No creative tab entry"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": ""
+    },
+    "shootConstantly": false,
+    "usageCount": 100,
+    "actionSound": {
+      "value": "CUSTOM:blast_procressing"
+    },
+    "hasGlow": false,
+    "animation": "block",
+    "enableMeleeDamage": true,
+    "damageVsEntity": 0.5,
+    "bulletPower": 1.0,
+    "bulletDamage": 1.0,
+    "bulletKnockback": 1,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "CUSTOM:StunBallRanged"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": "",
+    "onBulletHitsBlock": {
+      "name": "Stunbulledhits"
+    },
+    "onBulletHitsPlayer": {
+      "name": "StunBullethitsEntity"
+    },
+    "onBulletHitsEntity": {
+      "name": "StunBullethitsEntity"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cookie"
+    },
+    {
+      "item": "mod_ilx:ananas_wood_log"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "mod_ilx:vymyly"
+    },
+    {
+      "item": "mod_ilx:hokkaliini"
+    },
+    {
+      "item": "mod_ilx:unium"
+    },
+    {
+      "item": "mod_ilx:murkkkk"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:silmooni",
+    "count": 1
+  }
+}

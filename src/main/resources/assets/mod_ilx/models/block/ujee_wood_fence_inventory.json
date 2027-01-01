@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "mod_ilx:blocks/ujee_wood_planks",
+    "particle": "mod_ilx:blocks/ujee_wood_planks"
+  }
+}

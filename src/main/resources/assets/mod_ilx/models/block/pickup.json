@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/pickupblocktexture",
+    "up": "mod_ilx:blocks/pickupblocktexture",
+    "north": "mod_ilx:blocks/pickupblocktexture",
+    "east": "mod_ilx:blocks/pickupblocktexture",
+    "south": "mod_ilx:blocks/pickupblocktexture",
+    "west": "mod_ilx:blocks/pickupblocktexture",
+    "particle": "mod_ilx:blocks/pickupblocktexture"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "particle",
+  "definition": {
+    "texture": "aaaaaaaar.png",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 1.5,
+    "height": 1.5,
+    "scale": 6.3999999999999995,
+    "speedFactor": 1.0,
+    "gravity": 0.1,
+    "maxAge": 11,
+    "maxAgeDiff": 3,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "renderType": "TRANSLUCENT"
+  }
+}

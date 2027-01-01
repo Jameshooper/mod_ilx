@@ -1,0 +1,31 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "nakriumn_axe",
+    "customModelName": "Normal",
+    "name": "Nakriumn Axe",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "TOOLS"
+    },
+    "toolType": "Axe",
+    "harvestLevel": 39,
+    "efficiency": 1003.0,
+    "attackSpeed": 1.4000000000000001,
+    "enchantability": 123,
+    "damageVsEntity": 77.8,
+    "usageCount": 5002,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [
+      {
+        "value": "CUSTOM:Nakrium"
+      }
+    ],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

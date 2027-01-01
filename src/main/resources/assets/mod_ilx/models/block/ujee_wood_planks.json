@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "mod_ilx:blocks/ujee_wood_planks",
+    "particle": "mod_ilx:blocks/ujee_wood_planks"
+  }
+}

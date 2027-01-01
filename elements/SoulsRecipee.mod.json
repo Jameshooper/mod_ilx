@@ -1,0 +1,23 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "soulss",
+    "recipeShapeless": false,
+    "smithingInputStack": {
+      "value": "Blocks.SOUL_SAND"
+    },
+    "smithingInputAdditionStack": {
+      "value": "Items.GOLDEN_APPLE#1"
+    },
+    "smithingReturnStack": {
+      "value": "CUSTOM:WanderingSoulItem"
+    },
+    "name": "souls_recipee",
+    "namespace": "mod"
+  }
+}

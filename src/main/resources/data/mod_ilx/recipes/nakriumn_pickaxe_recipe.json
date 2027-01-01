@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 ",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:nakrium"
+    },
+    "1": {
+      "item": "mod_ilx:nakrium"
+    },
+    "2": {
+      "item": "mod_ilx:nakrium"
+    },
+    "4": {
+      "item": "minecraft:stick"
+    },
+    "7": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:nakriumn_pickaxe",
+    "count": 1
+  }
+}

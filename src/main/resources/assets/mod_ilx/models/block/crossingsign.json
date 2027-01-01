@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/safe_sign",
+  "textures": {
+    "all": "mod_ilx:blocks/safeplaceidk",
+    "particle": "mod_ilx:blocks/safeplaceidk",
+    "1": "mod_ilx:blocks/safeplaceidk"
+  }
+}

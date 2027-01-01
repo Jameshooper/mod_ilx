@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:bob"
+    },
+    "title": {
+      "translate": "advancements.bobanvance.title"
+    },
+    "description": {
+      "translate": "advancements.bobanvance.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bobanvance": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

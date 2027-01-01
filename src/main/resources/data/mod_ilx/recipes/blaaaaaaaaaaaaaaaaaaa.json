@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:glovadust"
+    },
+    "1": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "2": {
+      "item": "mod_ilx:glovadust"
+    },
+    "3": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "4": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "5": {
+      "item": "mod_ilx:blagaimnumingot"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:glowelektroniikka",
+    "count": 1
+  }
+}

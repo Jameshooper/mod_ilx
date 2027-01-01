@@ -1,0 +1,43 @@
+{
+  "_fv": 28,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "dgghhngbnhj",
+    "customModelName": "Normal",
+    "name": "Violetball",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "No creative tab entry"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": ""
+    },
+    "shootConstantly": false,
+    "usageCount": 100,
+    "actionSound": {
+      "value": "CUSTOM:baaaaaam"
+    },
+    "hasGlow": false,
+    "animation": "none",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 0.6,
+    "bulletDamage": 19.900000000000002,
+    "bulletKnockback": 64,
+    "bulletParticles": true,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": ""
+    },
+    "bulletModel": "Modelviolet_ball",
+    "customBulletModelTexture": "assdcccccccccccc.png",
+    "onBulletHitsEntity": {
+      "name": "VioletballBulletHitsLivingEntity"
+    },
+    "onBulletFlyingTick": {
+      "name": "VioletballWhileBulletFlyingTick2"
+    }
+  }
+}

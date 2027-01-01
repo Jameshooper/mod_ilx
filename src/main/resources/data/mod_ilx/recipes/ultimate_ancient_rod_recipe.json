@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "1": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "2": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "3": {
+      "item": "mod_ilx:ancient_dust"
+    },
+    "4": {
+      "item": "mod_ilx:ancient_rod"
+    },
+    "5": {
+      "item": "mod_ilx:ancient_dust"
+    },
+    "7": {
+      "item": "mod_ilx:ancient_stuff"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:ultimate_ancient_rod",
+    "count": 1
+  }
+}

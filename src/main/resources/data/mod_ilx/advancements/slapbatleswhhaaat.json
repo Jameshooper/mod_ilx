@@ -1,0 +1,29 @@
+{
+  "display": {
+    "background": "minecraft:textures/block/stone.png",
+    "icon": {
+      "item": "mod_ilx:kysk"
+    },
+    "title": {
+      "translate": "advancements.slapbatleswhhaaat.title"
+    },
+    "description": {
+      "translate": "advancements.slapbatleswhhaaat.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "slapbatleswhhaaat": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:slapbattlesdimension"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2
+  }
+}

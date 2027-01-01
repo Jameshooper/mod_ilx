@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/unoreveve",
+    "up": "mod_ilx:blocks/unoreveve",
+    "north": "mod_ilx:blocks/unoreveve",
+    "east": "mod_ilx:blocks/unoreveve",
+    "south": "mod_ilx:blocks/unoreveve",
+    "west": "mod_ilx:blocks/unoreveve",
+    "particle": "mod_ilx:blocks/unoreveve"
+  }
+}

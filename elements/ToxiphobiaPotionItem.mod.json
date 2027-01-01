@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "fear of poison",
+    "splashName": "Splash fear of poison",
+    "lingeringName": "Lingering fear of poison",
+    "arrowName": "Arrow of fear of poison",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Toxiphobia"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:lavao_block"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:lavao_dust",
+    "count": 9
+  }
+}

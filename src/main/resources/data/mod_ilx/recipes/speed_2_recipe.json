@@ -1,0 +1,30 @@
+{
+  "group": "cool",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "345",
+    "6  "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:lakala_block"
+    },
+    "3": {
+      "item": "mod_ilx:glowelektroniikka"
+    },
+    "4": {
+      "item": "mod_ilx:boost_1"
+    },
+    "5": {
+      "item": "mod_ilx:lakala_block"
+    },
+    "6": {
+      "item": "mod_ilx:lakala_block"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:boost_2",
+    "count": 1
+  }
+}

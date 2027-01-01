@@ -1,0 +1,42 @@
+{
+  "group": "haaheli",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:haaheli"
+    },
+    "1": {
+      "item": "mod_ilx:lohkiili"
+    },
+    "2": {
+      "item": "mod_ilx:haaheli"
+    },
+    "3": {
+      "item": "mod_ilx:lohkiili"
+    },
+    "4": {
+      "item": "minecraft:cobblestone"
+    },
+    "5": {
+      "item": "mod_ilx:lohkiili"
+    },
+    "6": {
+      "item": "mod_ilx:haaheli"
+    },
+    "7": {
+      "item": "mod_ilx:lohkiili"
+    },
+    "8": {
+      "item": "mod_ilx:haaheli"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:hyyheli",
+    "count": 4
+  }
+}

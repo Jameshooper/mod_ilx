@@ -1,0 +1,9 @@
+{
+  "group": "sandstone",
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "forge:sandstone"
+  },
+  "result": "mod_ilx:chiselled_sand_stone_mod_ilx"
+}

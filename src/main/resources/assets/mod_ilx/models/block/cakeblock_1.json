@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/kivakivaosa",
+    "up": "mod_ilx:blocks/kivakivaosa",
+    "north": "mod_ilx:blocks/cikkk",
+    "east": "mod_ilx:blocks/cikkk",
+    "south": "mod_ilx:blocks/cikkk",
+    "west": "mod_ilx:blocks/cikkk",
+    "particle": "mod_ilx:blocks/kivakivaosa"
+  }
+}

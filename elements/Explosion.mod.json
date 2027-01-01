@@ -1,0 +1,28 @@
+{
+  "_fv": 18,
+  "_type": "potion",
+  "definition": {
+    "name": "Explosion",
+    "effectName": "Explosion",
+    "icon": "fdggh.png",
+    "color": {
+      "value": -65536,
+      "falpha": 0.0
+    },
+    "isInstant": true,
+    "isBad": false,
+    "isBenefitical": false,
+    "registerPotionType": true,
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "onStarted": {
+      "name": "ExplosionPotionStartedapplied"
+    },
+    "onActiveTick": {
+      "name": "ExplosionPotionStartedapplied"
+    },
+    "onExpired": {
+      "name": "ExplosionPotionStartedapplied"
+    }
+  }
+}

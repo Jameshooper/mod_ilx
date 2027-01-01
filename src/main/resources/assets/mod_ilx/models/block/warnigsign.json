@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/warnig_sign",
+  "textures": {
+    "all": "mod_ilx:blocks/warnig_texture",
+    "particle": "mod_ilx:blocks/warnig_texture",
+    "0": "mod_ilx:blocks/stop_sign"
+  }
+}

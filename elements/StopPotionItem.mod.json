@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Stop",
+    "splashName": "Splash Stop",
+    "lingeringName": "Lingering Stop",
+    "arrowName": "Arrow of Stop",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Stop"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5",
+    "6 8"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:itym"
+    },
+    "1": {
+      "item": "mod_ilx:itym"
+    },
+    "2": {
+      "item": "mod_ilx:itym"
+    },
+    "3": {
+      "item": "mod_ilx:itym"
+    },
+    "5": {
+      "item": "mod_ilx:itym"
+    },
+    "6": {
+      "item": "mod_ilx:itym"
+    },
+    "8": {
+      "item": "mod_ilx:itym"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:itymarmor_leggings",
+    "count": 1
+  }
+}

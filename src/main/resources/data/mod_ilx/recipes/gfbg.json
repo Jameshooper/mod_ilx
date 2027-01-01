@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:itym"
+    },
+    "2": {
+      "item": "mod_ilx:itym"
+    },
+    "3": {
+      "item": "mod_ilx:itym"
+    },
+    "4": {
+      "item": "mod_ilx:itym"
+    },
+    "5": {
+      "item": "mod_ilx:itym"
+    },
+    "6": {
+      "item": "mod_ilx:itym"
+    },
+    "7": {
+      "item": "mod_ilx:itym"
+    },
+    "8": {
+      "item": "mod_ilx:itym"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:itymarmor_chestplate",
+    "count": 1
+  }
+}

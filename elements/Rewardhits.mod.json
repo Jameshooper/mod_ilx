@@ -1,0 +1,293 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 264,
+    "height": 170,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 297,
+          "y": 178
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "flash",
+          "onClick": {
+            "name": "Onhits1000"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "flash",
+          "x": 85,
+          "y": 95
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "1000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "1000",
+          "x": 141,
+          "y": 101
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "dice",
+          "onClick": {
+            "name": "Onhits250"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "dice",
+          "x": 88,
+          "y": 70
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "stun",
+          "onClick": {
+            "name": "Onhit1500"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "stun",
+          "x": 176,
+          "y": 44
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "magnet",
+          "onClick": {
+            "name": "Onhit50"
+          },
+          "width": 55,
+          "height": 20,
+          "name": "magnet",
+          "x": 85,
+          "y": 44
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "RNG",
+          "onClick": {
+            "name": "Onhit2000"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "RNG",
+          "x": 180,
+          "y": 70
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "1500",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "1500",
+          "x": 229,
+          "y": 49
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "2000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "2000",
+          "x": 230,
+          "y": 75
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "250",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "250",
+          "x": 143,
+          "y": 74
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "50",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "50",
+          "x": 146,
+          "y": 48
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "swapper",
+          "onClick": {
+            "name": "Onhit2500"
+          },
+          "width": 60,
+          "height": 20,
+          "name": "swapper",
+          "x": 170,
+          "y": 95
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "2500",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "2500",
+          "x": 232,
+          "y": 98
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": ">",
+          "onClick": {
+            "name": "Nextqui2"
+          },
+          "width": 30,
+          "height": 20,
+          "name": ">",
+          "x": 356,
+          "y": 101
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "slow",
+          "onClick": {
+            "name": "Onhit3000"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "slow",
+          "x": 260,
+          "y": 44
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "3000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "3000",
+          "x": 307,
+          "y": 46
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "stop",
+          "onClick": {
+            "name": "Onhit4000"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "stop",
+          "x": 262,
+          "y": 95
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "4000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "4000",
+          "x": 310,
+          "y": 100
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "up or down",
+          "onClick": {
+            "name": "Onhit3500"
+          },
+          "width": 65,
+          "height": 20,
+          "name": "up or down",
+          "x": 252,
+          "y": 71
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "3500",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "3500",
+          "x": 320,
+          "y": 75
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

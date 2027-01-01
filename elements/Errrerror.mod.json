@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "error",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Glowelektroniikka"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Loopblock"
+      },
+      {
+        "value": "CUSTOM:Error"
+      },
+      {
+        "value": "CUSTOM:Loopblock"
+      },
+      {
+        "value": "CUSTOM:Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7"
+      },
+      {
+        "value": "CUSTOM:Glowelektroniikka"
+      },
+      {
+        "value": "CUSTOM:Ccblock"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Rorrer"
+    },
+    "name": "errrerror",
+    "namespace": "mod"
+  }
+}

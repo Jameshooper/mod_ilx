@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:ananas_wood_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:ananas_wood_planks",
+    "count": 4
+  }
+}

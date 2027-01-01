@@ -1,0 +1,41 @@
+{
+  "_fv": 28,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "nononono.png",
+          "use1Xscale": false,
+          "name": "nononono.png",
+          "x": 363,
+          "y": 83
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "yeeeeeeeeeeeeeeeeeeeeee.png",
+          "use1Xscale": false,
+          "name": "yeeeeeeeeeeeeeeeeeeeeee.png",
+          "x": 363,
+          "y": 83
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "Slappayrand"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

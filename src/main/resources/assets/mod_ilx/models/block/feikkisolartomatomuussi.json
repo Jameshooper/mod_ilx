@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/feikki_solkku_muussiiiiii",
+  "textures": {
+    "all": "mod_ilx:blocks/solkkufeikki",
+    "particle": "mod_ilx:blocks/solkkufeikki",
+    "0": "mod_ilx:blocks/solkkufeikki"
+  }
+}

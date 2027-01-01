@@ -1,0 +1,30 @@
+{
+  "group": "slapthrow",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:bow"
+    },
+    "3": {
+      "item": "mod_ilx:rypsy"
+    },
+    "4": {
+      "item": "mod_ilx:glove"
+    },
+    "5": {
+      "item": "mod_ilx:rypsy"
+    },
+    "7": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:slapthrow",
+    "count": 1
+  }
+}

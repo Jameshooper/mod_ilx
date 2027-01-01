@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "2": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "3": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "4": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "5": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "6": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "7": {
+      "item": "minecraft:diamond"
+    },
+    "8": {
+      "item": "mod_ilx:hyhyliini"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:hyhyliiniarmor_chestplate",
+    "count": 1
+  }
+}

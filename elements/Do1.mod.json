@@ -1,0 +1,63 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 150,
+    "height": 97,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "text": "not enouch credits!",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "not enouch credits!",
+          "x": 160,
+          "y": 77
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "buy more credits",
+          "onClick": {
+            "name": "HOnKeyPressed"
+          },
+          "width": 105,
+          "height": 20,
+          "name": "buy more credits",
+          "x": 158,
+          "y": 114
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "    cancel    ",
+          "onClick": {
+            "name": "Back"
+          },
+          "width": 95,
+          "height": 20,
+          "name": "    cancel    ",
+          "x": 164,
+          "y": 139
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

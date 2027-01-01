@@ -1,0 +1,13 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:timsku_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:timsku_planks",
+    "count": 4
+  }
+}

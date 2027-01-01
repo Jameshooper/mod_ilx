@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "knock",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "Items.STICK"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Glovadust"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Theultimatecnockbackstick"
+    },
+    "name": "knock_back_stick_recipe",
+    "namespace": "mod"
+  }
+}

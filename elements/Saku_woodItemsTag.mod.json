@@ -1,0 +1,20 @@
+{
+  "_fv": 18,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:Saku_woodWood"
+      },
+      {
+        "value": "CUSTOM:Saku_woodLog"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "name": "saku_wood_log",
+    "namespace": "forge"
+  }
+}

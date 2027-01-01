@@ -1,0 +1,26 @@
+{
+  "group": "aaa",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "1": {
+      "tag": "minecraft:sand"
+    },
+    "2": {
+      "tag": "minecraft:sand"
+    },
+    "3": {
+      "item": "mod_ilx:wandering_soul_item"
+    }
+  },
+  "result": {
+    "item": "minecraft:soul_sand",
+    "count": 6
+  }
+}

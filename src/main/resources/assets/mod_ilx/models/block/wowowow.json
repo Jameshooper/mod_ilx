@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/omgpalo",
+    "up": "mod_ilx:blocks/omgpalo",
+    "north": "mod_ilx:blocks/omgpalo",
+    "east": "mod_ilx:blocks/omgpalo",
+    "south": "mod_ilx:blocks/omgpalo",
+    "west": "mod_ilx:blocks/omgpalo",
+    "particle": "mod_ilx:blocks/omgpalo"
+  }
+}

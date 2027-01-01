@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:pakly"
+    },
+    "title": {
+      "translate": "advancements.kills_250.title"
+    },
+    "description": {
+      "translate": "advancements.kills_250.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kills_250": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100
+  },
+  "parent": "mod_ilx:kills_100"
+}

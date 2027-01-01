@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/palapuu_leaves",
+    "up": "mod_ilx:blocks/palapuu_leaves",
+    "north": "mod_ilx:blocks/palapuu_leaves",
+    "east": "mod_ilx:blocks/palapuu_leaves",
+    "south": "mod_ilx:blocks/palapuu_leaves",
+    "west": "mod_ilx:blocks/palapuu_leaves",
+    "particle": "mod_ilx:blocks/palapuu_leaves"
+  }
+}

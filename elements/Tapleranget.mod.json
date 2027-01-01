@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "sadddd",
+    "customModelName": "Normal",
+    "name": "Tapleranget",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "No creative tab entry"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": ""
+    },
+    "shootConstantly": false,
+    "usageCount": 0,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "none",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 1.3,
+    "bulletDamage": 5.0,
+    "bulletKnockback": 30,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": ""
+    },
+    "bulletModel": "Modeltaple",
+    "customBulletModelTexture": "aple.png",
+    "onBulletHitsBlock": {
+      "name": "TableflipRightClickedInAir"
+    },
+    "onBulletHitsPlayer": {
+      "name": "TableflipRightClickedInAir"
+    },
+    "onBulletHitsEntity": {
+      "name": "TableflipRightClickedInAir"
+    }
+  }
+}

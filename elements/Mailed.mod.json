@@ -1,0 +1,65 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 255,
+    "height": 209,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "                                      ok                                       ",
+          "onClick": {
+            "name": "Close"
+          },
+          "width": 225,
+          "height": 20,
+          "name": "                                      ok                                       ",
+          "x": 99,
+          "y": 195
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "you got mailed",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "you got mailed",
+          "x": 175,
+          "y": 20
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "yellow_face_omg.png",
+          "use1Xscale": true,
+          "name": "yellow_face_omg.png",
+          "x": 124,
+          "y": 29
+        }
+      }
+    ],
+    "onOpen": {
+      "name": "MailedThisGUIIsOpened2"
+    },
+    "onClosed": {
+      "name": "MailedThisGUIIsClosed2"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

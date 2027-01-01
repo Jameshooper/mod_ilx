@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:ananas_wood_planks"
+    },
+    "1": {
+      "item": "mod_ilx:ananas_wood_planks"
+    },
+    "2": {
+      "item": "mod_ilx:ananas_wood_planks"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:ananas_wood_slab",
+    "count": 6
+  }
+}

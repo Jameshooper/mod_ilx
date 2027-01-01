@@ -1,0 +1,20 @@
+{
+  "_fv": 28,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Newgem",
+    "icon": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaalaaaa.png",
+    "color": {
+      "value": -5439233,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "onStarted": {
+      "name": "Neeeeeew3"
+    }
+  }
+}

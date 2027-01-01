@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:kylma_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:kylma_planks",
+    "count": 4
+  }
+}

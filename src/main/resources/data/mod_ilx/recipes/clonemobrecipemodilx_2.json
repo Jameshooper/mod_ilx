@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:ancient_stuff"
+    },
+    "1": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "2": {
+      "item": "mod_ilx:ancient_stuff"
+    },
+    "3": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "4": {
+      "item": "mod_ilx:clonerium"
+    },
+    "5": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "6": {
+      "item": "mod_ilx:magicalium"
+    },
+    "7": {
+      "item": "mod_ilx:vahai"
+    },
+    "8": {
+      "item": "mod_ilx:magicalium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:mobcloneritem",
+    "count": 1
+  }
+}

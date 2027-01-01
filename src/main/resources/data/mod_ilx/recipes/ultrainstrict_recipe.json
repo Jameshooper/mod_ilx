@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:magicalium"
+    },
+    "1": {
+      "item": "minecraft:dragon_egg"
+    },
+    "2": {
+      "item": "mod_ilx:magicalium"
+    },
+    "3": {
+      "item": "mod_ilx:almont_water_drink"
+    },
+    "4": {
+      "item": "mod_ilx:mikkikylmykkiliinimieksu"
+    },
+    "5": {
+      "item": "mod_ilx:almont_water_drink"
+    },
+    "7": {
+      "item": "mod_ilx:sillitikku"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:ultrainstict",
+    "count": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "CUSTOM:Kaupunki"
+      },
+      {
+        "value": "CUSTOM:Vaarametsa"
+      },
+      {
+        "value": "plains"
+      },
+      {
+        "value": "forest"
+      },
+      {
+        "value": "taiga"
+      },
+      {
+        "value": "CUSTOM:Ohiobiome"
+      }
+    ],
+    "worldGenType": "Normal world gen",
+    "mainFillerBlock": {
+      "value": "Blocks.GRASS"
+    },
+    "fluidBlock": {
+      "value": "Blocks.FLOWING_LAVA"
+    },
+    "canRespawnHere": false,
+    "hasFog": false,
+    "isDark": true,
+    "doesWaterVaporize": false,
+    "sleepResult": "BED_EXPLODES",
+    "hasSkyLight": true,
+    "imitateOverworldBehaviour": false,
+    "onPlayerEntersDimension": {
+      "name": "OhioPlayerEntersDimension"
+    },
+    "portalFrame": {
+      "value": "Blocks.STRUCTURE_BLOCK"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Kylmyjaa"
+    },
+    "portalLuminance": 0,
+    "portalSound": {
+      "value": "block.portal.ambient"
+    },
+    "igniterName": "best thing",
+    "igniterTab": {
+      "value": "CUSTOM:Hmmmmmmm"
+    },
+    "texture": "oho",
+    "portalTexture": "the_most_cursed_steve",
+    "enablePortal": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "title": {
+      "translate": "advancements.levy.title"
+    },
+    "description": {
+      "translate": "advancements.levy.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "levy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "mod_ilx:elektroniikka",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1,
+    "recipes": [
+      "mod_ilx:huia"
+    ]
+  },
+  "parent": "mod_ilx:fruitsan"
+}

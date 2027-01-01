@@ -1,0 +1,46 @@
+{
+  "_fv": 18,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:RUUTUNIIngot"
+      },
+      {
+        "value": "CUSTOM:Gtf"
+      },
+      {
+        "value": "CUSTOM:RUUTUNIIngot"
+      },
+      {
+        "value": "CUSTOM:Beemium"
+      },
+      {
+        "value": "CUSTOM:Haaheli"
+      },
+      {
+        "value": "CUSTOM:Beemium"
+      },
+      {
+        "value": "CUSTOM:Lola"
+      },
+      {
+        "value": "Items.BUCKET"
+      },
+      {
+        "value": "CUSTOM:Lola"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Lotso"
+    },
+    "name": "upailrecipe",
+    "namespace": "mod"
+  }
+}

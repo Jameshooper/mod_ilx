@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "1",
+    "2"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:rorrer"
+    },
+    "1": {
+      "item": "mod_ilx:rorrer"
+    },
+    "2": {
+      "item": "mod_ilx:sillitikku"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:erro_rtool",
+    "count": 1
+  }
+}

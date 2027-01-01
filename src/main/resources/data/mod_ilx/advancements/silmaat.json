@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:silmavine"
+    },
+    "title": {
+      "translate": "advancements.silmaat.title"
+    },
+    "description": {
+      "translate": "advancements.silmaat.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "silmaat": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "mod_ilx:silmabiome"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2
+  },
+  "parent": "mod_ilx:fruitsan"
+}

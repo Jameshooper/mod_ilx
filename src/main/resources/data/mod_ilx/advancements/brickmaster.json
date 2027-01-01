@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:leego"
+    },
+    "title": {
+      "translate": "advancements.brickmaster.title"
+    },
+    "description": {
+      "translate": "advancements.brickmaster.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "brickmaster": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

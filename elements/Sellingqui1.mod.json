@@ -1,0 +1,279 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 212,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 132,
+          "y": 42
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 1,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #1",
+          "x": 132,
+          "y": 61
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 2,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #2",
+          "x": 132,
+          "y": 80
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 3,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #3",
+          "x": 132,
+          "y": 99
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 4,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #4",
+          "x": 171,
+          "y": 42
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 5,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #5",
+          "x": 171,
+          "y": 61
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 6,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #6",
+          "x": 171,
+          "y": 80
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 7,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #7",
+          "x": 171,
+          "y": 99
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "erytreyh.png",
+          "use1Xscale": false,
+          "name": "erytreyh.png",
+          "x": 152,
+          "y": 43
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "erytreyh.png",
+          "use1Xscale": false,
+          "name": "erytreyh.png",
+          "x": 152,
+          "y": 63
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "erytreyh.png",
+          "use1Xscale": false,
+          "name": "erytreyh.png",
+          "x": 152,
+          "y": 81
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "erytreyh.png",
+          "use1Xscale": false,
+          "name": "erytreyh.png",
+          "x": 152,
+          "y": 100
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fdgth.png",
+          "use1Xscale": false,
+          "name": "fdgth.png",
+          "x": 112,
+          "y": 61
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "50 000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "50 000",
+          "x": 191,
+          "y": 65
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fhgfh.png",
+          "use1Xscale": false,
+          "name": "fhgfh.png",
+          "x": 112,
+          "y": 42
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "1 000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "1 000",
+          "x": 191,
+          "y": 45
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fghfghg.png",
+          "use1Xscale": false,
+          "name": "fghfghg.png",
+          "x": 112,
+          "y": 80
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "100",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "100",
+          "x": 191,
+          "y": 83
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "retret.png",
+          "use1Xscale": false,
+          "name": "retret.png",
+          "x": 112,
+          "y": 100
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "110",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "110",
+          "x": 210,
+          "y": 102
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 8,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #8",
+          "x": 191,
+          "y": 99
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "sell",
+          "onClick": {
+            "name": "Sellingjutuuuuuu"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "sell",
+          "x": 234,
+          "y": 69
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

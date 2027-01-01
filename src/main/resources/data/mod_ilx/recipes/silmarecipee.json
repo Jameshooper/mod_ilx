@@ -1,0 +1,30 @@
+{
+  "group": "silm",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:silmas_planks"
+    },
+    "3": {
+      "item": "mod_ilx:silmi"
+    },
+    "4": {
+      "item": "mod_ilx:silmablock"
+    },
+    "5": {
+      "item": "mod_ilx:silmi"
+    },
+    "7": {
+      "item": "mod_ilx:silmas_planks"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:silmavaate",
+    "count": 1
+  }
+}

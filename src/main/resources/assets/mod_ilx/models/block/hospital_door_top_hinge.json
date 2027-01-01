@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_top_rh",
+  "textures": {
+    "bottom": "mod_ilx:blocks/hosdoorbottom",
+    "top": "mod_ilx:blocks/hosdoorup"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 6,
+  "cookingtime": 150,
+  "ingredient": {
+    "item": "mod_ilx:blagaimnum"
+  },
+  "result": {
+    "item": "mod_ilx:blagaimnumingot"
+  }
+}

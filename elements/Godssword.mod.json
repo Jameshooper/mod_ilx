@@ -1,0 +1,36 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "sddss",
+    "customModelName": "Normal",
+    "name": "Godssword",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 28,
+    "efficiency": 4.0,
+    "attackSpeed": 2.9,
+    "enchantability": 2,
+    "damageVsEntity": 9.0,
+    "usageCount": 300,
+    "blocksAffected": [],
+    "hasGlow": true,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "Timestoop"
+    },
+    "onEntityHitWith": {
+      "name": "GodsswordLivingEntityIsHitWithTool"
+    },
+    "onItemInUseTick": {
+      "name": "GodsswordToolInHandTick"
+    }
+  }
+}

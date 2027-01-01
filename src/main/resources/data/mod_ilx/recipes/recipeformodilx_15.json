@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "1": {
+      "item": "mod_ilx:elektrikkiyr"
+    },
+    "2": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "3": {
+      "item": "minecraft:paper"
+    },
+    "4": {
+      "item": "mod_ilx:reversium"
+    },
+    "5": {
+      "item": "minecraft:paper"
+    },
+    "6": {
+      "item": "mod_ilx:hyhyliini"
+    },
+    "7": {
+      "item": "mod_ilx:elektrikkiyr"
+    },
+    "8": {
+      "item": "mod_ilx:unobtainium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:uno_reverse",
+    "count": 1
+  }
+}

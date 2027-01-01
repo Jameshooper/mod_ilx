@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Legendaryeffect",
+    "splashName": "Splash Legendaryeffect",
+    "lingeringName": "Lingering Legendaryeffect",
+    "arrowName": "Arrow of Legendaryeffect",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Legendaryeffect"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

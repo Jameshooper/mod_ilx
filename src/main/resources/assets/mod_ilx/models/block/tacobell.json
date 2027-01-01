@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/tacobell",
+  "textures": {
+    "all": "mod_ilx:blocks/tacobell",
+    "particle": "mod_ilx:blocks/tacobell",
+    "0": "mod_ilx:blocks/tacobell"
+  }
+}

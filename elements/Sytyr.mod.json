@@ -1,0 +1,70 @@
+{
+  "_fv": 28,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": true,
+    "textureHelmet": "uilu_head",
+    "enableBody": true,
+    "textureBody": "uilu_body",
+    "enableLeggings": true,
+    "textureLeggings": "uilu_leggings",
+    "enableBoots": true,
+    "textureBoots": "uilu_boots",
+    "onHelmetTick": {
+      "name": "SytyrHelmetTickEvent"
+    },
+    "onBodyTick": {
+      "name": "SytyrBodyTickEvent"
+    },
+    "onLeggingsTick": {
+      "name": "SytyrLeggingsTickEvent"
+    },
+    "onBootsTick": {
+      "name": "SytyrBootsTickEvent"
+    },
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "armorTextureFile": "uilu",
+    "helmetName": "Sytyr Helmet",
+    "bodyName": "Sytyr Body",
+    "leggingsName": "Sytyr Leggings",
+    "bootsName": "Sytyr Boots",
+    "helmetSpecialInfo": [],
+    "bodySpecialInfo": [],
+    "leggingsSpecialInfo": [],
+    "bootsSpecialInfo": [],
+    "helmetModelName": "Default",
+    "helmetModelPart": "Helmet",
+    "helmetModelTexture": "From armor",
+    "bodyModelName": "Default",
+    "bodyModelPart": "Body",
+    "armsModelPartL": "Arms L",
+    "armsModelPartR": "Arms R",
+    "bodyModelTexture": "From armor",
+    "leggingsModelName": "Default",
+    "leggingsModelPartL": "Leggings L",
+    "leggingsModelPartR": "Leggings R",
+    "leggingsModelTexture": "From armor",
+    "bootsModelName": "Default",
+    "bootsModelPartL": "Boots L",
+    "bootsModelPartR": "Boots R",
+    "bootsModelTexture": "From armor",
+    "helmetImmuneToFire": false,
+    "bodyImmuneToFire": false,
+    "leggingsImmuneToFire": false,
+    "bootsImmuneToFire": false,
+    "maxDamage": 300,
+    "damageValueHelmet": 12,
+    "damageValueBody": 15,
+    "damageValueLeggings": 14,
+    "damageValueBoots": 12,
+    "enchantability": 25,
+    "toughness": 7.0,
+    "knockbackResistance": 0.1,
+    "equipSound": {
+      "value": "item.armor.equip_diamond"
+    },
+    "repairItems": []
+  }
+}

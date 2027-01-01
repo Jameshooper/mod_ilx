@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Nosaku",
+    "splashName": "Splash Nosaku",
+    "lingeringName": "Lingering Nosaku",
+    "arrowName": "Arrow of Nosaku",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Nosaku"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

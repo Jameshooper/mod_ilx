@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/iiiiiiiiiiiiiiiiiiiiiiiisojutu",
+  "textures": {
+    "all": "mod_ilx:blocks/tttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+    "particle": "mod_ilx:blocks/tttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+    "0": "mod_ilx:blocks/tttttttttttttttttttttttttttttttttttttttttttttttttttttttt"
+  }
+}

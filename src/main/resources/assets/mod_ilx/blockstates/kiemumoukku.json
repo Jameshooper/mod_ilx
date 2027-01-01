@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/kiemumoukku"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/kiemumoukku",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/kiemumoukku",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/kiemumoukku",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "mod_ilx:block/kiemumoukku",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "mod_ilx:block/kiemumoukku",
+      "x": 90
+    }
+  }
+}

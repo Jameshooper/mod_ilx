@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:susblock"
+    },
+    {
+      "item": "mod_ilx:ananas"
+    },
+    {
+      "item": "mod_ilx:sussy"
+    },
+    {
+      "item": "mod_ilx:box"
+    },
+    {
+      "item": "mod_ilx:pettilietti"
+    },
+    {
+      "item": "mod_ilx:nakriumarmor_armor_chestplate"
+    },
+    {
+      "item": "mod_ilx:raha_500000"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:godssword",
+    "count": 1
+  }
+}

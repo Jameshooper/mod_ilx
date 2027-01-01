@@ -1,0 +1,27 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "khj",
+    "customModelName": "Normal",
+    "name": "Nopeehakku",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Pickaxe",
+    "harvestLevel": 9,
+    "efficiency": 85.5,
+    "attackSpeed": 7.5,
+    "enchantability": 2,
+    "damageVsEntity": 4.0,
+    "usageCount": 35,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

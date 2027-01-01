@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "mod_ilx:blocks/awdff",
+    "particle": "mod_ilx:blocks/awdff"
+  }
+}

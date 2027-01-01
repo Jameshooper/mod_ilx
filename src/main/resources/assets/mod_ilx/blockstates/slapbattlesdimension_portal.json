@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "mod_ilx:block/slapbattlesdimension_portal_ew"
+    },
+    "axis=x": {
+      "model": "mod_ilx:block/slapbattlesdimension_portal_ns"
+    }
+  }
+}

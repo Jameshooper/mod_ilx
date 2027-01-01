@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "craftingtable",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Rainbowwood"
+      },
+      {
+        "value": "CUSTOM:Rainbowwood"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Rainbowwood"
+      },
+      {
+        "value": "CUSTOM:Rainbowwood"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "Blocks.CRAFTING_TABLE"
+    },
+    "name": "table_with_rainbow_wood",
+    "namespace": "mod"
+  }
+}

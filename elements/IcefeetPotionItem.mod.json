@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "frozen feet",
+    "splashName": "Splash frozen feet",
+    "lingeringName": "Lingering frozen feet",
+    "arrowName": "Arrow of frozen feet",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Icefeet"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

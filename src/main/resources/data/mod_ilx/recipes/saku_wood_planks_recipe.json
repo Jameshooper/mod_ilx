@@ -1,0 +1,13 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:saku_wood_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:saku_wood_planks",
+    "count": 4
+  }
+}

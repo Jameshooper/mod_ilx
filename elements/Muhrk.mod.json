@@ -1,0 +1,41 @@
+{
+  "_fv": 28,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "oipahdus_6_1_1.png",
+          "use1Xscale": false,
+          "name": "oipahdus_6_1_1.png",
+          "x": -35,
+          "y": -100
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "oipahdus_6_1_1.png",
+          "use1Xscale": false,
+          "name": "oipahdus_6_1_1.png",
+          "x": 349,
+          "y": -91
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "Tikckupdateidk"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

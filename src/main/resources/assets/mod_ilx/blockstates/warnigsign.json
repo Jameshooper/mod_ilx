@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/warnigsign"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/warnigsign",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/warnigsign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/warnigsign",
+      "y": 270
+    }
+  }
+}

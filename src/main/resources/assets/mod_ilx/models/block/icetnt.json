@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/bvjghjgh",
+    "up": "mod_ilx:blocks/fghgfhgh",
+    "north": "mod_ilx:blocks/estrte",
+    "east": "mod_ilx:blocks/estrte",
+    "south": "mod_ilx:blocks/estrte",
+    "west": "mod_ilx:blocks/estrte",
+    "particle": "mod_ilx:blocks/bvjghjgh"
+  }
+}

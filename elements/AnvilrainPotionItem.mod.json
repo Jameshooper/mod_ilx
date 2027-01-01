@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Anvilrain",
+    "splashName": "Splash Anvilrain",
+    "lingeringName": "Lingering Anvilrain",
+    "arrowName": "Arrow of Anvilrain",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Anvilrain"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

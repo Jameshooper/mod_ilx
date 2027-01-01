@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/metal_pipe",
+  "textures": {
+    "all": "mod_ilx:blocks/metallll",
+    "particle": "mod_ilx:blocks/metallll",
+    "missing": "mod_ilx:blocks/metallll"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 298,
+    "height": 193,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "spawn_zombie",
+          "onClick": {
+            "name": "Modmenu1zombie"
+          },
+          "width": 85,
+          "height": 20,
+          "name": "spawn_zombie",
+          "x": 90,
+          "y": 29
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "night",
+          "onClick": {
+            "name": "Nighht"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "night",
+          "x": 83,
+          "y": 75
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "give structure_block",
+          "onClick": {
+            "name": "Givestrbkck"
+          },
+          "width": 125,
+          "height": 20,
+          "name": "give structure_block",
+          "x": 76,
+          "y": 52
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "mod_code             ",
+          "width": 120,
+          "height": 20,
+          "name": "imput_mod_code",
+          "x": 120,
+          "y": 191
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "woah",
+          "onClick": {
+            "name": "WoahRightClickedInAir"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "woah",
+          "x": 69,
+          "y": 100
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "creative_mode",
+          "onClick": {
+            "name": "Creativeyr"
+          },
+          "width": 90,
+          "height": 20,
+          "name": "creative_mode",
+          "x": 85,
+          "y": 122
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "survival_mode",
+          "onClick": {
+            "name": "Survivoryr"
+          },
+          "width": 90,
+          "height": 20,
+          "name": "survival_mode",
+          "x": 84,
+          "y": 145
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "kuula_p�iv�",
+          "onClick": {
+            "name": "Oivoieitaas"
+          },
+          "width": 80,
+          "height": 20,
+          "name": "kuula_p�iv�",
+          "x": 241,
+          "y": 29
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "day",
+          "onClick": {
+            "name": "Dday"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "day",
+          "x": 137,
+          "y": 75
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "keep_inventory on",
+          "onClick": {
+            "name": "Keepingyes"
+          },
+          "width": 95,
+          "height": 20,
+          "name": "keep_inventory on",
+          "x": 210,
+          "y": 52
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "more...",
+          "width": 60,
+          "height": 20,
+          "name": "more...",
+          "x": 295,
+          "y": 189
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "off",
+          "onClick": {
+            "name": "Keepnot"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "off",
+          "x": 309,
+          "y": 52
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "back",
+          "onClick": {
+            "name": "Ohback"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "back",
+          "x": 71,
+          "y": 192
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "bad_effects off",
+          "onClick": {
+            "name": "Nobadeff"
+          },
+          "width": 100,
+          "height": 20,
+          "name": "bad_effects off",
+          "x": 228,
+          "y": 76
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "kill_all",
+          "onClick": {
+            "name": "XRightClickedInAir"
+          },
+          "width": 65,
+          "height": 20,
+          "name": "kill_all",
+          "x": 216,
+          "y": 99
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "players only",
+          "onClick": {
+            "name": "Killalllol"
+          },
+          "width": 60,
+          "height": 20,
+          "name": "players only",
+          "x": 284,
+          "y": 99
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "fix killstreak music",
+          "onClick": {
+            "name": "Fixkillstreak"
+          },
+          "width": 130,
+          "height": 20,
+          "name": "fix killstreak music",
+          "x": 216,
+          "y": 122
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "spawn random entity",
+          "onClick": {
+            "name": "Spawnrandomentity"
+          },
+          "width": 120,
+          "height": 20,
+          "name": "spawn random entity",
+          "x": 225,
+          "y": 145
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "no cooldown",
+          "onClick": {
+            "name": "Nocooldown"
+          },
+          "width": 80,
+          "height": 20,
+          "name": "no cooldown",
+          "x": 68,
+          "y": 167
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "+100 hits",
+          "onClick": {
+            "name": "Plus100"
+          },
+          "width": 70,
+          "height": 20,
+          "name": "+100 hits",
+          "x": 185,
+          "y": 167
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "+50 kills",
+          "onClick": {
+            "name": "Plus50"
+          },
+          "width": 70,
+          "height": 20,
+          "name": "+50 kills",
+          "x": 264,
+          "y": 167
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:nocooldownn>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<VAR:nocooldownn>",
+          "x": 152,
+          "y": 172
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:joul>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<VAR:joul>",
+          "x": 368,
+          "y": 37
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "joulu:",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "joulu:",
+          "x": 369,
+          "y": 27
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "This block is located at <x> <y> and <z>.",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "This block is located at <x> <y> and <z>.",
+          "x": 1,
+          "y": 222
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "spawn",
+          "onClick": {
+            "name": "Tothespawn"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "spawn",
+          "x": 158,
+          "y": 98
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "tp to",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "tp to",
+          "x": 130,
+          "y": 102
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": ">",
+          "onClick": {
+            "name": "Modnext"
+          },
+          "width": 30,
+          "height": 20,
+          "name": ">",
+          "x": 374,
+          "y": 105
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "set",
+          "onClick": {
+            "name": "Setmodcode"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "set",
+          "x": 247,
+          "y": 190
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

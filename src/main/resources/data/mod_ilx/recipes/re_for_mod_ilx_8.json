@@ -1,0 +1,24 @@
+{
+  "group": "uiii",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "1",
+    "2"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:sakunium"
+    },
+    "1": {
+      "item": "mod_ilx:healingblock"
+    },
+    "2": {
+      "item": "mod_ilx:sakunium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:uiiiiinium",
+    "count": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/jarkyttynyt",
+    "up": "mod_ilx:blocks/jarkyttynyt",
+    "north": "mod_ilx:blocks/jarkyttynyt",
+    "east": "mod_ilx:blocks/jarkyttynyt",
+    "south": "mod_ilx:blocks/jarkyttynyt",
+    "west": "mod_ilx:blocks/jarkyttynyt",
+    "particle": "mod_ilx:blocks/jarkyttynyt"
+  }
+}

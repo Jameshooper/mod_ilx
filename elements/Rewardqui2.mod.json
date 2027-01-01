@@ -1,0 +1,64 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 264,
+    "height": 170,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 297,
+          "y": 178
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "gydiis",
+          "onClick": {
+            "name": "Badge10"
+          },
+          "width": 55,
+          "height": 20,
+          "name": "gydiis",
+          "x": 95,
+          "y": 44
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "effect remix",
+          "onClick": {
+            "name": "Badge11"
+          },
+          "width": 85,
+          "height": 20,
+          "name": "effect remix",
+          "x": 94,
+          "y": 67
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

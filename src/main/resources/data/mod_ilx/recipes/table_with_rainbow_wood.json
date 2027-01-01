@@ -1,0 +1,22 @@
+{
+  "group": "craftingtable",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:rainbowwood"
+    },
+    {
+      "item": "mod_ilx:rainbowwood"
+    },
+    {
+      "item": "mod_ilx:rainbowwood"
+    },
+    {
+      "item": "mod_ilx:rainbowwood"
+    }
+  ],
+  "result": {
+    "item": "minecraft:crafting_table",
+    "count": 1
+  }
+}

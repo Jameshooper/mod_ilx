@@ -1,0 +1,31 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "dfref",
+    "customModelName": "Normal",
+    "name": "Allaluul",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Special",
+    "harvestLevel": 100,
+    "efficiency": 8.0,
+    "attackSpeed": 1.0,
+    "enchantability": 0,
+    "damageVsEntity": 4.0,
+    "usageCount": 100,
+    "blocksAffected": [
+      {
+        "value": "CUSTOM:LakalaOre"
+      }
+    ],
+    "hasGlow": true,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

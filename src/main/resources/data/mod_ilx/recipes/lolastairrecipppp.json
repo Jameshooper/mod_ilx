@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:lola"
+    },
+    "3": {
+      "item": "mod_ilx:lola"
+    },
+    "4": {
+      "item": "mod_ilx:lola"
+    },
+    "6": {
+      "item": "mod_ilx:lola"
+    },
+    "7": {
+      "item": "mod_ilx:lola"
+    },
+    "8": {
+      "item": "mod_ilx:lola"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:lolastairs",
+    "count": 6
+  }
+}

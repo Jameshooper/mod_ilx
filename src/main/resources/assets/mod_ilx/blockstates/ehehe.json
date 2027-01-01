@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/ehehe"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/ehehe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/ehehe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/ehehe",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "mod_ilx:block/ehehe",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "mod_ilx:block/ehehe",
+      "x": 90
+    }
+  }
+}

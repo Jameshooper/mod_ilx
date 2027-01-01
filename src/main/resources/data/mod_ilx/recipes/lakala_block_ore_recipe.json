@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:lakala_block"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:lakala",
+    "count": 9
+  }
+}

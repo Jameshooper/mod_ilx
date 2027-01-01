@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:sakunium"
+    },
+    "1": {
+      "item": "mod_ilx:sakunium"
+    },
+    "2": {
+      "item": "mod_ilx:sakunium"
+    },
+    "3": {
+      "item": "mod_ilx:sakunium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:digitalblock",
+    "count": 1
+  }
+}

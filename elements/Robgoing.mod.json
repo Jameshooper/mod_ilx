@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "particle",
+  "definition": {
+    "texture": "robb.png",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 2.5,
+    "height": 2.5,
+    "scale": 6.0,
+    "speedFactor": 0.0,
+    "gravity": -0.2,
+    "maxAge": 888,
+    "maxAgeDiff": 888,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": true,
+    "renderType": "LIT"
+  }
+}

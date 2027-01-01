@@ -1,0 +1,23 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "goofymasteryy",
+    "recipeShapeless": false,
+    "smithingInputStack": {
+      "value": "CUSTOM:Goofysword"
+    },
+    "smithingInputAdditionStack": {
+      "value": "CUSTOM:TheMastery"
+    },
+    "smithingReturnStack": {
+      "value": "CUSTOM:Goofymastery"
+    },
+    "name": "goofymasterycraft",
+    "namespace": "mod"
+  }
+}

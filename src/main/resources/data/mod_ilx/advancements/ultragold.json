@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:goldentool"
+    },
+    "title": {
+      "translate": "advancements.ultragold.title"
+    },
+    "description": {
+      "translate": "advancements.ultragold.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ultragold": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

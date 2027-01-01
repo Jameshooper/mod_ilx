@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/kiemuraaaaa",
+  "textures": {
+    "all": "mod_ilx:blocks/kiemur",
+    "particle": "mod_ilx:blocks/kiemur",
+    "0": "mod_ilx:blocks/kiemur"
+  }
+}

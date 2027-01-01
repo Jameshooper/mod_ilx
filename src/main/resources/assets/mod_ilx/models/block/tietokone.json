@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/tietsikka",
+  "textures": {
+    "all": "mod_ilx:blocks/tietokone",
+    "particle": "mod_ilx:blocks/tietokone",
+    "0": "mod_ilx:blocks/tietokone"
+  }
+}

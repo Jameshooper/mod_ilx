@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Saulaisuus",
+    "splashName": "Splash Saulaisuus",
+    "lingeringName": "Lingering Saulaisuus",
+    "arrowName": "Arrow of Saulaisuus",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Saulaisuus"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

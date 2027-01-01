@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:prupruttelu"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:pruprupikseli",
+    "count": 30
+  }
+}

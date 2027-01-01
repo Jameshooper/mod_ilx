@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 6,
+    "group": "lanarecipe",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Elektroniikka"
+      },
+      {
+        "value": "CUSTOM:Raha100"
+      },
+      {
+        "value": "CUSTOM:Elektroniikka"
+      },
+      {
+        "value": "CUSTOM:Raha100"
+      },
+      {
+        "value": "CUSTOM:Lana"
+      },
+      {
+        "value": "CUSTOM:Raha100"
+      },
+      {
+        "value": "CUSTOM:Elektroniikka"
+      },
+      {
+        "value": "CUSTOM:Raha100"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Lanayper"
+    },
+    "name": "oonka",
+    "namespace": "mod"
+  }
+}

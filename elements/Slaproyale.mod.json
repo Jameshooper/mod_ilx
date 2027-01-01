@@ -1,0 +1,48 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "CUSTOM:Slaproyalebiome"
+      }
+    ],
+    "worldGenType": "End like gen",
+    "mainFillerBlock": {
+      "value": "Blocks.AIR"
+    },
+    "fluidBlock": {
+      "value": "Blocks.AIR"
+    },
+    "canRespawnHere": false,
+    "hasFog": false,
+    "isDark": false,
+    "doesWaterVaporize": false,
+    "sleepResult": "DENY",
+    "hasSkyLight": false,
+    "imitateOverworldBehaviour": false,
+    "onPlayerEntersDimension": {
+      "name": "SlaproyalePlayerEntersDimension"
+    },
+    "onPlayerLeavesDimension": {
+      "name": "SlaproyalePlayerLeavesDimension"
+    },
+    "portalFrame": {
+      "value": "Blocks.IRON_BLOCK"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Redrage"
+    },
+    "portalLuminance": 0,
+    "portalSound": {
+      "value": "block.portal.ambient"
+    },
+    "igniterName": "Slaproyale Portal Igniter",
+    "igniterTab": {
+      "value": "CUSTOM:Hmmmmmmm"
+    },
+    "texture": "mmmmmail",
+    "portalTexture": "oioiiiiiiiiiii",
+    "enablePortal": true
+  }
+}

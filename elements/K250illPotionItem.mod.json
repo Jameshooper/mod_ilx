@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "K 2 5 0ill",
+    "splashName": "Splash K 2 5 0ill",
+    "lingeringName": "Lingering K 2 5 0ill",
+    "arrowName": "Arrow of K 2 5 0ill",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:K250ill"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:lanayper"
+    },
+    "1": {
+      "item": "mod_ilx:lanayper"
+    },
+    "2": {
+      "item": "mod_ilx:lanayper"
+    },
+    "3": {
+      "item": "mod_ilx:lanayper"
+    },
+    "5": {
+      "item": "mod_ilx:lanayper"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:sytyr_helmet",
+    "count": 1
+  }
+}

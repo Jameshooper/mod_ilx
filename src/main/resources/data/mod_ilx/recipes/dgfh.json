@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 1,
+  "cookingtime": 500,
+  "ingredient": {
+    "item": "mod_ilx:blagaimnum"
+  },
+  "result": {
+    "item": "mod_ilx:blagaimnumingot"
+  }
+}

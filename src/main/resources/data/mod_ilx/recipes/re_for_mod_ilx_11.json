@@ -1,0 +1,30 @@
+{
+  "group": "ability",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:slow"
+    },
+    "3": {
+      "item": "mod_ilx:confusion"
+    },
+    "4": {
+      "item": "minecraft:diamond_sword"
+    },
+    "5": {
+      "item": "mod_ilx:goldentool"
+    },
+    "7": {
+      "item": "minecraft:netherite_sword"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:abilitytool",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:palapuu_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:palapuu_planks",
+    "count": 4
+  }
+}

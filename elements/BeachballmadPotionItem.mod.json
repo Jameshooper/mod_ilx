@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Beachballmad",
+    "splashName": "Splash Beachballmad",
+    "lingeringName": "Lingering Beachballmad",
+    "arrowName": "Arrow of Beachballmad",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Beachballmad"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

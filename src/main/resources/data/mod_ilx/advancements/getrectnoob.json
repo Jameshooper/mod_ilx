@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:erro_rtool"
+    },
+    "title": {
+      "translate": "advancements.getrectnoob.title"
+    },
+    "description": {
+      "translate": "advancements.getrectnoob.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "getrectnoob": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

@@ -1,0 +1,30 @@
+{
+  "group": "paine",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:blockyblock"
+    },
+    "3": {
+      "item": "mod_ilx:ultrasugar"
+    },
+    "4": {
+      "item": "mod_ilx:cottonitem"
+    },
+    "5": {
+      "item": "mod_ilx:ultrasugar"
+    },
+    "7": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:paineonstick",
+    "count": 1
+  }
+}

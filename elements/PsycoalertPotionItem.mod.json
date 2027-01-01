@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Psycoalert",
+    "splashName": "Splash Psycoalert",
+    "lingeringName": "Lingering Psycoalert",
+    "arrowName": "Arrow of Psycoalert",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Psycoalert"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

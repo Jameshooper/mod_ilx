@@ -1,0 +1,49 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "CUSTOM:Inf"
+      },
+      {
+        "value": "CUSTOM:Bloodbiome"
+      }
+    ],
+    "worldGenType": "End like gen",
+    "mainFillerBlock": {
+      "value": "CUSTOM:Rediili"
+    },
+    "fluidBlock": {
+      "value": "Blocks.FLOWING_WATER"
+    },
+    "airColor": {
+      "value": -65536,
+      "falpha": 0.0
+    },
+    "canRespawnHere": false,
+    "hasFog": false,
+    "isDark": false,
+    "doesWaterVaporize": false,
+    "sleepResult": "BED_EXPLODES",
+    "hasSkyLight": false,
+    "imitateOverworldBehaviour": false,
+    "portalFrame": {
+      "value": "CUSTOM:Plodayre"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Blof"
+    },
+    "portalLuminance": 3,
+    "portalSound": {
+      "value": "block.portal.ambient"
+    },
+    "igniterName": "Infinity Portal Igniter",
+    "igniterTab": {
+      "value": "CUSTOM:Ilx"
+    },
+    "texture": "hgkj",
+    "portalTexture": "bkjb",
+    "enablePortal": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Goldenpotion",
+    "splashName": "Splash Goldenpotion",
+    "lingeringName": "Lingering Goldenpotion",
+    "arrowName": "Arrow of Goldenpotion",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Goldenpotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "mod_ilx:blocks/ujee_wood_planks",
+    "top": "mod_ilx:blocks/ujee_wood_planks",
+    "side": "mod_ilx:blocks/ujee_wood_planks"
+  }
+}

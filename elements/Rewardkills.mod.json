@@ -1,0 +1,184 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 286,
+    "height": 204,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 297,
+          "y": 178
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "larry",
+          "onClick": {
+            "name": "Onkills1000"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "larry",
+          "x": 274,
+          "y": 93
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "1000",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "1000",
+          "x": 328,
+          "y": 98
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "reward kills",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "reward kills",
+          "x": 182,
+          "y": 21
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "reaper",
+          "onClick": {
+            "name": "Onkills100"
+          },
+          "width": 55,
+          "height": 20,
+          "name": "reaper",
+          "x": 76,
+          "y": 45
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "100",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "100",
+          "x": 138,
+          "y": 50
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "killstreak",
+          "onClick": {
+            "name": "Onkills250"
+          },
+          "width": 75,
+          "height": 20,
+          "name": "killstreak",
+          "x": 75,
+          "y": 68
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "200",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "200",
+          "x": 156,
+          "y": 73
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "moon",
+          "onClick": {
+            "name": "Onkills50"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "moon",
+          "x": 76,
+          "y": 23
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "50",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "50",
+          "x": 124,
+          "y": 26
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "moai",
+          "onClick": {
+            "name": "Onkills500"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "moai",
+          "x": 180,
+          "y": 67
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "500",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "500",
+          "x": 233,
+          "y": 73
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

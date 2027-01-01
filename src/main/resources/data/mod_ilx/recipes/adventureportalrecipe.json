@@ -1,0 +1,42 @@
+{
+  "group": "ok",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:lakala"
+    },
+    "1": {
+      "item": "mod_ilx:laska"
+    },
+    "2": {
+      "item": "mod_ilx:lakala"
+    },
+    "3": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "4": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "5": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "6": {
+      "item": "mod_ilx:lakala"
+    },
+    "7": {
+      "item": "mod_ilx:titan_ingot"
+    },
+    "8": {
+      "item": "mod_ilx:lakala"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:adventureportal",
+    "count": 4
+  }
+}

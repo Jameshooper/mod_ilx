@@ -1,0 +1,7 @@
+{
+  "parent": "mod_ilx:custom/uiiiii_thing",
+  "textures": {
+    "0": "mod_ilx:blocks/uiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "particle": "mod_ilx:items/uiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii"
+  }
+}

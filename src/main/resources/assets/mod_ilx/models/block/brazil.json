@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/no_way",
+    "up": "mod_ilx:blocks/no_way",
+    "north": "mod_ilx:blocks/no_way",
+    "east": "mod_ilx:blocks/no_way",
+    "south": "mod_ilx:blocks/no_way",
+    "west": "mod_ilx:blocks/no_way",
+    "particle": "mod_ilx:blocks/no_way"
+  }
+}

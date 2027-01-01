@@ -1,0 +1,16 @@
+{
+  "group": "magnet",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:magnet"
+    },
+    {
+      "item": "mod_ilx:reversium"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:antimagnet",
+    "count": 1
+  }
+}

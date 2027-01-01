@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Hitted 2",
+    "splashName": "Splash Hitted 2",
+    "lingeringName": "Lingering Hitted 2",
+    "arrowName": "Arrow of Hitted 2",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Hitted2"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

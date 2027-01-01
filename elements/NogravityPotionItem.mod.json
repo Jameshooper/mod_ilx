@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Nogravity",
+    "splashName": "Splash Nogravity",
+    "lingeringName": "Lingering Nogravity",
+    "arrowName": "Arrow of Nogravity",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Nogravity"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

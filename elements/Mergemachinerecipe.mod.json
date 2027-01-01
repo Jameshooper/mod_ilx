@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "mergemachine",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "Items.IRON_INGOT"
+      },
+      {
+        "value": "CUSTOM:TitanIngot"
+      },
+      {
+        "value": "Items.IRON_INGOT"
+      },
+      {
+        "value": "Items.IRON_INGOT"
+      },
+      {
+        "value": "CUSTOM:Unobtainium"
+      },
+      {
+        "value": "Items.IRON_INGOT"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Mergemakhine"
+    },
+    "name": "mergemachinerecipe",
+    "namespace": "mod"
+  }
+}

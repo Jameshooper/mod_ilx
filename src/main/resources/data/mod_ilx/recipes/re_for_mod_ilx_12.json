@@ -1,0 +1,42 @@
+{
+  "group": "suss",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:susblock"
+    },
+    "1": {
+      "item": "mod_ilx:sussy"
+    },
+    "2": {
+      "item": "mod_ilx:susblock"
+    },
+    "3": {
+      "item": "mod_ilx:sussy"
+    },
+    "4": {
+      "item": "minecraft:wooden_sword"
+    },
+    "5": {
+      "item": "mod_ilx:sussy"
+    },
+    "6": {
+      "item": "mod_ilx:susblock"
+    },
+    "7": {
+      "item": "mod_ilx:sussy"
+    },
+    "8": {
+      "item": "mod_ilx:susblock"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:goofysword",
+    "count": 1
+  }
+}

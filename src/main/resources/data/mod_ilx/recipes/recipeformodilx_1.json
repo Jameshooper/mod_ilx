@@ -1,0 +1,39 @@
+{
+  "group": "buss",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "6 8"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:white_concrete"
+    },
+    "1": {
+      "item": "minecraft:white_concrete"
+    },
+    "2": {
+      "item": "minecraft:white_concrete"
+    },
+    "3": {
+      "item": "minecraft:blue_concrete"
+    },
+    "4": {
+      "item": "minecraft:blue_concrete"
+    },
+    "5": {
+      "item": "minecraft:blue_concrete"
+    },
+    "6": {
+      "item": "minecraft:coal_block"
+    },
+    "8": {
+      "item": "minecraft:coal_block"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:busitem",
+    "count": 1
+  }
+}

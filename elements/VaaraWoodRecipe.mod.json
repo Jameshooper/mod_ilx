@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 3,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:VaaraLog"
+      },
+      {
+        "value": "CUSTOM:VaaraLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:VaaraLog"
+      },
+      {
+        "value": "CUSTOM:VaaraLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:VaaraWood"
+    },
+    "name": "vaara_wood_recipe",
+    "namespace": "mod"
+  }
+}

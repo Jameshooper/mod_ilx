@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "1"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:warnigsign"
+    },
+    "1": {
+      "item": "mod_ilx:stoptool"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:stopsign",
+    "count": 1
+  }
+}

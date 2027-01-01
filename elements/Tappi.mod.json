@@ -1,0 +1,112 @@
+{
+  "_fv": 28,
+  "_type": "biome",
+  "definition": {
+    "name": "Tappi",
+    "groundBlock": {
+      "value": "Blocks.GRASS"
+    },
+    "undergroundBlock": {
+      "value": "CUSTOM:Rediili"
+    },
+    "airColor": {
+      "value": -16777216,
+      "falpha": 0.0
+    },
+    "grassColor": {
+      "value": -14483456,
+      "falpha": 0.0
+    },
+    "foliageColor": {
+      "value": -12189696,
+      "falpha": 0.0
+    },
+    "waterColor": {
+      "value": -10485760,
+      "falpha": 0.0
+    },
+    "waterFogColor": {
+      "value": -9109504,
+      "falpha": 0.0
+    },
+    "ambientSound": {
+      "value": ""
+    },
+    "additionsSound": {
+      "value": ""
+    },
+    "music": {
+      "value": ""
+    },
+    "moodSound": {
+      "value": ""
+    },
+    "moodSoundDelay": 6000,
+    "spawnParticles": true,
+    "particleToSpawn": {
+      "value": "CUSTOM:Blof"
+    },
+    "particlesProbability": 1.2000000000000002,
+    "biomeCategory": "NONE",
+    "rainingPossibility": 0.0,
+    "temperature": 0.5,
+    "baseHeight": 0.7,
+    "heightVariation": 0.7,
+    "spawnBiome": false,
+    "spawnBiomeNether": false,
+    "spawnInCaves": false,
+    "biomeWeight": 22,
+    "biomeDictionaryTypes": [],
+    "grassPerChunk": 0,
+    "seagrassPerChunk": 0,
+    "flowersPerChunk": 0,
+    "mushroomsPerChunk": 0,
+    "bigMushroomsChunk": 0,
+    "sandPatchesPerChunk": 0,
+    "gravelPatchesPerChunk": 0,
+    "reedsPerChunk": 0,
+    "cactiPerChunk": 0,
+    "treesPerChunk": 16,
+    "vanillaTreeType": "Mega pine trees",
+    "treeType": 1,
+    "minHeight": 13,
+    "treeStem": {
+      "value": "CUSTOM:BloodLog"
+    },
+    "treeBranch": {
+      "value": "CUSTOM:BloodLeaves"
+    },
+    "treeVines": {
+      "value": ""
+    },
+    "treeFruits": {
+      "value": "CUSTOM:Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7"
+    },
+    "spawnStronghold": false,
+    "spawnMineshaft": false,
+    "spawnMineshaftMesa": false,
+    "spawnPillagerOutpost": false,
+    "villageType": "desert",
+    "spawnWoodlandMansion": false,
+    "spawnJungleTemple": false,
+    "spawnDesertPyramid": false,
+    "spawnSwampHut": false,
+    "spawnIgloo": false,
+    "spawnOceanMonument": false,
+    "spawnShipwreck": false,
+    "spawnShipwreckBeached": false,
+    "spawnBuriedTreasure": false,
+    "oceanRuinType": "NONE",
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "NONE",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
+    "spawnEntries": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Unoreversepotion",
+    "splashName": "Splash Unoreversepotion",
+    "lingeringName": "Lingering Unoreversepotion",
+    "arrowName": "Arrow of Unoreversepotion",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Unoreversepotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

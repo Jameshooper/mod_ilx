@@ -1,0 +1,42 @@
+{
+  "group": "blo",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:nerdblock"
+    },
+    "1": {
+      "item": "mod_ilx:manfaceblock"
+    },
+    "2": {
+      "item": "mod_ilx:nerdblock"
+    },
+    "3": {
+      "item": "mod_ilx:manfaceblock"
+    },
+    "4": {
+      "item": "mod_ilx:nerdblock"
+    },
+    "5": {
+      "item": "mod_ilx:manfaceblock"
+    },
+    "6": {
+      "item": "mod_ilx:nerdblock"
+    },
+    "7": {
+      "item": "mod_ilx:manfaceblock"
+    },
+    "8": {
+      "item": "mod_ilx:nerdblock"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:illusionblock",
+    "count": 1
+  }
+}

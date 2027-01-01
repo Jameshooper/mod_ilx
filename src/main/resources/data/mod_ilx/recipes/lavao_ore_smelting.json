@@ -1,0 +1,12 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:smelting",
+  "experience": 0.77,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "mod_ilx:lavao_ore"
+  },
+  "result": {
+    "item": "mod_ilx:lavao_dust"
+  }
+}

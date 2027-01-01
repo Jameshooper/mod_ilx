@@ -1,0 +1,42 @@
+{
+  "group": "flex",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:raha_1000000"
+    },
+    "1": {
+      "item": "minecraft:gold_block"
+    },
+    "2": {
+      "item": "mod_ilx:raha_1000000"
+    },
+    "3": {
+      "item": "minecraft:gold_block"
+    },
+    "4": {
+      "item": "mod_ilx:goldentool"
+    },
+    "5": {
+      "item": "minecraft:gold_block"
+    },
+    "6": {
+      "item": "mod_ilx:raha_1000000"
+    },
+    "7": {
+      "item": "minecraft:gold_block"
+    },
+    "8": {
+      "item": "mod_ilx:raha_1000000"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:theflex",
+    "count": 1
+  }
+}

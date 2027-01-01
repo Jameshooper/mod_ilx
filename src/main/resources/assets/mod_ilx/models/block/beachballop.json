@@ -1,0 +1,14 @@
+{
+  "parent": "forge:item/default",
+  "loader": "forge:composite",
+  "parts": {
+    "part1": {
+      "loader": "forge:obj",
+      "model": "mod_ilx:models/item/beachball.obj",
+      "ambientToFullbright": true
+    }
+  },
+  "textures": {
+    "particle": "mod_ilx:blocks/robloxbeachball"
+  }
+}

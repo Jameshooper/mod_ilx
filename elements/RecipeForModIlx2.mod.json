@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "killahdus",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Unobtainium"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:NakriumnSword"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      },
+      {
+        "value": "CUSTOM:Unobtainium"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulItem"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Killstreak"
+    },
+    "name": "recipe_for_mod_ilx_2",
+    "namespace": "mod"
+  }
+}

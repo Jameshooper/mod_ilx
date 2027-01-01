@@ -1,0 +1,42 @@
+{
+  "group": "tripmine",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "1": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "2": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "3": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "4": {
+      "item": "mod_ilx:loopingblock"
+    },
+    "5": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "6": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "7": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "8": {
+      "item": "mod_ilx:wandering_soul_item"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:subspacetripmine",
+    "count": 1
+  }
+}

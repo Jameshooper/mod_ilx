@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "Items.DIAMOND"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Hyhyliiniarmor.legs"
+    },
+    "name": "uhgy",
+    "namespace": "mod"
+  }
+}

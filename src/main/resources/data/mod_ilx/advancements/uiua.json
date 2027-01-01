@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:redailii"
+    },
+    "title": {
+      "translate": "advancements.uiua.title"
+    },
+    "description": {
+      "translate": "advancements.uiua.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "uiua": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:infinity"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1,
+    "recipes": [
+      "mod_ilx:narkumrekipe"
+    ]
+  },
+  "parent": "mod_ilx:infinityy"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "mod_ilx:blocks/vaara_planks",
+    "top": "mod_ilx:blocks/vaara_planks",
+    "side": "mod_ilx:blocks/vaara_planks"
+  }
+}

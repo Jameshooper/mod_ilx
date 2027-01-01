@@ -1,0 +1,1511 @@
+{
+  "hiihi_living_sound": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:hiihi_living_sound_oikee",
+        "stream": false
+      }
+    ]
+  },
+  "katra_ambend": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "mod_ilx:katra",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:katra2",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:katra3",
+        "stream": false
+      }
+    ]
+  },
+  "katra_hurt/deadh": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:katraaaa",
+        "stream": false
+      }
+    ]
+  },
+  "sakusound": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:sakuuuu",
+        "stream": false
+      }
+    ]
+  },
+  "sauli": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:sauleus",
+        "stream": false
+      }
+    ]
+  },
+  "piu": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:lasrgun_star_wars_blaster_4_id_1760_bsb",
+        "stream": false
+      }
+    ]
+  },
+  "kuulalivingsound": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:kuulanam1",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:kuulanam2",
+        "stream": false
+      }
+    ]
+  },
+  "kuuulaliikkuu": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:kuulaliikkuu",
+        "stream": false
+      }
+    ]
+  },
+  "kuulahurt": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:kuulaasattuu",
+        "stream": false
+      }
+    ]
+  },
+  "murkanutlivingsound": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:murkanut1",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:murk2",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:murk3",
+        "stream": false
+      }
+    ]
+  },
+  "murkaasattuu": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:murkaasattuu1",
+        "stream": false
+      }
+    ]
+  },
+  "murkakuoli": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:murkdeath",
+        "stream": false
+      }
+    ]
+  },
+  "oof": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:oof_-_roblox_-_quicksounds.com",
+        "stream": false
+      }
+    ]
+  },
+  "crevate": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mod_ilx:reportingbody",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:impreveal",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:amongus",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:abobus",
+        "stream": false
+      }
+    ]
+  },
+  "impostor": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:impreveal-loud",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:abobus",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:amongus",
+        "stream": false
+      }
+    ]
+  },
+  "kill": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:among-us-death-sound",
+        "stream": false
+      }
+    ]
+  },
+  "nuke": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:tactical-nuke",
+        "stream": false
+      }
+    ]
+  },
+  "boom": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:vine-boom",
+        "stream": false
+      }
+    ]
+  },
+  "error": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:windows_error_-_quicksounds.com",
+        "stream": false
+      }
+    ]
+  },
+  "tacobell": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:taco-bell-bong-sfx",
+        "stream": false
+      }
+    ]
+  },
+  "fart/pooooping": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mod_ilx:fart-meme-sound",
+        "stream": false
+      }
+    ]
+  },
+  "aiiooohohoooo": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:goofy-yell",
+        "stream": false
+      }
+    ]
+  },
+  "explosion": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:explosion_old",
+        "stream": false
+      }
+    ]
+  },
+  "bonk": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:bonk_betim8g",
+        "stream": false
+      }
+    ]
+  },
+  "oof_kuolema": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:oof_slow_withreverb",
+        "stream": false
+      }
+    ]
+  },
+  "oof_sattuu": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:oof_withreverb",
+        "stream": false
+      }
+    ]
+  },
+  "lol_sounds_xd": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "mod_ilx:bad-to-the-bone",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:oof_-_roblox_-_quicksounds.com",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:bonk_betim8g",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:bad-to-the-bone",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:exploding-toilet-meme-funny",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:fart-meme-sound",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:fart-with-reverb",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:goofy-ahhh",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:goofy-rage",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:goofy-yell",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:samsung-notification-sound-bass-boosted",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:shrek-oh-hello-there_nhnozhy",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:spooky-scary-skeleton_wntsx24",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:taco-bell-bong-sfx",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:tactical-nuke",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:vine-boom",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:vlc-record-2020-04-05-08h19m15s-parry-gripp-boonebum-",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:want-a-break-from-the-ads",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:windows_error_-_quicksounds.com",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:yeet",
+        "stream": false
+      }
+    ]
+  },
+  "notification": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mod_ilx:samsung-notification-sound-bass-boosted",
+        "stream": false
+      }
+    ]
+  },
+  "gasgas": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:gas-gas-gaslqshort",
+        "stream": false
+      }
+    ]
+  },
+  "big_explosion": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:big-explosion",
+        "stream": false
+      }
+    ]
+  },
+  "baaaaaam": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:vine-boom-bass-boost-sound-effect",
+        "stream": false
+      }
+    ]
+  },
+  "vineboom": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "mod_ilx:vine-boom_1",
+        "stream": false
+      }
+    ]
+  },
+  "disconnect": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:he-disconnected",
+        "stream": false
+      }
+    ]
+  },
+  "errors": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:cut_y2mate_ooa5jnv",
+        "stream": false
+      }
+    ]
+  },
+  "gasgas_long": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:gasgaslong",
+        "stream": false
+      }
+    ]
+  },
+  "timilaulu": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mod_ilx:timiiiiiii",
+        "stream": false
+      }
+    ]
+  },
+  "more_deathsounds": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:21sthumor",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-e-lutador",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:angry4",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:angry-birds-theme-song-audiotrimmer-1",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:goofy-ahh-car-horn-sound-effect",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:hello-your-computer-has-virus-sound-effect",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:tf_nemesis",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:z-z-z-z-z-z",
+        "stream": false
+      }
+    ]
+  },
+  "overkill": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:voicy_overkill_slap_battles",
+        "stream": false
+      }
+    ]
+  },
+  "custom_death_sounds": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:aaaaaaaa-online-audio-converter_r9wavuo",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:he-disconnected",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:vine-boom_1",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-e-lutador",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:angry4",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:goofy-ahh-car-horn-sound-effect",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:hello-your-computer-has-virus-sound-effect",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:z-z-z-z-z-z",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:voicy_slap_battles_killstreak_kill",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:exploding-toilet-meme-funny",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:bonk_betim8g",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:bad-to-the-bone",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:among-us-death-sound",
+        "stream": false
+      }
+    ]
+  },
+  "ingr": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:angry-birds-theme-song-audiotrimmer-1",
+        "stream": false
+      }
+    ]
+  },
+  "alarm": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:danger-alarm-sound-effect-meme",
+        "stream": false
+      }
+    ]
+  },
+  "dreamhunt": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "mod_ilx:dreamrunning_trim-1",
+        "stream": true
+      }
+    ]
+  },
+  "thomas_da_tank": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:thomas_hbec3zv",
+        "stream": false
+      }
+    ]
+  },
+  "shrek_hello": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:shrek-oh-hello-there_nhnozhy_1",
+        "stream": false
+      }
+    ]
+  },
+  "shrek_music": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:somebodycenaplusoverkill",
+        "stream": false
+      }
+    ]
+  },
+  "dog_doing": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:whatthedogdoing",
+        "stream": false
+      }
+    ]
+  },
+  "x": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:tf_nemesis",
+        "stream": false
+      }
+    ]
+  },
+  "time_stop": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:voicy_gods_hand_slap_battles",
+        "stream": false
+      }
+    ]
+  },
+  "gasgas_tiny": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:gasgasshort",
+        "stream": false
+      }
+    ]
+  },
+  "mailedlol": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:gotmail00-1",
+        "stream": false
+      }
+    ]
+  },
+  "yoink": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:yoink-halo",
+        "stream": false
+      }
+    ]
+  },
+  "biomemusicslabbattles": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "mod_ilx:21sthumor",
+        "stream": true
+      },
+      {
+        "name": "mod_ilx:swag-like-ohio_1",
+        "stream": true
+      },
+      {
+        "name": "mod_ilx:somebodycenaplusoverkill",
+        "stream": true
+      },
+      {
+        "name": "mod_ilx:ohio-ahh-sound-effect",
+        "stream": true
+      }
+    ]
+  },
+  "larrysyntyr": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:rattlebones_ascending.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "larry_pox": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:dry-bones-death",
+        "stream": false
+      }
+    ]
+  },
+  "larryrage": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:bad-to-the-bone",
+        "stream": false
+      }
+    ]
+  },
+  "tacomega": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:taco-bell_nasa3hb",
+        "stream": false
+      }
+    ]
+  },
+  "windowsmega": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:windows-xp-startup-sound-bass-boosted",
+        "stream": false
+      }
+    ]
+  },
+  "kaikupier": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:fart-with-reverb_1",
+        "stream": false
+      }
+    ]
+  },
+  "aaaaaaaaaargh": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:goofy-rage",
+        "stream": false
+      }
+    ]
+  },
+  "moaai": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:moai",
+        "stream": false
+      }
+    ]
+  },
+  "slap": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:slap",
+        "stream": false
+      }
+    ]
+  },
+  "ambush_jumpscare": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:ambush-jumpscare-from-roblox-doors-for-use",
+        "stream": false
+      }
+    ]
+  },
+  "ambush": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:ambush-sound",
+        "stream": false
+      }
+    ]
+  },
+  "killstreak_kill": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:voicy_slap_battles_killstreak_kill",
+        "stream": false
+      }
+    ]
+  },
+  "killls5": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak5",
+        "stream": false
+      }
+    ]
+  },
+  "kills50new": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:killllls50",
+        "stream": false
+      }
+    ]
+  },
+  "kill_streak_50": {
+    "category": "player",
+    "subtitle": "subtitles.kill_streak_50",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak_50",
+        "stream": false
+      }
+    ]
+  },
+  "aud20230310": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:aud-20230310-wa0001_5",
+        "stream": false
+      }
+    ]
+  },
+  "kill_streak_10": {
+    "category": "player",
+    "subtitle": "subtitles.kill_streak_10",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak_10",
+        "stream": false
+      }
+    ]
+  },
+  "kill_streak_100": {
+    "category": "player",
+    "subtitle": "subtitles.kill_streak_100",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak_100",
+        "stream": false
+      }
+    ]
+  },
+  "kill_streak_25": {
+    "category": "player",
+    "subtitle": "subtitles.kill_streak_25",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak_25",
+        "stream": false
+      }
+    ]
+  },
+  "kill_streak_75": {
+    "category": "player",
+    "subtitle": "subtitles.kill_streak_75",
+    "sounds": [
+      {
+        "name": "mod_ilx:streak_75",
+        "stream": false
+      }
+    ]
+  },
+  "alarm2": {
+    "category": "master",
+    "subtitle": "subtitles.alarm2",
+    "sounds": [
+      {
+        "name": "mod_ilx:alarm",
+        "stream": false
+      }
+    ]
+  },
+  "oh_my_god": {
+    "category": "master",
+    "subtitle": "subtitles.oh_my_god",
+    "sounds": [
+      {
+        "name": "mod_ilx:oooh-my-god-vine-mp3cut",
+        "stream": false
+      }
+    ]
+  },
+  "sonic_ded": {
+    "category": "player",
+    "subtitle": "subtitles.sonic_ded",
+    "sounds": [
+      {
+        "name": "mod_ilx:tragic-events-in-history",
+        "stream": false
+      }
+    ]
+  },
+  "scream": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:scream",
+        "stream": false
+      }
+    ]
+  },
+  "huh": {
+    "category": "master",
+    "subtitle": "subtitles.huh",
+    "sounds": [
+      {
+        "name": "mod_ilx:huh",
+        "stream": false
+      }
+    ]
+  },
+  "goofy_long": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:goofy-ahh-sounds_long_1",
+        "stream": false
+      }
+    ]
+  },
+  "goofy_short": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:goofy-ahh-sounds_tiny_1",
+        "stream": false
+      }
+    ]
+  },
+  "goofy_android": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:goofy-ahh-android-notification",
+        "stream": false
+      }
+    ]
+  },
+  "samsung": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:samsung-notification-sound-bass-boosted_1",
+        "stream": false
+      }
+    ]
+  },
+  "adios": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:adios",
+        "stream": false
+      }
+    ]
+  },
+  "bobs": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:bobs",
+        "stream": false
+      }
+    ]
+  },
+  "bob_scream": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:slap-battles-bobs-scream",
+        "stream": false
+      }
+    ]
+  },
+  "overkillscream": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:overkillscream",
+        "stream": false
+      }
+    ]
+  },
+  "you_are_going_to_brazil": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:brazil",
+        "stream": false
+      }
+    ]
+  },
+  "toom_loud": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:toomlouder",
+        "stream": false
+      }
+    ]
+  },
+  "toom_small": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mod_ilx:uno-reverse-biaatch",
+        "stream": false
+      }
+    ]
+  },
+  "cave2_but_loud": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "mod_ilx:cave21",
+        "stream": false
+      }
+    ]
+  },
+  "nopee": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:nope_1",
+        "stream": false
+      }
+    ]
+  },
+  "tripmineboom": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:subspace-tripmine",
+        "stream": false
+      }
+    ]
+  },
+  "failspongebob": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:spongebob-fail",
+        "stream": false
+      }
+    ]
+  },
+  "omg": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:0.0000000001",
+        "stream": false
+      }
+    ]
+  },
+  "tablelol": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:oh-no-our-table",
+        "stream": false
+      }
+    ]
+  },
+  "omaesinderouy": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:omae-wa-mou-shindeirump3",
+        "stream": false
+      }
+    ]
+  },
+  "lego": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:lego-breaking",
+        "stream": false
+      }
+    ]
+  },
+  "metal_pipe_loud": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:metal-pipe_loudt",
+        "stream": false
+      }
+    ]
+  },
+  "fireinthehole": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:fire-in-the-hole-geometry-dash",
+        "stream": false
+      }
+    ]
+  },
+  "area_confirmed": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:gd-lobotomy-sound-6",
+        "stream": false
+      }
+    ]
+  },
+  "new10killstreak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak10killss",
+        "stream": false
+      }
+    ]
+  },
+  "new25killstrerak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak25kills.mp4",
+        "stream": false
+      }
+    ]
+  },
+  "new50killstreak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak50kills.mp4",
+        "stream": false
+      }
+    ]
+  },
+  "new100killstreak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak100kills.mp4",
+        "stream": false
+      }
+    ]
+  },
+  "new250killstreak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak250kills.mp3",
+        "stream": false
+      }
+    ]
+  },
+  "flashbang": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:boompro",
+        "stream": false
+      }
+    ]
+  },
+  "flashbangbutloud": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:flasbangloud",
+        "stream": false
+      }
+    ]
+  },
+  "blast": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "mod_ilx:gaster_blaster_sound_effect_1_1",
+        "stream": false
+      }
+    ]
+  },
+  "angry_harder": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:angry-roblox",
+        "stream": false
+      }
+    ]
+  },
+  "pui": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:oohh_chinese_man_sound_",
+        "stream": false
+      }
+    ]
+  },
+  "yippeee": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:glaggle_transform",
+        "stream": false
+      }
+    ]
+  },
+  "yipehmh": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:hmhyipe",
+        "stream": false
+      }
+    ]
+  },
+  "holmosound": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:holmooo",
+        "stream": false
+      }
+    ]
+  },
+  "isthatafreekill": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:is_that_a_free_kill",
+        "stream": false
+      }
+    ]
+  },
+  "hullusheep": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:01-the-screaming-sheep",
+        "stream": false
+      }
+    ]
+  },
+  "badslaprageguit": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:badslaprage",
+        "stream": false
+      }
+    ]
+  },
+  "cat_laugh": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:cat-laugh-meme-1",
+        "stream": false
+      }
+    ]
+  },
+  "sonic": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:sonic-exe-scream",
+        "stream": false
+      }
+    ]
+  },
+  "plop": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:plop-2",
+        "stream": false
+      }
+    ]
+  },
+  "hiihi_hurt": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:hiihi_hut_sound",
+        "stream": false
+      }
+    ]
+  },
+  "sakuuusattuuu": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:sakusattuu",
+        "stream": false
+      }
+    ]
+  },
+  "metal_pipe": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:metal-pipe_normal",
+        "stream": false
+      }
+    ]
+  },
+  "beachballriff": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:beach_ball_riff_-_creator_store",
+        "stream": false
+      }
+    ]
+  },
+  "beachballhit": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:beach_ball_hit_-_creator_store",
+        "stream": false
+      }
+    ]
+  },
+  "letter_a": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:sound-letter-a",
+        "stream": false
+      }
+    ]
+  },
+  "ruler_snap": {
+    "category": "player",
+    "subtitle": "subtitles.ruler_snap",
+    "sounds": [
+      {
+        "name": "mod_ilx:ruler-slap",
+        "stream": false
+      }
+    ]
+  },
+  "christmas_is_here": {
+    "category": "music",
+    "subtitle": "subtitles.christmas_is_here",
+    "sounds": [
+      {
+        "name": "mod_ilx:bvcbvcb",
+        "stream": true
+      }
+    ]
+  },
+  "get_out": {
+    "category": "hostile",
+    "subtitle": "subtitles.get_out",
+    "sounds": [
+      {
+        "name": "mod_ilx:get-out-meme",
+        "stream": false
+      }
+    ]
+  },
+  "baldi_ambiend": {
+    "category": "hostile",
+    "subtitle": "subtitles.baldi_ambiend",
+    "sounds": [
+      {
+        "name": "mod_ilx:baldi-divided-by",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:baldis-basics-baldi-oh-hi",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:baldi-wow",
+        "stream": false
+      }
+    ]
+  },
+  "all_seven_notebooks": {
+    "category": "master",
+    "subtitle": "subtitles.all_seven_notebooks",
+    "sounds": [
+      {
+        "name": "mod_ilx:baldi-all-7-notebooks",
+        "stream": false
+      }
+    ]
+  },
+  "metal_clang_ouch": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:metal-bat-clang",
+        "stream": false
+      }
+    ]
+  },
+  "here_comes_the_money": {
+    "category": "master",
+    "subtitle": "subtitles.here_comes_the_money",
+    "sounds": [
+      {
+        "name": "mod_ilx:money_2",
+        "stream": false
+      }
+    ]
+  },
+  "killstreak1000": {
+    "category": "music",
+    "subtitle": "subtitles.killstreak1000",
+    "sounds": [
+      {
+        "name": "mod_ilx:killstreak1000",
+        "stream": true
+      }
+    ]
+  },
+  "new5killstreak": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "mod_ilx:newkillstreak5kills.mp4",
+        "stream": false
+      }
+    ]
+  },
+  "glitchsoundmod": {
+    "category": "player",
+    "subtitle": "subtitles.glitchsoundmod",
+    "sounds": [
+      {
+        "name": "mod_ilx:glitch-sound-effect_fugn82u",
+        "stream": false
+      },
+      {
+        "name": "mod_ilx:glitch-sound-scary-mp3",
+        "stream": false
+      }
+    ]
+  },
+  "dodge": {
+    "category": "player",
+    "subtitle": "subtitles.dodge",
+    "sounds": [
+      {
+        "name": "mod_ilx:dragon-ball-teleport",
+        "stream": false
+      }
+    ]
+  },
+  "blast_procressing": {
+    "category": "neutral",
+    "subtitle": "subtitles.blast_procressing",
+    "sounds": [
+      {
+        "name": "mod_ilx:bwomp",
+        "stream": false
+      }
+    ]
+  },
+  "stun_mastery": {
+    "category": "neutral",
+    "subtitle": "subtitles.stun_mastery",
+    "sounds": [
+      {
+        "name": "mod_ilx:star-wars-blaster-sound-1",
+        "stream": false
+      }
+    ]
+  },
+  "laughing_crowd": {
+    "category": "master",
+    "subtitle": "subtitles.laughing_crowd",
+    "sounds": [
+      {
+        "name": "mod_ilx:crowd-laughing-sound-effect-youtube-online-audio-converter",
+        "stream": false
+      }
+    ]
+  },
+  "failsound": {
+    "category": "neutral",
+    "subtitle": "subtitles.failsound",
+    "sounds": [
+      {
+        "name": "mod_ilx:fail_5j8qjea",
+        "stream": false
+      }
+    ]
+  },
+  "jebaited_use": {
+    "category": "neutral",
+    "subtitle": "subtitles.jebaited_use",
+    "sounds": [
+      {
+        "name": "mod_ilx:screenrecording-12-07-2024-22-52-13-1-2_pyq5lro2.mp3.mpeg",
+        "stream": false
+      }
+    ]
+  },
+  "smoke_alarm_beep": {
+    "category": "neutral",
+    "subtitle": "subtitles.smoke_alarm_beep",
+    "sounds": [
+      {
+        "name": "mod_ilx:smoke-alarm-beep",
+        "stream": false
+      }
+    ]
+  }
+}

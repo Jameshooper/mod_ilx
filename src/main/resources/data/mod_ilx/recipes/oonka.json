@@ -1,0 +1,42 @@
+{
+  "group": "lanarecipe",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "1": {
+      "item": "mod_ilx:raha_100"
+    },
+    "2": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "3": {
+      "item": "mod_ilx:raha_100"
+    },
+    "4": {
+      "item": "mod_ilx:lana"
+    },
+    "5": {
+      "item": "mod_ilx:raha_100"
+    },
+    "6": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "7": {
+      "item": "mod_ilx:raha_100"
+    },
+    "8": {
+      "item": "mod_ilx:lakala"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:lanayper",
+    "count": 6
+  }
+}

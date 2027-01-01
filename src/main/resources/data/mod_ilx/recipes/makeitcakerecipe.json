@@ -1,0 +1,30 @@
+{
+  "group": "lollll",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    "6  "
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:cake"
+    },
+    "3": {
+      "item": "mod_ilx:titan_ingot"
+    },
+    "4": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "5": {
+      "item": "mod_ilx:sakunaama"
+    },
+    "6": {
+      "item": "mod_ilx:titan_ingot"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:makeitcake",
+    "count": 1
+  }
+}

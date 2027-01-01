@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/sakkaarkka"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/sakkaarkka",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/sakkaarkka",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/sakkaarkka",
+      "y": 270
+    }
+  }
+}

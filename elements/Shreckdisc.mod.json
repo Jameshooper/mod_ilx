@@ -1,0 +1,17 @@
+{
+  "_fv": 28,
+  "_type": "musicdisc",
+  "definition": {
+    "texture": "sherere",
+    "name": "Shreckdisc",
+    "description": "some body stole my disc",
+    "creativeTab": {
+      "value": "MISC"
+    },
+    "music": {
+      "value": "CUSTOM:shrek_music"
+    },
+    "specialInfo": [],
+    "hasGlow": false
+  }
+}

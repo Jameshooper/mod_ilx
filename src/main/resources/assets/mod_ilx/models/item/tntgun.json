@@ -1,0 +1,7 @@
+{
+  "parent": "mod_ilx:custom/ampumis_jutu",
+  "textures": {
+    "0": "mod_ilx:blocks/tttttttttttttttttttttttttttttttttntttttttt",
+    "particle": "mod_ilx:items/tttttttttttttttttttttttttttttttttntttttttt"
+  }
+}

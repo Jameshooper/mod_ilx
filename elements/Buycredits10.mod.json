@@ -1,0 +1,73 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 166,
+    "height": 100,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "buy",
+          "onClick": {
+            "name": "Salasanajutu"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "buy",
+          "x": 189,
+          "y": 143
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "enter PIN",
+          "width": 120,
+          "height": 20,
+          "name": "sala_sana",
+          "x": 152,
+          "y": 107
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "laita salasana",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "laita salasana",
+          "x": 172,
+          "y": 85
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:credits>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:credits>",
+          "x": 188,
+          "y": 129
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_fv": 28,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Nogravity",
+    "icon": "no_gravity_texture.png",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "onStarted": {
+      "name": "NogravityPotionStartedapplied"
+    },
+    "onExpired": {
+      "name": "NogravityPotionExpires"
+    }
+  }
+}

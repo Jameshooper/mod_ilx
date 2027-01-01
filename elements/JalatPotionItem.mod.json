@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Helmettt",
+    "splashName": "Splash Helmettt",
+    "lingeringName": "Lingering Helmettt",
+    "arrowName": "Arrow of Helmettt",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Jalat"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

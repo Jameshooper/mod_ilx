@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Newkill 3",
+    "splashName": "Splash Newkill 3",
+    "lingeringName": "Lingering Newkill 3",
+    "arrowName": "Arrow of Newkill 3",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Newkill3"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

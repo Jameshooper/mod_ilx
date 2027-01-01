@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "disarm",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:WanderingSoulBlock"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulBlock"
+      },
+      {
+        "value": "CUSTOM:WanderingSoulBlock"
+      },
+      {
+        "value": "CUSTOM:Digitalblock"
+      },
+      {
+        "value": "Items.NETHERITE_SWORD"
+      },
+      {
+        "value": "CUSTOM:Digitalblock"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Sillitikku"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Disarm"
+    },
+    "name": "disarmrecipe",
+    "namespace": "mod"
+  }
+}

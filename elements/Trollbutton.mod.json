@@ -1,0 +1,12 @@
+{
+  "_fv": 28,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "L",
+    "keyBindingName": "Trollbutton",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "Trollbuttongain"
+    }
+  }
+}

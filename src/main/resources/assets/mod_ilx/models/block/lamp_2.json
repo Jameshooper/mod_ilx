@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/lammppu2",
+  "textures": {
+    "all": "mod_ilx:blocks/lampppppptexture",
+    "particle": "mod_ilx:blocks/lampppppptexture",
+    "0": "mod_ilx:blocks/lampppppptexture"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_fv": 28,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:TohkowoodWood"
+      },
+      {
+        "value": "CUSTOM:TohkowoodLog"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "name": "tohkowood_log",
+    "namespace": "forge"
+  }
+}

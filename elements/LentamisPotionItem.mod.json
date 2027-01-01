@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Lentamis",
+    "splashName": "Splash Lentamis",
+    "lingeringName": "Lingering Lentamis",
+    "arrowName": "Arrow of Lentamis",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Lentamis"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

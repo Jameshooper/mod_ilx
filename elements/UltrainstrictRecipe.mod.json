@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Magicalium"
+      },
+      {
+        "value": "Blocks.DRAGON_EGG"
+      },
+      {
+        "value": "CUSTOM:Magicalium"
+      },
+      {
+        "value": "CUSTOM:AlmontWaterDrink"
+      },
+      {
+        "value": "CUSTOM:Mikkikylmykkiliinimieksu"
+      },
+      {
+        "value": "CUSTOM:AlmontWaterDrink"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Sillitikku"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Ultrainstict"
+    },
+    "name": "ultrainstrict_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Elektrikkiyr"
+      },
+      {
+        "value": "Items.NETHERITE_INGOT"
+      },
+      {
+        "value": "Items.PAPER"
+      },
+      {
+        "value": "CUSTOM:Reversium"
+      },
+      {
+        "value": "Items.PAPER"
+      },
+      {
+        "value": "CUSTOM:Hyhyliini"
+      },
+      {
+        "value": "CUSTOM:Elektrikkiyr"
+      },
+      {
+        "value": "CUSTOM:Unobtainium"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:UNOReverse"
+    },
+    "name": "recipeformodilx_15",
+    "namespace": "mod"
+  }
+}

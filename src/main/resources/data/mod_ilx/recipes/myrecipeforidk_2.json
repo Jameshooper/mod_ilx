@@ -1,0 +1,36 @@
+{
+  "group": "flash",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    "678"
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:arrow"
+    },
+    "3": {
+      "item": "minecraft:red_concrete"
+    },
+    "4": {
+      "item": "mod_ilx:salama"
+    },
+    "5": {
+      "item": "minecraft:red_concrete"
+    },
+    "6": {
+      "item": "minecraft:red_concrete"
+    },
+    "7": {
+      "item": "mod_ilx:blackliquidblock"
+    },
+    "8": {
+      "item": "minecraft:red_concrete"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:flash",
+    "count": 1
+  }
+}

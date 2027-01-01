@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Gasgas",
+    "splashName": "Splash Gasgas",
+    "lingeringName": "Lingering Gasgas",
+    "arrowName": "Arrow of Gasgas",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Gasgas"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

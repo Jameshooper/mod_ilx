@@ -1,0 +1,96 @@
+{
+  "_fv": 18,
+  "_type": "biome",
+  "definition": {
+    "name": "Timibiome",
+    "groundBlock": {
+      "value": "Blocks.GRASS"
+    },
+    "undergroundBlock": {
+      "value": "Blocks.STONE#1"
+    },
+    "ambientSound": {
+      "value": ""
+    },
+    "additionsSound": {
+      "value": ""
+    },
+    "music": {
+      "value": ""
+    },
+    "moodSound": {
+      "value": ""
+    },
+    "moodSoundDelay": 6000,
+    "spawnParticles": false,
+    "particleToSpawn": {
+      "value": "CUSTOM:Kylmyjaa"
+    },
+    "particlesProbability": 0.5,
+    "biomeCategory": "NONE",
+    "parent": {
+      "value": "No parent"
+    },
+    "rainingPossibility": 0.1,
+    "temperature": 0.6,
+    "baseHeight": 0.1,
+    "heightVariation": 0.5,
+    "biomeType": "WARM",
+    "spawnBiome": true,
+    "biomeWeight": 20,
+    "biomeDictionaryTypes": [],
+    "grassPerChunk": 9,
+    "seagrassPerChunk": 3,
+    "flowersPerChunk": 7,
+    "mushroomsPerChunk": 13,
+    "bigMushroomsChunk": 9,
+    "sandPatchesPerChunk": 26,
+    "gravelPatchesPerChunk": 25,
+    "reedsPerChunk": 5,
+    "cactiPerChunk": 10,
+    "treesPerChunk": 28,
+    "vanillaTreeType": "Mega pine trees",
+    "treeType": 1,
+    "minHeight": 2,
+    "maxWaterDepth": 0,
+    "treeStem": {
+      "value": "CUSTOM:TimskuLog"
+    },
+    "treeBranch": {
+      "value": "CUSTOM:TimskuLeaves"
+    },
+    "treeVines": {
+      "value": ""
+    },
+    "treeFruits": {
+      "value": "CUSTOM:Roboboxtnt"
+    },
+    "spawnStronghold": true,
+    "spawnMineshaft": true,
+    "spawnPillagerOutpost": true,
+    "villageType": "desert",
+    "spawnWoodlandMansion": false,
+    "spawnJungleTemple": false,
+    "spawnDesertPyramid": false,
+    "spawnIgloo": false,
+    "spawnOceanMonument": false,
+    "spawnShipwreck": false,
+    "oceanRuinType": "NONE",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
+    "spawnEntries": [
+      {
+        "entity": {
+          "value": "CUSTOM:Timi"
+        },
+        "minGroup": 1,
+        "maxGroup": 4,
+        "weight": 15,
+        "spawnType": "monster"
+      }
+    ]
+  }
+}

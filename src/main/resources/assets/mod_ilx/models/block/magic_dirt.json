@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/rainbowwwwwow",
+    "up": "mod_ilx:blocks/rainbowwwwwow",
+    "north": "mod_ilx:blocks/rainbowwwwwow",
+    "east": "mod_ilx:blocks/rainbowwwwwow",
+    "south": "mod_ilx:blocks/rainbowwwwwow",
+    "west": "mod_ilx:blocks/rainbowwwwwow",
+    "particle": "mod_ilx:blocks/rainbowwwwwow"
+  }
+}

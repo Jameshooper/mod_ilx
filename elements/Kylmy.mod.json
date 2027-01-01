@@ -1,0 +1,51 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "frozen_river"
+      },
+      {
+        "value": "snowy_tundra"
+      },
+      {
+        "value": "CUSTOM:Hyhyhy"
+      },
+      {
+        "value": "CUSTOM:Extre"
+      }
+    ],
+    "worldGenType": "Normal world gen",
+    "mainFillerBlock": {
+      "value": "CUSTOM:Kyhylmastone"
+    },
+    "fluidBlock": {
+      "value": "Blocks.ICE"
+    },
+    "canRespawnHere": true,
+    "hasFog": false,
+    "isDark": false,
+    "doesWaterVaporize": false,
+    "sleepResult": "ALLOW",
+    "hasSkyLight": false,
+    "imitateOverworldBehaviour": false,
+    "portalFrame": {
+      "value": "CUSTOM:Hyhhy"
+    },
+    "portalParticles": {
+      "value": "WHITE_ASH"
+    },
+    "portalLuminance": 0,
+    "portalSound": {
+      "value": "block.portal.ambient"
+    },
+    "igniterName": "Kylmy Portal Igniter",
+    "igniterTab": {
+      "value": "CUSTOM:Ilx"
+    },
+    "texture": "tryt",
+    "portalTexture": "htyht",
+    "enablePortal": true
+  }
+}

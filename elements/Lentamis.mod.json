@@ -1,0 +1,23 @@
+{
+  "_fv": 28,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "fly",
+    "icon": "fgh.png",
+    "color": {
+      "value": -3328,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "onStarted": {
+      "name": "LentamisPotionStartedapplied"
+    },
+    "onExpired": {
+      "name": "LentamisPotionExpires"
+    }
+  }
+}

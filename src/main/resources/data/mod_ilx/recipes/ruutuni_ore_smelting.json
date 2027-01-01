@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 1.0499999999999998,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "mod_ilx:ruutuni_ore"
+  },
+  "result": {
+    "item": "mod_ilx:ruutuni_ingot"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "group": "heall",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:redstone_block"
+    },
+    "1": {
+      "item": "minecraft:nether_star"
+    },
+    "2": {
+      "item": "minecraft:redstone_block"
+    },
+    "3": {
+      "item": "mod_ilx:healingblock"
+    },
+    "4": {
+      "item": "mod_ilx:magicalium"
+    },
+    "5": {
+      "item": "mod_ilx:healingblock"
+    },
+    "7": {
+      "item": "mod_ilx:healingblock"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:healt",
+    "count": 1
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "_fv": 28,
+  "_type": "biome",
+  "definition": {
+    "name": "Magical Woods",
+    "groundBlock": {
+      "value": "CUSTOM:MagicGrassBlo"
+    },
+    "undergroundBlock": {
+      "value": "CUSTOM:MagicDirt"
+    },
+    "foliageColor": {
+      "value": -3407617,
+      "falpha": 0.0
+    },
+    "waterColor": {
+      "value": -3407617,
+      "falpha": 0.0
+    },
+    "waterFogColor": {
+      "value": -3407668,
+      "falpha": 0.0
+    },
+    "ambientSound": {
+      "value": ""
+    },
+    "additionsSound": {
+      "value": ""
+    },
+    "music": {
+      "value": ""
+    },
+    "moodSound": {
+      "value": ""
+    },
+    "moodSoundDelay": 6000,
+    "spawnParticles": true,
+    "particleToSpawn": {
+      "value": "ENTITY_EFFECT"
+    },
+    "particlesProbability": 2.0,
+    "biomeCategory": "PLAINS",
+    "rainingPossibility": 0.5,
+    "temperature": 0.6,
+    "baseHeight": 0.1,
+    "heightVariation": 0.1,
+    "spawnBiome": true,
+    "spawnBiomeNether": false,
+    "spawnInCaves": false,
+    "biomeWeight": 60,
+    "biomeDictionaryTypes": [],
+    "grassPerChunk": 10,
+    "seagrassPerChunk": 0,
+    "flowersPerChunk": 15,
+    "mushroomsPerChunk": 0,
+    "bigMushroomsChunk": 4,
+    "sandPatchesPerChunk": 0,
+    "gravelPatchesPerChunk": 0,
+    "reedsPerChunk": 0,
+    "cactiPerChunk": 0,
+    "treesPerChunk": 30,
+    "vanillaTreeType": "Birch trees",
+    "treeType": 0,
+    "minHeight": 7,
+    "treeStem": {
+      "value": ""
+    },
+    "treeBranch": {
+      "value": ""
+    },
+    "treeVines": {
+      "value": ""
+    },
+    "treeFruits": {
+      "value": ""
+    },
+    "spawnStronghold": true,
+    "spawnMineshaft": true,
+    "spawnMineshaftMesa": false,
+    "spawnPillagerOutpost": true,
+    "villageType": "plains",
+    "spawnWoodlandMansion": true,
+    "spawnJungleTemple": false,
+    "spawnDesertPyramid": false,
+    "spawnSwampHut": false,
+    "spawnIgloo": false,
+    "spawnOceanMonument": false,
+    "spawnShipwreck": false,
+    "spawnShipwreckBeached": false,
+    "spawnBuriedTreasure": false,
+    "oceanRuinType": "NONE",
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "NONE",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ExtraGoldOre",
+      "ReedsAndPumpkins"
+    ],
+    "spawnEntries": []
+  }
+}

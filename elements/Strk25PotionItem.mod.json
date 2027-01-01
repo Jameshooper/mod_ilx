@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Strk 2 5",
+    "splashName": "Splash Strk 2 5",
+    "lingeringName": "Lingering Strk 2 5",
+    "arrowName": "Arrow of Strk 2 5",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Strk25"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:killstreak"
+    },
+    "title": {
+      "translate": "advancements.thekiller.title"
+    },
+    "description": {
+      "translate": "advancements.thekiller.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "thekiller": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

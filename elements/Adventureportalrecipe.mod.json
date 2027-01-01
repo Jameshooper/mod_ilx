@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 4,
+    "group": "ok",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Lakala"
+      },
+      {
+        "value": "CUSTOM:Laska"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      },
+      {
+        "value": "CUSTOM:TitanIngot"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Adventureportal"
+    },
+    "name": "adventureportalrecipe",
+    "namespace": "mod"
+  }
+}

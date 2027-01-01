@@ -1,0 +1,15 @@
+{
+  "_fv": 28,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "R",
+    "keyBindingName": "Telekinesis Power / ability 2",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "TelekinesisPowerOnKeyPressed"
+    },
+    "onKeyReleased": {
+      "name": "TelekinesisPowerOnKeyReleased"
+    }
+  }
+}

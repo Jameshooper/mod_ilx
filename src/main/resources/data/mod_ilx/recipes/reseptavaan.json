@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:beemium_block"
+    },
+    "1": {
+      "item": "mod_ilx:glowelektroniikka"
+    },
+    "2": {
+      "item": "mod_ilx:beemium_block"
+    },
+    "3": {
+      "item": "mod_ilx:beemium"
+    },
+    "4": {
+      "item": "mod_ilx:klova"
+    },
+    "5": {
+      "item": "mod_ilx:beemium"
+    },
+    "6": {
+      "item": "mod_ilx:commonblock"
+    },
+    "7": {
+      "item": "mod_ilx:lyikgryystallytli"
+    },
+    "8": {
+      "item": "mod_ilx:commonblock"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:elektroniikkapouta",
+    "count": 1
+  }
+}

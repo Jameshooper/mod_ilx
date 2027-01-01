@@ -1,0 +1,146 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 211,
+    "height": 201,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "buy",
+          "onClick": {
+            "name": "Whenbought"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "buy",
+          "x": 198,
+          "y": 93
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": false,
+          "onTakenFromSlot": {
+            "name": "Nostealing"
+          },
+          "name": "Slot #0",
+          "x": 289,
+          "y": 33
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 1,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": false,
+          "name": "Slot #1",
+          "x": 289,
+          "y": 55
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "price",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "price",
+          "x": 257,
+          "y": 58
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "item",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "item",
+          "x": 264,
+          "y": 36
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "set price",
+          "onClick": {
+            "name": "Setpricee"
+          },
+          "width": 70,
+          "height": 20,
+          "name": "set price",
+          "x": 113,
+          "y": 52
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "set item",
+          "onClick": {
+            "name": "Whenitem"
+          },
+          "width": 65,
+          "height": 20,
+          "name": "set item",
+          "x": 113,
+          "y": 28
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 2,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #2",
+          "x": 174,
+          "y": 94
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 3,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #3",
+          "x": 245,
+          "y": 94
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Koripllosafe",
+    "splashName": "Splash Koripllosafe",
+    "lingeringName": "Lingering Koripllosafe",
+    "arrowName": "Arrow of Koripllosafe",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Koripllosafe"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

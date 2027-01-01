@@ -1,0 +1,36 @@
+{
+  "group": "possu",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    "678"
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:ancient_stuff"
+    },
+    "3": {
+      "item": "mod_ilx:haavaitem"
+    },
+    "4": {
+      "item": "mod_ilx:clonerium"
+    },
+    "5": {
+      "item": "minecraft:porkchop"
+    },
+    "6": {
+      "item": "mod_ilx:magicalium"
+    },
+    "7": {
+      "item": "mod_ilx:unium"
+    },
+    "8": {
+      "item": "mod_ilx:magicalium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:animalcloneritem",
+    "count": 1
+  }
+}

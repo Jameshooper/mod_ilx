@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:laala"
+    },
+    "title": {
+      "translate": "advancements.ice.title"
+    },
+    "description": {
+      "translate": "advancements.ice.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ice": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:kylmy"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:vovolo"
+}

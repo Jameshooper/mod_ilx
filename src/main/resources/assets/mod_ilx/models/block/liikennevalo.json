@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/traffic_lights",
+  "textures": {
+    "all": "mod_ilx:blocks/liik_red",
+    "particle": "mod_ilx:blocks/liik_red",
+    "0": "mod_ilx:blocks/liik_red"
+  }
+}

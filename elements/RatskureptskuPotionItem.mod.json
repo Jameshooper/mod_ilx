@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Ratskureptsku",
+    "splashName": "Splash Ratskureptsku",
+    "lingeringName": "Lingering Ratskureptsku",
+    "arrowName": "Arrow of Ratskureptsku",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Ratskureptsku"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:vaara_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:vaara_planks",
+    "count": 4
+  }
+}

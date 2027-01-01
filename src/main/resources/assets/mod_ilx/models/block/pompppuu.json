@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/pomppu",
+  "textures": {
+    "all": "mod_ilx:blocks/pomppuuu",
+    "particle": "mod_ilx:blocks/pomppuuu",
+    "0": "mod_ilx:blocks/pomppuuu"
+  }
+}

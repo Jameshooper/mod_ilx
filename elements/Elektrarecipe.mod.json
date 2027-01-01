@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:Silver"
+      },
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:RUUTUNIIngot"
+      },
+      {
+        "value": "CUSTOM:Unium"
+      },
+      {
+        "value": "CUSTOM:RUUTUNIIngot"
+      },
+      {
+        "value": "CUSTOM:Lola"
+      },
+      {
+        "value": "CUSTOM:Lola"
+      },
+      {
+        "value": "CUSTOM:Lola"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Elektra"
+    },
+    "name": "elektrarecipe",
+    "namespace": "mod"
+  }
+}

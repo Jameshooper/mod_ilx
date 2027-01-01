@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:raheli_3"
+    },
+    "1": {
+      "item": "mod_ilx:raheli_3"
+    },
+    "2": {
+      "item": "mod_ilx:raheli_3"
+    },
+    "3": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "4": {
+      "item": "mod_ilx:magicalium"
+    },
+    "5": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "6": {
+      "item": "mod_ilx:haavaitem"
+    },
+    "7": {
+      "item": "mod_ilx:allnotebooks"
+    },
+    "8": {
+      "item": "mod_ilx:haavaitem"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:get_out",
+    "count": 1
+  }
+}

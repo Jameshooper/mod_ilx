@@ -1,0 +1,146 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 176,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 135,
+          "y": 48
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "100000$",
+          "onClick": {
+            "name": "Elektraproko"
+          },
+          "width": 55,
+          "height": 20,
+          "name": "100000$",
+          "x": 174,
+          "y": 46
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<fluidlevel>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<fluidlevel>",
+          "x": 235,
+          "y": 42
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "aaaaaaaaaaaaaaaq.png",
+          "use1Xscale": false,
+          "name": "aaaaaaaaaaaaaaaq.png",
+          "x": 155,
+          "y": 49
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "500$",
+          "onClick": {
+            "name": "Elektroproko2"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "500$",
+          "x": 175,
+          "y": 70
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "aafffaaaaaaaaaaaa.png",
+          "use1Xscale": false,
+          "name": "aafffaaaaaaaaaaaa.png",
+          "x": 156,
+          "y": 72
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 1,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #1",
+          "x": 135,
+          "y": 71
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "id": 2,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #2",
+          "x": 135,
+          "y": 93
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "10000$",
+          "onClick": {
+            "name": "Elektroproko3"
+          },
+          "width": 50,
+          "height": 20,
+          "name": "10000$",
+          "x": 174,
+          "y": 94
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "aaaaaaaaaaaaaaaaaaaaaaaaaal.png",
+          "use1Xscale": false,
+          "name": "aaaaaaaaaaaaaaaaaaaaaaaaaal.png",
+          "x": 155,
+          "y": 94
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "aaaaaaart",
+    "customModelName": "Normal",
+    "name": "ERROR",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "TOOLS"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 1,
+    "efficiency": 4.0,
+    "attackSpeed": 2.8000000000000003,
+    "enchantability": 2,
+    "damageVsEntity": 0.0,
+    "usageCount": 20,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [
+      {
+        "value": "CUSTOM:Rorrer"
+      }
+    ],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "ERRORtoolLivingEntityIsHitWithTool"
+    },
+    "onStoppedUsing": {
+      "name": "ERRORtoolOnPlayerStoppedUsing"
+    }
+  }
+}

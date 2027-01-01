@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "infblock",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Unium"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Unium"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Unium"
+      },
+      {
+        "value": "CUSTOM:Blagaimnumingot"
+      },
+      {
+        "value": "CUSTOM:Unium"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Infinityblock"
+    },
+    "name": "infrecipe",
+    "namespace": "mod"
+  }
+}

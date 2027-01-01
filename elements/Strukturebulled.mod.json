@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "gfhgf",
+    "customModelName": "Normal",
+    "name": "Strukturebulled",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "stackSize": 64,
+    "ammoItem": {
+      "value": "CUSTOM:Strukturebulled"
+    },
+    "shootConstantly": true,
+    "usageCount": 0,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "block",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 1.0,
+    "bulletDamage": 5.0,
+    "bulletKnockback": 5,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "CUSTOM:Weererw"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": "",
+    "onBulletHitsBlock": {
+      "name": "StrukturebulledBulletHitsBlock"
+    },
+    "onBulletHitsPlayer": {
+      "name": "StrukturebulledBulletHitsLivingEntity"
+    },
+    "onBulletHitsEntity": {
+      "name": "StrukturebulledBulletHitsLivingEntity"
+    }
+  }
+}

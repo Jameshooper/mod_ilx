@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 6,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:KylmaPlanks"
+      },
+      {
+        "value": "CUSTOM:KylmaPlanks"
+      },
+      {
+        "value": "CUSTOM:KylmaPlanks"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:KylmaSlab"
+    },
+    "name": "kylma_slab_recipe",
+    "namespace": "mod"
+  }
+}

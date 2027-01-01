@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "mod_ilx:block/lahkaruoko"
+    },
+    "half=lower": {
+      "model": "mod_ilx:block/lahkaruoko_bottom"
+    }
+  }
+}

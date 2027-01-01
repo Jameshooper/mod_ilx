@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "fear of being laughed at",
+    "splashName": "Splash fear of being laughed at",
+    "lingeringName": "Lingering fear of being laughed at",
+    "arrowName": "Arrow of fear of being laughed at",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Gelotophobia"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

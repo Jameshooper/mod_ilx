@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Cooldown 2",
+    "splashName": "Splash Cooldown 2",
+    "lingeringName": "Lingering Cooldown 2",
+    "arrowName": "Arrow of Cooldown 2",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Cooldown2"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mod_ilx:block/palapuu_slab"
+    },
+    "type=top": {
+      "model": "mod_ilx:block/palapuu_slab_top"
+    },
+    "type=double": {
+      "model": "mod_ilx:block/palapuu_slab_full"
+    }
+  }
+}

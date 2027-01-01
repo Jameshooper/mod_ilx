@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "1": {
+      "item": "mod_ilx:magicalium"
+    },
+    "2": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "3": {
+      "item": "minecraft:paper"
+    },
+    "4": {
+      "item": "mod_ilx:allnotebooks"
+    },
+    "5": {
+      "item": "minecraft:paper"
+    },
+    "6": {
+      "item": "mod_ilx:candycane_block"
+    },
+    "7": {
+      "item": "mod_ilx:unknowncrystalitem"
+    },
+    "8": {
+      "item": "mod_ilx:candycane_block"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:mitten",
+    "count": 1
+  }
+}

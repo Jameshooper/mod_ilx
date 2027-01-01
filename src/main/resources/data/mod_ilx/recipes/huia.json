@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:silver"
+    },
+    "1": {
+      "item": "mod_ilx:silver"
+    },
+    "2": {
+      "item": "mod_ilx:silver"
+    },
+    "3": {
+      "item": "minecraft:redstone_block"
+    },
+    "4": {
+      "item": "mod_ilx:elektroniikka"
+    },
+    "5": {
+      "item": "minecraft:redstone_block"
+    },
+    "6": {
+      "item": "mod_ilx:lakala"
+    },
+    "7": {
+      "item": "mod_ilx:glovadust"
+    },
+    "8": {
+      "item": "mod_ilx:lakala"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:infinity",
+    "count": 1
+  }
+}

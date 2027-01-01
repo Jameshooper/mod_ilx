@@ -1,0 +1,42 @@
+{
+  "group": "soulll",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "1": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "2": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "3": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "4": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "5": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "6": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "7": {
+      "item": "mod_ilx:wandering_soul_item"
+    },
+    "8": {
+      "item": "mod_ilx:wandering_soul_item"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:wandering_soul_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Immunetomegarock",
+    "splashName": "Splash Immunetomegarock",
+    "lingeringName": "Lingering Immunetomegarock",
+    "arrowName": "Arrow of Immunetomegarock",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Immunetomegarock"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

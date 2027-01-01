@@ -1,0 +1,106 @@
+{
+  "_fv": 18,
+  "_type": "biome",
+  "definition": {
+    "name": "Lokko",
+    "groundBlock": {
+      "value": "Blocks.GRASS"
+    },
+    "undergroundBlock": {
+      "value": "CUSTOM:Ratskeelium"
+    },
+    "airColor": {
+      "value": -15644600,
+      "falpha": 0.0
+    },
+    "grassColor": {
+      "value": -12054255,
+      "falpha": 0.0
+    },
+    "foliageColor": {
+      "value": -13752063,
+      "falpha": 0.0
+    },
+    "waterColor": {
+      "value": -7680,
+      "falpha": 0.0
+    },
+    "waterFogColor": {
+      "value": -16711883,
+      "falpha": 0.0
+    },
+    "ambientSound": {
+      "value": ""
+    },
+    "additionsSound": {
+      "value": ""
+    },
+    "music": {
+      "value": ""
+    },
+    "moodSound": {
+      "value": ""
+    },
+    "moodSoundDelay": 6000,
+    "spawnParticles": true,
+    "particleToSpawn": {
+      "value": "CUSTOM:Hokkoi"
+    },
+    "particlesProbability": 1.7000000000000002,
+    "biomeCategory": "NONE",
+    "parent": {
+      "value": "No parent"
+    },
+    "rainingPossibility": 0.7999999999999999,
+    "temperature": 0.6,
+    "baseHeight": -1.2000000000000002,
+    "heightVariation": 0.7999999999999999,
+    "biomeType": "WARM",
+    "spawnBiome": true,
+    "biomeWeight": 40,
+    "biomeDictionaryTypes": [],
+    "grassPerChunk": 16,
+    "seagrassPerChunk": 9,
+    "flowersPerChunk": 10,
+    "mushroomsPerChunk": 6,
+    "bigMushroomsChunk": 8,
+    "sandPatchesPerChunk": 6,
+    "gravelPatchesPerChunk": 6,
+    "reedsPerChunk": 6,
+    "cactiPerChunk": 5,
+    "treesPerChunk": 30,
+    "vanillaTreeType": "Mega pine trees",
+    "treeType": 1,
+    "minHeight": 25,
+    "maxWaterDepth": 0,
+    "treeStem": {
+      "value": "CUSTOM:TimskuLog"
+    },
+    "treeBranch": {
+      "value": "CUSTOM:Susleaves"
+    },
+    "treeVines": {
+      "value": "CUSTOM:TohkowoodWood"
+    },
+    "treeFruits": {
+      "value": "CUSTOM:Gdpalikka"
+    },
+    "spawnStronghold": true,
+    "spawnMineshaft": true,
+    "spawnPillagerOutpost": true,
+    "villageType": "snowy",
+    "spawnWoodlandMansion": true,
+    "spawnJungleTemple": true,
+    "spawnDesertPyramid": true,
+    "spawnIgloo": true,
+    "spawnOceanMonument": false,
+    "spawnShipwreck": false,
+    "oceanRuinType": "NONE",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
+    "spawnEntries": []
+  }
+}

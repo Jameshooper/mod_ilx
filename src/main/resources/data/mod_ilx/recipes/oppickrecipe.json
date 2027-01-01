@@ -1,0 +1,36 @@
+{
+  "group": "veryop",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:unoreverseblock"
+    },
+    "1": {
+      "item": "mod_ilx:allnotebooks"
+    },
+    "2": {
+      "item": "mod_ilx:warpspeed"
+    },
+    "3": {
+      "item": "mod_ilx:pruprupikseli"
+    },
+    "4": {
+      "item": "minecraft:blaze_rod"
+    },
+    "5": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "7": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:ultimatepik",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Killsget 5",
+    "splashName": "Splash Killsget 5",
+    "lingeringName": "Lingering Killsget 5",
+    "arrowName": "Arrow of Killsget 5",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Killsget5"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

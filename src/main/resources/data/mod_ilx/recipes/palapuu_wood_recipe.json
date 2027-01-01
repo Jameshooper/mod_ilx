@@ -1,0 +1,26 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:palapuu_log"
+    },
+    "1": {
+      "item": "mod_ilx:palapuu_log"
+    },
+    "2": {
+      "item": "mod_ilx:palapuu_log"
+    },
+    "3": {
+      "item": "mod_ilx:palapuu_log"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:palapuu_wood",
+    "count": 3
+  }
+}

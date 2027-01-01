@@ -1,0 +1,33 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:timsku_planks"
+    },
+    "3": {
+      "item": "mod_ilx:timsku_planks"
+    },
+    "4": {
+      "item": "mod_ilx:timsku_planks"
+    },
+    "6": {
+      "item": "mod_ilx:timsku_planks"
+    },
+    "7": {
+      "item": "mod_ilx:timsku_planks"
+    },
+    "8": {
+      "item": "mod_ilx:timsku_planks"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:timsku_stairs",
+    "count": 4
+  }
+}

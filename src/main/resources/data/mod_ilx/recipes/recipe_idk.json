@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    " 45",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:raha_5000"
+    },
+    "4": {
+      "item": "mod_ilx:unium"
+    },
+    "5": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "7": {
+      "item": "mod_ilx:blood_planks"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:counter",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/ujeeblock"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/ujeeblock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/ujeeblock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/ujeeblock",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "mod_ilx:block/ujeeblock",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "mod_ilx:block/ujeeblock",
+      "x": 90
+    }
+  }
+}

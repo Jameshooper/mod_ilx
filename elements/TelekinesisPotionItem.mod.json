@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Telekinesis",
+    "splashName": "Splash Telekinesis",
+    "lingeringName": "Lingering Telekinesis",
+    "arrowName": "Arrow of Telekinesis",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Telekinesis"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

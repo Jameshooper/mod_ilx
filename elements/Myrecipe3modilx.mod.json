@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 9,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Uiiiiinium"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Sakunaama"
+      },
+      {
+        "value": "CUSTOM:Susblock"
+      },
+      {
+        "value": "CUSTOM:Murkkkk"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Glowelektroniikka"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Sussy"
+    },
+    "name": "myrecipe_3modilx",
+    "namespace": "mod"
+  }
+}

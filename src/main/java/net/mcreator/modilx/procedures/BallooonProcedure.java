@@ -1,0 +1,84 @@
+package net.mcreator.modilx.procedures;
+
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.event.entity.player.PlayerInteractEvent;
+
+import net.minecraft.world.IWorld;
+import net.minecraft.potion.Effects;
+import net.minecraft.potion.EffectInstance;
+import net.minecraft.item.ItemStack;
+import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.Entity;
+
+import net.mcreator.modilx.potion.UnoreversepotionPotionEffect;
+import net.mcreator.modilx.item.DasgreenBalloonItem;
+import net.mcreator.modilx.ModIlxMod;
+
+import java.util.Map;
+import java.util.HashMap;
+import java.util.Collection;
+
+public class BallooonProcedure {
+	@Mod.EventBusSubscriber
+	private static class GlobalTrigger {
+		@SubscribeEvent
+		public static void onRightClickEntity(PlayerInteractEvent.EntityInteract event) {
+			Entity entity = event.getTarget();
+			PlayerEntity sourceentity = event.getPlayer();
+			if (event.getHand() != sourceentity.getActiveHand()) {
+				return;
+			}
+			double i = event.getPos().getX();
+			double j = event.getPos().getY();
+			double k = event.getPos().getZ();
+			IWorld world = event.getWorld();
+			Map<String, Object> dependencies = new HashMap<>();
+			dependencies.put("x", i);
+			dependencies.put("y", j);
+			dependencies.put("z", k);
+			dependencies.put("world", world);
+			dependencies.put("entity", entity);
+			dependencies.put("sourceentity", sourceentity);
+			dependencies.put("event", event);
+			executeProcedure(dependencies);
+		}
+	}
+
+	public static void executeProcedure(Map<String, Object> dependencies) {
+		if (dependencies.get("entity") == null) {
+			if (!dependencies.containsKey("entity"))
+				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Ballooon!");
+			return;
+		}
+		if (dependencies.get("sourceentity") == null) {
+			if (!dependencies.containsKey("sourceentity"))
+				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Ballooon!");
+			return;
+		}
+		Entity entity = (Entity) dependencies.get("entity");
+		Entity sourceentity = (Entity) dependencies.get("sourceentity");
+		if (((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
+				.getItem() == DasgreenBalloonItem.block) {
+			if (new Object() {
+				boolean check(Entity _entity) {
+					if (_entity instanceof LivingEntity) {
+						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
+						for (EffectInstance effect : effects) {
+							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
+								return true;
+						}
+					}
+					return false;
+				}
+			}.check(entity)) {
+				if (sourceentity instanceof LivingEntity)
+					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.LEVITATION, (int) 60, (int) 1));
+			} else {
+				if (entity instanceof LivingEntity)
+					((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.LEVITATION, (int) 60, (int) 1));
+			}
+		}
+	}
+}

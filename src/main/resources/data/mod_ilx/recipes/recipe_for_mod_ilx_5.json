@@ -1,0 +1,30 @@
+{
+  "group": "lololol",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:poop"
+    },
+    "3": {
+      "item": "mod_ilx:poop"
+    },
+    "4": {
+      "item": "minecraft:dirt"
+    },
+    "5": {
+      "item": "mod_ilx:poop"
+    },
+    "7": {
+      "item": "mod_ilx:poop"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:nokkahullu",
+    "count": 1
+  }
+}

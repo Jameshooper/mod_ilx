@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/vihria"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/vihria",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/vihria",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/vihria",
+      "y": 270
+    }
+  }
+}

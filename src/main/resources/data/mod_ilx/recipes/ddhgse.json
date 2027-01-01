@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "1": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "2": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "3": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "4": {
+      "item": "mod_ilx:redailii"
+    },
+    "5": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "6": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "7": {
+      "item": "mod_ilx:blood_planks"
+    },
+    "8": {
+      "item": "mod_ilx:blood_planks"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:plodayre",
+    "count": 1
+  }
+}

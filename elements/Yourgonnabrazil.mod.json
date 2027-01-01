@@ -1,0 +1,48 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "jungle"
+      },
+      {
+        "value": "jungle_hills"
+      },
+      {
+        "value": "jungle_edge"
+      }
+    ],
+    "worldGenType": "Normal world gen",
+    "mainFillerBlock": {
+      "value": "Blocks.STONE#3"
+    },
+    "fluidBlock": {
+      "value": "Blocks.FLOWING_WATER"
+    },
+    "canRespawnHere": false,
+    "hasFog": false,
+    "isDark": false,
+    "doesWaterVaporize": false,
+    "sleepResult": "ALLOW",
+    "hasSkyLight": true,
+    "imitateOverworldBehaviour": true,
+    "portalFrame": {
+      "value": "CUSTOM:Brazil"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Unoparticle"
+    },
+    "portalLuminance": 5,
+    "portalSound": {
+      "value": "CUSTOM:biomemusicslabbattles"
+    },
+    "igniterName": "Yourgonnabrazil Portal Igniter",
+    "igniterTab": {
+      "value": "CUSTOM:Hmmmmmmm"
+    },
+    "texture": "ttttttttttttt",
+    "portalTexture": "netheryrrbrazil",
+    "enablePortal": true
+  }
+}

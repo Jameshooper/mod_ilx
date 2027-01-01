@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/kisakelo",
+    "up": "mod_ilx:blocks/kisakelo",
+    "north": "mod_ilx:blocks/kisakelo",
+    "east": "mod_ilx:blocks/kisakelo",
+    "south": "mod_ilx:blocks/kisakelo",
+    "west": "mod_ilx:blocks/kisakelo",
+    "particle": "mod_ilx:blocks/white"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "group": "veryop",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:magicalium_block"
+    },
+    "1": {
+      "item": "minecraft:dragon_breath"
+    },
+    "2": {
+      "item": "minecraft:netherite_block"
+    },
+    "3": {
+      "item": "mod_ilx:mustikka"
+    },
+    "4": {
+      "item": "mod_ilx:prupruttelu"
+    },
+    "5": {
+      "item": "mod_ilx:rainbowcrosaant"
+    },
+    "6": {
+      "item": "mod_ilx:sakunium"
+    },
+    "7": {
+      "item": "mod_ilx:ambush"
+    },
+    "8": {
+      "item": "mod_ilx:unoreverseblock"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:ultraberry",
+    "count": 1
+  }
+}

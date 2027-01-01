@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "3 5"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:nakrium"
+    },
+    "2": {
+      "item": "mod_ilx:nakrium"
+    },
+    "3": {
+      "item": "mod_ilx:nakrium"
+    },
+    "5": {
+      "item": "mod_ilx:nakrium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:nakriumarmor_armor_boots",
+    "count": 1
+  }
+}

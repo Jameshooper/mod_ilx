@@ -1,0 +1,51 @@
+{
+  "_fv": 28,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "huutomerkki.png",
+          "use1Xscale": false,
+          "name": "huutomerkki.png",
+          "x": 323,
+          "y": 28
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "targeter.png",
+          "use1Xscale": false,
+          "name": "targeter.png",
+          "x": 205,
+          "y": 112
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "huutomerkki.png",
+          "use1Xscale": false,
+          "name": "huutomerkki.png",
+          "x": 32,
+          "y": 27
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "Huutomerkkioverlay"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

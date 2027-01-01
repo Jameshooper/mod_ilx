@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "fear of dentists",
+    "splashName": "Splash fear of dentists",
+    "lingeringName": "Lingering fear of dentists",
+    "arrowName": "Arrow of fear of dentists",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Odontophobia"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

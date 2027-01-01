@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:iron_ingot"
+    },
+    "3": {
+      "item": "mod_ilx:hyhhy"
+    },
+    "4": {
+      "item": "minecraft:redstone"
+    },
+    "6": {
+      "item": "mod_ilx:laala"
+    },
+    "7": {
+      "item": "mod_ilx:hyhhy"
+    },
+    "8": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:kylmy",
+    "count": 1
+  }
+}

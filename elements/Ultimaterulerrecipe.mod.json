@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "veryop",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Glowelektroniikka"
+      },
+      {
+        "value": "CUSTOM:Allnotebooks"
+      },
+      {
+        "value": "CUSTOM:Clonerium"
+      },
+      {
+        "value": "Items.NETHERITE_INGOT"
+      },
+      {
+        "value": "CUSTOM:Rulertool"
+      },
+      {
+        "value": "Items.NETHERITE_INGOT"
+      },
+      {
+        "value": "CUSTOM:Unknowncrystalitem"
+      },
+      {
+        "value": "CUSTOM:Allnotebooks"
+      },
+      {
+        "value": "CUSTOM:Unknowncrystalitem"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Ultimateruler"
+    },
+    "name": "ultimaterulerrecipe",
+    "namespace": "mod"
+  }
+}

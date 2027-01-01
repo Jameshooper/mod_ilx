@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "magicrecipelol",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": "CUSTOM:Unobtainium"
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Nonmagicalium"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Magicalium"
+    },
+    "name": "magicaliumrecipebuild",
+    "namespace": "mod"
+  }
+}

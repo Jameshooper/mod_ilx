@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/yks_silma_mua_pelotrtaa_v_v_v_v_v_v_v_v_vvvv_vvv_v_v_v_vv_v_v_v_v_v_vvv_v_vv_v_v_vv_vvvv__v_vv_v_vv_v_v_v_vvv_v_v_v",
+    "up": "mod_ilx:blocks/yoylecake",
+    "north": "mod_ilx:blocks/foldy_bfb",
+    "east": "mod_ilx:blocks/green_arrow_right.svg",
+    "south": "mod_ilx:blocks/marker_pose_bfb",
+    "west": "mod_ilx:blocks/first_prize_release_by_doubla_r-dcdi180",
+    "particle": "mod_ilx:blocks/yks_silma_mua_pelotrtaa_v_v_v_v_v_v_v_v_vvvv_vvv_v_v_v_vv_v_v_v_v_v_vvv_v_vv_v_v_vv_vvvv__v_vv_v_vv_v_v_v_vvv_v_v_v"
+  }
+}

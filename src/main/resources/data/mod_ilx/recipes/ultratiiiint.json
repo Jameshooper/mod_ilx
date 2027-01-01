@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:unium"
+    },
+    "1": {
+      "item": "mod_ilx:hyyheli"
+    },
+    "2": {
+      "item": "mod_ilx:unium"
+    },
+    "3": {
+      "item": "mod_ilx:babsium"
+    },
+    "4": {
+      "item": "mod_ilx:leteum"
+    },
+    "5": {
+      "item": "mod_ilx:babsium"
+    },
+    "6": {
+      "item": "mod_ilx:megatnt"
+    },
+    "7": {
+      "item": "mod_ilx:megatnt"
+    },
+    "8": {
+      "item": "mod_ilx:megatnt"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:explodestick",
+    "count": 1
+  }
+}

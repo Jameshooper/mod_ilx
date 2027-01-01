@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "3 5",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:beemium"
+    },
+    "2": {
+      "item": "mod_ilx:beemium"
+    },
+    "3": {
+      "item": "mod_ilx:lola"
+    },
+    "5": {
+      "item": "mod_ilx:lola"
+    },
+    "6": {
+      "item": "mod_ilx:lola"
+    },
+    "7": {
+      "item": "mod_ilx:lola"
+    },
+    "8": {
+      "item": "mod_ilx:lola"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:laala",
+    "count": 1
+  }
+}

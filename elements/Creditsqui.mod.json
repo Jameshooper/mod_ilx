@@ -1,0 +1,175 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 255,
+    "height": 169,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "buy 1 credit",
+          "width": 85,
+          "height": 20,
+          "name": "buy 1 credit",
+          "x": 91,
+          "y": 59
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "costs 1000 gems",
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "name": "costs 1000 gems",
+          "x": 180,
+          "y": 64
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "buy credits by the gems or from ilx tili",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "buy credits by the gems or from ilx tili",
+          "x": 94,
+          "y": 38
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "you should have 10 at the start",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "you should have 10 at the start",
+          "x": 94,
+          "y": 47
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "buy 10 ",
+          "onClick": {
+            "name": "Buycreditsyr"
+          },
+          "width": 60,
+          "height": 20,
+          "name": "buy 10 ",
+          "x": 93,
+          "y": 129
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "ilx tili",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "ilx tili",
+          "x": 155,
+          "y": 134
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "buy 50",
+          "width": 55,
+          "height": 20,
+          "name": "buy 50",
+          "x": 92,
+          "y": 155
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "ilx tili",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "ilx tili",
+          "x": 154,
+          "y": 161
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:gem_maara>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:gem_maara>",
+          "x": 299,
+          "y": 82
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "gems:",
+          "color": {
+            "value": -13369345,
+            "falpha": 0.0
+          },
+          "name": "gems:",
+          "x": 272,
+          "y": 82
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "credits:",
+          "color": {
+            "value": -10027264,
+            "falpha": 0.0
+          },
+          "name": "credits:",
+          "x": 257,
+          "y": 93
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:credits>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:credits>",
+          "x": 299,
+          "y": 93
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

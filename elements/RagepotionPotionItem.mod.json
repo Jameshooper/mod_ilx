@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Ragepotion",
+    "splashName": "Splash Ragepotion",
+    "lingeringName": "Lingering Ragepotion",
+    "arrowName": "Arrow of Ragepotion",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Ragepotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/silmablock"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/silmablock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/silmablock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/silmablock",
+      "y": 270
+    }
+  }
+}

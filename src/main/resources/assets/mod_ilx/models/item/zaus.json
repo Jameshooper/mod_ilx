@@ -1,0 +1,7 @@
+{
+  "parent": "mod_ilx:custom/zazazazazaz",
+  "textures": {
+    "0": "mod_ilx:blocks/jeytjkdhondtkyd",
+    "particle": "mod_ilx:items/jeytjkdhondtkyd"
+  }
+}

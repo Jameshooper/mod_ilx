@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "fear of fire",
+    "splashName": "Splash fear of fire",
+    "lingeringName": "Lingering fear of fire",
+    "arrowName": "Arrow of fear of fire",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Pyrophobia"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

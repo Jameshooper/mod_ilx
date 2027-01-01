@@ -1,0 +1,23 @@
+{
+  "_fv": 28,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Kuulapaiva",
+    "icon": "rtgrh.png",
+    "color": {
+      "value": -4543059,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "isBad": false,
+    "isBenefitical": false,
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "onStarted": {
+      "name": "KuulapaivaPotionStartedapplied"
+    },
+    "onExpired": {
+      "name": "KuulapaivaPotionExpires"
+    }
+  }
+}

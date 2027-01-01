@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mod_ilx:block/cat_gold_block"
+    }
+  }
+}

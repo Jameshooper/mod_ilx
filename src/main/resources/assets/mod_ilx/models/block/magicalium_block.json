@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/magicaliumblocktexture",
+    "up": "mod_ilx:blocks/magicaliumblocktexture",
+    "north": "mod_ilx:blocks/magicaliumblocktexture",
+    "east": "mod_ilx:blocks/magicaliumblocktexture",
+    "south": "mod_ilx:blocks/magicaliumblocktexture",
+    "west": "mod_ilx:blocks/magicaliumblocktexture",
+    "particle": "mod_ilx:blocks/magicaliumblocktexture"
+  }
+}

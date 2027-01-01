@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mod_ilx:ruutuni_block"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:ruutuni_ingot",
+    "count": 9
+  }
+}

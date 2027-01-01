@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "mod_ilx:block/poukko"
+    },
+    "half=lower": {
+      "model": "mod_ilx:block/poukko_bottom"
+    }
+  }
+}

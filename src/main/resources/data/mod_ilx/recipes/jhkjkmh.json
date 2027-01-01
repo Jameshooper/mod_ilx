@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "3 5",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:beemium"
+    },
+    "3": {
+      "item": "mod_ilx:beemium"
+    },
+    "5": {
+      "item": "mod_ilx:beemium"
+    },
+    "7": {
+      "item": "mod_ilx:beemium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:deleted_mod_element",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "mod_ilx:blocks/vaara_planks",
+    "particle": "mod_ilx:blocks/vaara_planks"
+  }
+}

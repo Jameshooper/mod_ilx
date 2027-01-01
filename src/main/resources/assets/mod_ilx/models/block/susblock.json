@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/sussy",
+  "textures": {
+    "all": "mod_ilx:blocks/oioiiiiiiiiiii",
+    "particle": "mod_ilx:blocks/oioiiiiiiiiiii",
+    "0": "mod_ilx:blocks/oioiiiiiiiiiii"
+  }
+}

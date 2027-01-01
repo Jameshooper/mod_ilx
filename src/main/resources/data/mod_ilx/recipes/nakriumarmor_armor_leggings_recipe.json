@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5",
+    "6 8"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:nakrium"
+    },
+    "1": {
+      "item": "mod_ilx:nakrium"
+    },
+    "2": {
+      "item": "mod_ilx:nakrium"
+    },
+    "3": {
+      "item": "mod_ilx:nakrium"
+    },
+    "5": {
+      "item": "mod_ilx:nakrium"
+    },
+    "6": {
+      "item": "mod_ilx:nakrium"
+    },
+    "8": {
+      "item": "mod_ilx:nakrium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:nakriumarmor_armor_leggings",
+    "count": 1
+  }
+}

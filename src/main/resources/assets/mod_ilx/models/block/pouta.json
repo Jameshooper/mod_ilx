@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/pouta",
+  "textures": {
+    "all": "mod_ilx:blocks/pouta",
+    "particle": "mod_ilx:blocks/pouta",
+    "0": "mod_ilx:blocks/pouta"
+  }
+}

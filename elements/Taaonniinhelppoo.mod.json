@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "particle",
+  "definition": {
+    "texture": "taa_on_niin_helppo_paiva.png",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 1.0,
+    "height": 1.0,
+    "scale": 2.4,
+    "speedFactor": 0.5,
+    "gravity": 0.0,
+    "maxAge": 40,
+    "maxAgeDiff": 20,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "renderType": "OPAQUE"
+  }
+}

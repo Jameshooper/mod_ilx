@@ -1,0 +1,38 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "klstrk",
+    "customModelName": "Normal",
+    "name": "Killstreak",
+    "specialInfo": [
+      "super �rsy tool"
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 1,
+    "efficiency": 4.0,
+    "attackSpeed": 1.0,
+    "enchantability": 2,
+    "damageVsEntity": 2.0,
+    "usageCount": 0,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": true,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "KillstreakRightClickedInAir"
+    },
+    "onEntityHitWith": {
+      "name": "KillstreakLivingEntityIsHitWithToolnew"
+    },
+    "onEntitySwing": {
+      "name": "KillstreakEntitySwingsItem"
+    }
+  }
+}

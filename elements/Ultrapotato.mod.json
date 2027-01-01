@@ -1,0 +1,45 @@
+{
+  "_fv": 28,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "potatooooooooooo",
+    "customModelName": "Normal",
+    "name": "Ultrapotato",
+    "specialInfo": [
+      "rai rai"
+    ],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": ""
+    },
+    "shootConstantly": true,
+    "usageCount": 0,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "none",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "onRangedItemUsed": {
+      "name": "UltrapotatoRangedItemUsed"
+    },
+    "useCondition": {
+      "name": "UltrapotatoRangedItemUsed"
+    },
+    "bulletPower": 2.4,
+    "bulletDamage": 0.4,
+    "bulletKnockback": 5,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "Items.POTATO"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": ""
+  }
+}

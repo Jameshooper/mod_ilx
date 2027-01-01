@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/ujee",
+  "textures": {
+    "all": "mod_ilx:blocks/uje",
+    "particle": "mod_ilx:blocks/uje",
+    "0": "mod_ilx:blocks/uje"
+  }
+}

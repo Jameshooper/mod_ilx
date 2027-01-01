@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mod_ilx:block/putkisuora"
+    },
+    "facing=east": {
+      "model": "mod_ilx:block/putkisuora",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mod_ilx:block/putkisuora",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mod_ilx:block/putkisuora",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "mod_ilx:block/putkisuora",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "mod_ilx:block/putkisuora",
+      "x": 90
+    }
+  }
+}

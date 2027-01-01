@@ -1,0 +1,12 @@
+{
+  "_fv": 28,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "A",
+    "keyBindingName": "Aa",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "AaOnKeyPressed"
+    }
+  }
+}

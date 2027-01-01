@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "mod_ilx:blocks/reteyrt",
+    "particle": "mod_ilx:blocks/reteyrt"
+  }
+}

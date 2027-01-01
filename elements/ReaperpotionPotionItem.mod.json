@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Reaperpotion",
+    "splashName": "Splash Reaperpotion",
+    "lingeringName": "Lingering Reaperpotion",
+    "arrowName": "Arrow of Reaperpotion",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Reaperpotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

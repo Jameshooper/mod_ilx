@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "heall",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "Blocks.REDSTONE_BLOCK"
+      },
+      {
+        "value": "Items.NETHER_STAR"
+      },
+      {
+        "value": "Blocks.REDSTONE_BLOCK"
+      },
+      {
+        "value": "CUSTOM:Healingblock"
+      },
+      {
+        "value": "CUSTOM:Magicalium"
+      },
+      {
+        "value": "CUSTOM:Healingblock"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Healingblock"
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Healt"
+    },
+    "name": "recipeformodilx_28",
+    "namespace": "mod"
+  }
+}

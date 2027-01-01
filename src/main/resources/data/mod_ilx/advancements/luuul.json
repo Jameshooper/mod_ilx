@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:allaluul"
+    },
+    "title": {
+      "translate": "advancements.luuul.title"
+    },
+    "description": {
+      "translate": "advancements.luuul.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "luuul": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1,
+    "recipes": [
+      "mod_ilx:luuls",
+      "mod_ilx:huia"
+    ]
+  },
+  "parent": "mod_ilx:vovolo"
+}

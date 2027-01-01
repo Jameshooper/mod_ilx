@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:outowood_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:outowood_planks",
+    "count": 4
+  }
+}

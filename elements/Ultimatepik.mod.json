@@ -1,0 +1,39 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "wwwwwwwww",
+    "customModelName": "Normal",
+    "name": "Ultimatepik",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Pickaxe",
+    "harvestLevel": 11,
+    "efficiency": 8.5,
+    "attackSpeed": 2.8000000000000003,
+    "enchantability": 2,
+    "damageVsEntity": 5.8,
+    "usageCount": 950,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "UltimatepikRightClickedInAir"
+    },
+    "onRightClickedOnBlock": {
+      "name": "UltimatepikRightClickedOnBlock"
+    },
+    "onItemInUseTick": {
+      "name": "UltimatepikToolInHandTick"
+    },
+    "onBlockDestroyedWithTool": {
+      "name": "Juuuuh"
+    }
+  }
+}

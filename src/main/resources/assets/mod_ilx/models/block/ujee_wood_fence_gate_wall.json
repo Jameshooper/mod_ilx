@@ -1,0 +1,6 @@
+{
+  "parent": "block/template_fence_gate_wall",
+  "textures": {
+    "texture": "mod_ilx:blocks/ujee_wood_planks"
+  }
+}

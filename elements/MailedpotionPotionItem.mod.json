@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Mailedpotion",
+    "splashName": "Splash Mailedpotion",
+    "lingeringName": "Lingering Mailedpotion",
+    "arrowName": "Arrow of Mailedpotion",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Mailedpotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

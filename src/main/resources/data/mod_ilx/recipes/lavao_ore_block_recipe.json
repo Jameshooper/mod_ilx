@@ -1,0 +1,42 @@
+{
+  "group": "mod_ilx",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "1": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "2": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "3": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "4": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "5": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "6": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "7": {
+      "item": "mod_ilx:lavao_dust"
+    },
+    "8": {
+      "item": "mod_ilx:lavao_dust"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:lavao_block",
+    "count": 1
+  }
+}

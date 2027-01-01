@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Despawn",
+    "splashName": "Splash Despawn",
+    "lingeringName": "Lingering Despawn",
+    "arrowName": "Arrow of Despawn",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Despawn"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

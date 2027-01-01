@@ -1,0 +1,48 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "CUSTOM:Slapbattles"
+      }
+    ],
+    "worldGenType": "End like gen",
+    "mainFillerBlock": {
+      "value": "Blocks.AIR"
+    },
+    "fluidBlock": {
+      "value": "Blocks.AIR"
+    },
+    "canRespawnHere": false,
+    "hasFog": false,
+    "isDark": false,
+    "doesWaterVaporize": false,
+    "sleepResult": "ALLOW",
+    "hasSkyLight": false,
+    "imitateOverworldBehaviour": false,
+    "onPlayerEntersDimension": {
+      "name": "SlapbattlesdimensionPlayerEntersDimension"
+    },
+    "onPlayerLeavesDimension": {
+      "name": "SlapbattlesdimensionPlayerLeavesDimension"
+    },
+    "portalFrame": {
+      "value": "CUSTOM:Homewood"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Poopparticle"
+    },
+    "portalLuminance": 15,
+    "portalSound": {
+      "value": "CUSTOM:lol_sounds_xd"
+    },
+    "igniterName": "Slapbattlesdimension Portal Igniter",
+    "igniterTab": {
+      "value": "TOOLS"
+    },
+    "texture": "sadddd",
+    "portalTexture": "bkjb",
+    "enablePortal": true
+  }
+}

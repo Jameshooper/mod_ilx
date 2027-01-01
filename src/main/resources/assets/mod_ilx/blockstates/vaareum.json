@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "mod_ilx:block/vaareum"
+    },
+    "half=lower": {
+      "model": "mod_ilx:block/vaareum_bottom"
+    }
+  }
+}

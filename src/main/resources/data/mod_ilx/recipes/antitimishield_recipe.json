@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:diamond"
+    },
+    "1": {
+      "item": "mod_ilx:laika"
+    },
+    "2": {
+      "item": "minecraft:diamond"
+    },
+    "3": {
+      "item": "mod_ilx:timium"
+    },
+    "4": {
+      "item": "mod_ilx:loca_timitimitimi"
+    },
+    "5": {
+      "item": "mod_ilx:timium"
+    },
+    "7": {
+      "item": "mod_ilx:timium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:antitimi_shield",
+    "count": 1
+  }
+}

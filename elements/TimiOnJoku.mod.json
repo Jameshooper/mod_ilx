@@ -1,0 +1,66 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 200,
+    "height": 168,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "text": "     ok     ",
+          "onClick": {
+            "name": "TimibuttonPressedLOLOLOLOLOLOL"
+          },
+          "width": 85,
+          "height": 20,
+          "name": "     ok     ",
+          "x": 168,
+          "y": 179
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:TimiOn>",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "<VAR:TimiOn>",
+          "x": 177,
+          "y": 107
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "reply",
+          "width": 120,
+          "height": 20,
+          "name": "reply_here",
+          "x": 150,
+          "y": 116
+        }
+      }
+    ],
+    "onOpen": {
+      "name": "TimiOnJokuThisGUIIsOpened"
+    },
+    "onClosed": {
+      "name": "TimiOnJokuThisGUIIsClosed"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "group": "karhu",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:iron_ingot"
+    },
+    "1": {
+      "item": "mod_ilx:piiki"
+    },
+    "2": {
+      "item": "minecraft:iron_ingot"
+    },
+    "4": {
+      "item": "mod_ilx:titan_ingot"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:karhunrautaitem",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:lally_log"
+    }
+  ],
+  "result": {
+    "item": "mod_ilx:lally_planks",
+    "count": 4
+  }
+}

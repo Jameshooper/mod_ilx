@@ -1,0 +1,33 @@
+{
+  "_fv": 28,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "worldedittt",
+    "customModelName": "Normal",
+    "name": "World Edit Axe",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "CUSTOM:Ilxtuuls"
+    },
+    "toolType": "Pickaxe",
+    "harvestLevel": 3,
+    "efficiency": 10.0,
+    "attackSpeed": 0.5,
+    "enchantability": 6,
+    "damageVsEntity": 7.0,
+    "usageCount": 100,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": false,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedOnBlock": {
+      "name": "WorldEditAxeYesRightClickedOnBlock"
+    },
+    "onEntitySwing": {
+      "name": "WorldEditAxeYesRightClickedOnBlockSet"
+    }
+  }
+}

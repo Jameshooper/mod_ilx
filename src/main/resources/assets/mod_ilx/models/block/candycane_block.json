@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/candycaneblocktexture",
+    "up": "mod_ilx:blocks/candycaneblocktexture",
+    "north": "mod_ilx:blocks/candycaneblocktexture",
+    "east": "mod_ilx:blocks/candycaneblocktexture",
+    "south": "mod_ilx:blocks/candycaneblocktexture",
+    "west": "mod_ilx:blocks/candycaneblocktexture",
+    "particle": "mod_ilx:blocks/candycaneblocktexture"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "particle",
+  "definition": {
+    "texture": "boness.png",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 0.5,
+    "height": 0.5,
+    "scale": 2.2,
+    "speedFactor": 1.0,
+    "gravity": 1.0,
+    "maxAge": 100,
+    "maxAgeDiff": 60,
+    "angularVelocity": 0.2,
+    "angularAcceleration": -0.09999999999999999,
+    "canCollide": true,
+    "alwaysShow": false,
+    "renderType": "OPAQUE"
+  }
+}

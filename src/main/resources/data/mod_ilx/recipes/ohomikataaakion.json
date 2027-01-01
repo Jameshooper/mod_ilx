@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    " 4 ",
+    "678"
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:sussy"
+    },
+    "4": {
+      "item": "mod_ilx:sussy"
+    },
+    "6": {
+      "item": "mod_ilx:sussy"
+    },
+    "7": {
+      "item": "mod_ilx:sussy"
+    },
+    "8": {
+      "item": "mod_ilx:sussy"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:looooooooooooooooooooooooooooooooooool",
+    "count": 1
+  }
+}

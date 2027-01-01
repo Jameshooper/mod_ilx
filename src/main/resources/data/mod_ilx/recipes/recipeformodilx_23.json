@@ -1,0 +1,30 @@
+{
+  "group": "harder",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:enhelpollaunohdatuota"
+    },
+    "3": {
+      "item": "mod_ilx:haaheli"
+    },
+    "4": {
+      "item": "mod_ilx:haavaitem"
+    },
+    "5": {
+      "item": "mod_ilx:haaheli"
+    },
+    "7": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:rage",
+    "count": 1
+  }
+}

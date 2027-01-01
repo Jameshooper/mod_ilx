@@ -1,0 +1,62 @@
+{
+  "_fv": 28,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": true,
+    "textureHelmet": "koilli_head",
+    "enableBody": true,
+    "textureBody": "koilli_body",
+    "enableLeggings": true,
+    "textureLeggings": "koilli_leggings",
+    "enableBoots": true,
+    "textureBoots": "koilli_boots",
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "armorTextureFile": "koilli",
+    "helmetName": "Hyhyliiniarmor Helmet",
+    "bodyName": "Hyhyliiniarmor Body",
+    "leggingsName": "Hyhyliiniarmor Leggings",
+    "bootsName": "Hyhyliiniarmor Boots",
+    "helmetSpecialInfo": [],
+    "bodySpecialInfo": [],
+    "leggingsSpecialInfo": [],
+    "bootsSpecialInfo": [],
+    "helmetModelName": "Default",
+    "helmetModelPart": "Helmet",
+    "helmetModelTexture": "From armor",
+    "bodyModelName": "Default",
+    "bodyModelPart": "Body",
+    "armsModelPartL": "Arms L",
+    "armsModelPartR": "Arms R",
+    "bodyModelTexture": "From armor",
+    "leggingsModelName": "Default",
+    "leggingsModelPartL": "Leggings L",
+    "leggingsModelPartR": "Leggings R",
+    "leggingsModelTexture": "From armor",
+    "bootsModelName": "Default",
+    "bootsModelPartL": "Boots L",
+    "bootsModelPartR": "Boots R",
+    "bootsModelTexture": "From armor",
+    "helmetImmuneToFire": false,
+    "bodyImmuneToFire": false,
+    "leggingsImmuneToFire": false,
+    "bootsImmuneToFire": false,
+    "maxDamage": 140,
+    "damageValueHelmet": 7,
+    "damageValueBody": 11,
+    "damageValueLeggings": 10,
+    "damageValueBoots": 7,
+    "enchantability": 17,
+    "toughness": 3.5,
+    "knockbackResistance": 0.1,
+    "equipSound": {
+      "value": "item.armor.equip_diamond"
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:RUUTUNIIngot"
+      }
+    ]
+  }
+}

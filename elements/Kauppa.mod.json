@@ -1,0 +1,216 @@
+{
+  "_fv": 28,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 341,
+    "height": 210,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 0,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #0",
+          "x": 148,
+          "y": 43
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 1,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #1",
+          "x": 148,
+          "y": 68
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 2,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #2",
+          "x": 148,
+          "y": 93
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fgthhth.png",
+          "use1Xscale": false,
+          "name": "fgthhth.png",
+          "x": 166,
+          "y": 43
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "uranus",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "uranus",
+          "x": 168,
+          "y": 69
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "solar",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "solar",
+          "x": 166,
+          "y": 90
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "tomato",
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "name": "tomato",
+          "x": 165,
+          "y": 97
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "50$",
+          "onClick": {
+            "name": "Kauppaskreprokoture"
+          },
+          "width": 40,
+          "height": 20,
+          "name": "50$",
+          "x": 106,
+          "y": 42
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "5k$",
+          "onClick": {
+            "name": "Kauppauranuspr"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "5k$",
+          "x": 101,
+          "y": 66
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "10k$",
+          "onClick": {
+            "name": "Kauppatomatopr"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "10k$",
+          "x": 101,
+          "y": 92
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "5$",
+          "onClick": {
+            "name": "Kauppapettiruoka"
+          },
+          "width": 35,
+          "height": 20,
+          "name": "5$",
+          "x": 198,
+          "y": 39
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 3,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #3",
+          "x": 235,
+          "y": 40
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "hgf.png",
+          "use1Xscale": true,
+          "name": "hgf.png",
+          "x": 255,
+          "y": 40
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "text": "1k$",
+          "onClick": {
+            "name": "Kaupajutu"
+          },
+          "width": 45,
+          "height": 20,
+          "name": "1k$",
+          "x": 198,
+          "y": 63
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 4,
+          "disableStackInteraction": false,
+          "dropItemsWhenNotBound": true,
+          "name": "Slot #4",
+          "x": 245,
+          "y": 64
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "fdgfdghy.png",
+          "use1Xscale": false,
+          "name": "fdgfdghy.png",
+          "x": 266,
+          "y": 65
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

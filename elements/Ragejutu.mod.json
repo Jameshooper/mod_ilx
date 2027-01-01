@@ -1,0 +1,57 @@
+{
+  "_fv": 28,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "assdd.png",
+          "use1Xscale": true,
+          "name": "assdd.png",
+          "x": 89,
+          "y": 191
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "rage:",
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "name": "rage:",
+          "x": 131,
+          "y": 193
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:ragelvll>",
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:ragelvll>",
+          "x": 158,
+          "y": 194
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "Rageshow"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

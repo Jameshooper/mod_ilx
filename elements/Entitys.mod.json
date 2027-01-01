@@ -1,0 +1,11 @@
+{
+  "_fv": 28,
+  "_type": "tab",
+  "definition": {
+    "name": "Entitys",
+    "icon": {
+      "value": "CUSTOM:Gdpalikka"
+    },
+    "showSearch": true
+  }
+}

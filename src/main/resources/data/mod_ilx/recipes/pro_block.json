@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:orange_concrete"
+    },
+    "1": {
+      "item": "mod_ilx:nerdblock"
+    },
+    "2": {
+      "item": "minecraft:orange_concrete"
+    },
+    "3": {
+      "item": "minecraft:black_stained_glass"
+    },
+    "4": {
+      "item": "mod_ilx:blagaimnumingot"
+    },
+    "5": {
+      "item": "minecraft:black_stained_glass"
+    },
+    "6": {
+      "item": "minecraft:orange_concrete"
+    },
+    "7": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "8": {
+      "item": "minecraft:orange_concrete"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:proo",
+    "count": 1
+  }
+}

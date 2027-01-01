@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/sotku3",
+  "textures": {
+    "all": "mod_ilx:blocks/sotku3",
+    "particle": "mod_ilx:blocks/sotku3",
+    "0": "mod_ilx:blocks/sotku3"
+  }
+}

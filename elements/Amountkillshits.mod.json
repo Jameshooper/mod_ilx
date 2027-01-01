@@ -1,0 +1,174 @@
+{
+  "_fv": 28,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:gem_maara>",
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:gem_maara>",
+          "x": 362,
+          "y": 195
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "gems:",
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "name": "gems:",
+          "x": 337,
+          "y": 194
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:hits>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:hits>",
+          "x": 20,
+          "y": 5
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:kills>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:kills>",
+          "x": 143,
+          "y": 5
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "kills:",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "kills:",
+          "x": 114,
+          "y": 5
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "hits",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "hits",
+          "x": 0,
+          "y": 5
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<ENBT:number:hits>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<ENBT:number:hits>",
+          "x": 20,
+          "y": 15
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<ENBT:number:allkills>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<ENBT:number:allkills>",
+          "x": 143,
+          "y": 15
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "deaths:",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "deaths:",
+          "x": 267,
+          "y": 5
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:deaths>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:deaths>",
+          "x": 304,
+          "y": 5
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "gemdisplay.png",
+          "use1Xscale": false,
+          "name": "gemdisplay.png",
+          "x": 297,
+          "y": 182
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "text": "<VAR:integer:gem_maara>",
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "name": "<VAR:integer:gem_maara>",
+          "x": 309,
+          "y": 222
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "Slappaydisplayayr"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

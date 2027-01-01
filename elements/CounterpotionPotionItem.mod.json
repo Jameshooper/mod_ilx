@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Counter",
+    "splashName": "Splash Counter",
+    "lingeringName": "Lingering Counter",
+    "arrowName": "Arrow of Counter",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Counterpotion"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

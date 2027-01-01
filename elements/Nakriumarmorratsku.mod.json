@@ -1,0 +1,74 @@
+{
+  "_fv": 28,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": false,
+    "textureHelmet": "nakriumarmor_head",
+    "enableBody": true,
+    "textureBody": "xdvgffcgd",
+    "enableLeggings": false,
+    "textureLeggings": "nakriumarmor_leggings",
+    "enableBoots": false,
+    "textureBoots": "nakriumarmor_boots",
+    "onHelmetTick": {
+      "name": "NakriumarmorArmorHelmetTickEvent"
+    },
+    "onBodyTick": {
+      "name": "Taaaa2"
+    },
+    "onLeggingsTick": {
+      "name": "NakriumarmorArmorLeggingsTickEvent"
+    },
+    "onBootsTick": {
+      "name": "NakriumarmorArmorBootsTickEvent"
+    },
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "armorTextureFile": "nakriumarmor",
+    "helmetName": "Nakriumarmor Helmet",
+    "bodyName": "Nakriumarmor Chestplate",
+    "leggingsName": "Nakriumarmor Leggings",
+    "bootsName": "Nakriumarmor Boots",
+    "helmetSpecialInfo": [],
+    "bodySpecialInfo": [],
+    "leggingsSpecialInfo": [],
+    "bootsSpecialInfo": [],
+    "helmetModelName": "Default",
+    "helmetModelPart": "Helmet",
+    "helmetModelTexture": "From armor",
+    "bodyModelName": "Default",
+    "bodyModelPart": "Body",
+    "armsModelPartL": "Arms L",
+    "armsModelPartR": "Arms R",
+    "bodyModelTexture": "From armor",
+    "leggingsModelName": "Default",
+    "leggingsModelPartL": "Leggings L",
+    "leggingsModelPartR": "Leggings R",
+    "leggingsModelTexture": "From armor",
+    "bootsModelName": "Default",
+    "bootsModelPartL": "Boots L",
+    "bootsModelPartR": "Boots R",
+    "bootsModelTexture": "From armor",
+    "helmetImmuneToFire": false,
+    "bodyImmuneToFire": false,
+    "leggingsImmuneToFire": false,
+    "bootsImmuneToFire": false,
+    "maxDamage": 98,
+    "damageValueHelmet": 900,
+    "damageValueBody": 22,
+    "damageValueLeggings": 1024,
+    "damageValueBoots": 900,
+    "enchantability": 59,
+    "toughness": 0.0,
+    "knockbackResistance": 0.0,
+    "equipSound": {
+      "value": ""
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:Nakrium"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "group": "sillitikku",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "1": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "2": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "3": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "4": {
+      "item": "minecraft:blaze_rod"
+    },
+    "5": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "6": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "7": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "8": {
+      "item": "mod_ilx:unobtainium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:sillitikku",
+    "count": 1
+  }
+}

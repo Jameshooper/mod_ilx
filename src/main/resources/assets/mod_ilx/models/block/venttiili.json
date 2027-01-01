@@ -1,0 +1,8 @@
+{
+  "parent": "mod_ilx:custom/ventti",
+  "textures": {
+    "all": "mod_ilx:blocks/venttiiiii",
+    "particle": "mod_ilx:blocks/venttiiiii",
+    "0": "mod_ilx:blocks/venttiiiii"
+  }
+}

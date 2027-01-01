@@ -1,0 +1,21 @@
+{
+  "_fv": 28,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Newgem",
+    "splashName": "Splash Newgem",
+    "lingeringName": "Lingering Newgem",
+    "arrowName": "Arrow of Newgem",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Newgem2"
+        },
+        "duration": 3600,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

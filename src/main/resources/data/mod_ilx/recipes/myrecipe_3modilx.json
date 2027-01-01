@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:uiiiiinium"
+    },
+    "3": {
+      "item": "mod_ilx:sakunaama"
+    },
+    "4": {
+      "item": "mod_ilx:susblock"
+    },
+    "5": {
+      "item": "mod_ilx:murkkkk"
+    },
+    "7": {
+      "item": "mod_ilx:glowelektroniikka"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:sussy",
+    "count": 9
+  }
+}

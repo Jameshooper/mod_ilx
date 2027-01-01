@@ -1,0 +1,9 @@
+{
+  "_fv": 28,
+  "_type": "function",
+  "definition": {
+    "code": "/give @a mod_ilx:kuksu_boots 1",
+    "name": "ohnofunction",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "group": "nakriumrecipe",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:likki"
+    },
+    "3": {
+      "item": "mod_ilx:pruprupikseli"
+    },
+    "4": {
+      "item": "mod_ilx:laika"
+    },
+    "5": {
+      "item": "mod_ilx:lakala"
+    },
+    "7": {
+      "item": "mod_ilx:pettilietti"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:nakrium",
+    "count": 5
+  }
+}

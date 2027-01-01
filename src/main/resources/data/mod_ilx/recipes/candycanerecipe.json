@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    " 3",
+    " 5"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:candycane_block"
+    },
+    "1": {
+      "item": "mod_ilx:candycane_block"
+    },
+    "3": {
+      "item": "mod_ilx:candycane_block"
+    },
+    "5": {
+      "item": "mod_ilx:candycane_block"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:candycane",
+    "count": 4
+  }
+}

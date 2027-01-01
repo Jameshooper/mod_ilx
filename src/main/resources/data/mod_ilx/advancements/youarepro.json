@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "mod_ilx:proo"
+    },
+    "title": {
+      "translate": "advancements.youarepro.title"
+    },
+    "description": {
+      "translate": "advancements.youarepro.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "youarepro": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1,
+    "recipes": [
+      "mod_ilx:pruprurecipe"
+    ]
+  },
+  "parent": "mod_ilx:deleted_mod_element"
+}

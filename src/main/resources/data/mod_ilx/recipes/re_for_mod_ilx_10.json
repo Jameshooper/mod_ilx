@@ -1,0 +1,24 @@
+{
+  "group": "deto",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "1",
+    "2"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:uiiiiinium"
+    },
+    "1": {
+      "item": "mod_ilx:dangerousblock"
+    },
+    "2": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:detonator",
+    "count": 1
+  }
+}

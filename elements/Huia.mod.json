@@ -1,0 +1,46 @@
+{
+  "_fv": 28,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 1,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Silver"
+      },
+      {
+        "value": "CUSTOM:Silver"
+      },
+      {
+        "value": "CUSTOM:Silver"
+      },
+      {
+        "value": "Blocks.REDSTONE_BLOCK"
+      },
+      {
+        "value": "CUSTOM:Elektroniikka"
+      },
+      {
+        "value": "Blocks.REDSTONE_BLOCK"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      },
+      {
+        "value": "CUSTOM:Glovadust"
+      },
+      {
+        "value": "CUSTOM:Lakala"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:Infinity"
+    },
+    "name": "huia",
+    "namespace": "mod"
+  }
+}

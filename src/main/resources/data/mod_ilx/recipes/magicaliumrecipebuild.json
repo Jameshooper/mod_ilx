@@ -1,0 +1,30 @@
+{
+  "group": "magicrecipelol",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "3": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "4": {
+      "item": "mod_ilx:unobtainium"
+    },
+    "5": {
+      "item": "mod_ilx:nonmagicalium"
+    },
+    "7": {
+      "item": "mod_ilx:nonmagicalium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:magicalium",
+    "count": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "mod_ilx:beemium"
+    },
+    "1": {
+      "item": "mod_ilx:beemium"
+    },
+    "2": {
+      "item": "mod_ilx:beemium"
+    },
+    "3": {
+      "item": "mod_ilx:beemium"
+    },
+    "4": {
+      "item": "mod_ilx:beemium"
+    },
+    "5": {
+      "item": "mod_ilx:beemium"
+    },
+    "6": {
+      "item": "mod_ilx:beemium"
+    },
+    "7": {
+      "item": "mod_ilx:beemium"
+    },
+    "8": {
+      "item": "mod_ilx:beemium"
+    }
+  },
+  "result": {
+    "item": "mod_ilx:beemium_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_fv": 28,
+  "_type": "dimension",
+  "definition": {
+    "biomesInDimension": [
+      {
+        "value": "CUSTOM:Silmabiome"
+      },
+      {
+        "value": "CUSTOM:Fruitbiome"
+      },
+      {
+        "value": "CUSTOM:Koripallobiome"
+      }
+    ],
+    "worldGenType": "End like gen",
+    "mainFillerBlock": {
+      "value": "Blocks.STONE#0"
+    },
+    "fluidBlock": {
+      "value": "Blocks.FLOWING_WATER"
+    },
+    "canRespawnHere": true,
+    "hasFog": false,
+    "isDark": true,
+    "doesWaterVaporize": false,
+    "sleepResult": "ALLOW",
+    "hasSkyLight": true,
+    "imitateOverworldBehaviour": true,
+    "portalFrame": {
+      "value": "CUSTOM:Raheli2"
+    },
+    "portalParticles": {
+      "value": "CUSTOM:Kelta"
+    },
+    "portalLuminance": 0,
+    "portalSound": {
+      "value": "block.portal.ambient"
+    },
+    "igniterName": "Dada Portal Igniter",
+    "igniterTab": {
+      "value": "TOOLS"
+    },
+    "texture": "hhhhiiiiiiiiiiiiiiihi",
+    "portalTexture": "rtreyy",
+    "enablePortal": true
+  }
+}

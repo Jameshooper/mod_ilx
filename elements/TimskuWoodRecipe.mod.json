@@ -1,0 +1,46 @@
+{
+  "_fv": 18,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 3,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:TimskuLog"
+      },
+      {
+        "value": "CUSTOM:TimskuLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:TimskuLog"
+      },
+      {
+        "value": "CUSTOM:TimskuLog"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:TimskuWood"
+    },
+    "name": "timsku_wood_recipe",
+    "namespace": "mod"
+  }
+}

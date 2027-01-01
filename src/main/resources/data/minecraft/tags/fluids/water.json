@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:looloi",
+    "mod_ilx:looloi_flowing",
+    "mod_ilx:veri",
+    "mod_ilx:veri_flowing",
+    "mod_ilx:yyriym",
+    "mod_ilx:yyriym_flowing",
+    "mod_ilx:darkwater",
+    "mod_ilx:darkwater_flowing",
+    "mod_ilx:catliquid",
+    "mod_ilx:catliquid_flowing",
+    "mod_ilx:almont_water",
+    "mod_ilx:almont_water_flowing"
+  ]
+}

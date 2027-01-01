@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=1": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=2": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=3": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=4": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=5": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=6": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=7": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=8": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=9": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=10": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=11": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=12": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=13": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=14": {
+      "model": "mod_ilx:block/vaarapuska"
+    },
+    "age=15": {
+      "model": "mod_ilx:block/vaarapuska"
+    }
+  }
+}

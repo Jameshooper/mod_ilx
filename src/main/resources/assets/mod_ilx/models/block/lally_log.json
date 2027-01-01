@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "mod_ilx:blocks/lally_log_top",
+    "up": "mod_ilx:blocks/lally_log_top",
+    "north": "mod_ilx:blocks/lally_log_side",
+    "east": "mod_ilx:blocks/lally_log_side",
+    "south": "mod_ilx:blocks/lally_log_side",
+    "west": "mod_ilx:blocks/lally_log_side",
+    "particle": "mod_ilx:blocks/lally_log_top"
+  }
+}
