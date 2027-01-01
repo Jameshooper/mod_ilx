@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -16,12 +16,17 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 200,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
@@ -29,13 +34,18 @@
         "data": {
           "inputLimit": {
             "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
           },
           "id": 1,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #1",
           "x": 241,
-          "y": 76
+          "y": 76,
+          "locked": false
         }
       },
       {
@@ -44,20 +54,25 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 2,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #2",
           "x": 154,
-          "y": 74
+          "y": 74,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

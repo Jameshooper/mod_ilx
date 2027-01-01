@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "overlay",
   "definition": {
     "priority": "NORMAL",
@@ -7,14 +7,19 @@
       {
         "type": "label",
         "data": {
-          "text": "<energy>",
+          "name": "label_energy",
+          "text": {
+            "fixedValue": "<energy>"
+          },
           "color": {
             "value": -65536,
             "falpha": 0.0
           },
-          "name": "<energy>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 2,
-          "y": 2
+          "y": 2,
+          "locked": false
         }
       },
       {
@@ -22,58 +27,74 @@
         "data": {
           "image": "sakke.png",
           "use1Xscale": true,
-          "name": "sakke.png",
+          "anchorPoint": "CENTER",
           "x": -267,
-          "y": 183
+          "y": 183,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "saku",
+          "name": "label_saku",
+          "text": {
+            "fixedValue": "saku"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "saku",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 0,
-          "y": 154
+          "y": 154,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "!",
+          "name": "label_empty",
+          "text": {
+            "fixedValue": "!"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "!",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 5,
-          "y": 165
+          "y": 165,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "v",
+          "name": "label_v",
+          "text": {
+            "fixedValue": "v"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "v",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 5,
-          "y": 174
+          "y": 174,
+          "locked": false
         }
       }
     ],
     "baseTexture": "",
     "overlayTarget": "Ingame",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

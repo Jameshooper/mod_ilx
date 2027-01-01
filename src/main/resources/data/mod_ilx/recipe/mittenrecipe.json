@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "mod_ilx:nonmagicalium",
+    "b": "mod_ilx:magicalium",
+    "c": "minecraft:paper",
+    "d": "mod_ilx:allnotebooks",
+    "e": "mod_ilx:candycane_block",
+    "f": "mod_ilx:unknowncrystalitem"
+  },
+  "result": {
+    "id": "mod_ilx:mitten",
+    "count": 1
+  }
+}

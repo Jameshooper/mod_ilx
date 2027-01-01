@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:BeemiumBlock"
-      },
-      {
-        "value": "CUSTOM:Glowelektroniikka"
-      },
-      {
-        "value": "CUSTOM:BeemiumBlock"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Klova"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Commonblock"
-      },
-      {
-        "value": "CUSTOM:Lyikgryystallytli"
-      },
-      {
-        "value": "CUSTOM:Commonblock"
-      }
+      "CUSTOM:BeemiumBlock",
+      "CUSTOM:Glowelektroniikka",
+      "CUSTOM:BeemiumBlock",
+      "CUSTOM:Beemium",
+      "CUSTOM:Klova",
+      "CUSTOM:Beemium",
+      "CUSTOM:Commonblock",
+      "CUSTOM:Lyikgryystallytli",
+      "CUSTOM:Commonblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Elektroniikkapouta"
-    },
+    "recipeReturnStack": "CUSTOM:Elektroniikkapouta",
     "name": "reseptavaan",
     "namespace": "mod"
   }

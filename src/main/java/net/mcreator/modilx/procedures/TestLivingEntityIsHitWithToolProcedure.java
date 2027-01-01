@@ -1,123 +1,45 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.SotestpotionPotionEffect;
-import net.mcreator.modilx.potion.KillsPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class TestLivingEntityIsHitWithToolProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure TestLivingEntityIsHitWithTool!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure TestLivingEntityIsHitWithTool!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure TestLivingEntityIsHitWithTool!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure TestLivingEntityIsHitWithTool!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure TestLivingEntityIsHitWithTool!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure TestLivingEntityIsHitWithTool!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
 		boolean mu_test = false;
 		double kills = 0;
 		if (!entity.isAlive()) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(KillsPotionEffect.potion, (int) 9999999, (int) (new Object() {
-					int check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == KillsPotionEffect.potion)
-									return effect.getAmplifier();
-							}
-						}
-						return 0;
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(
+						new MobEffectInstance(ModIlxModMobEffects.KILLS, 9999999, (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) + 1));
+			if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) + 1 == 5) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:gasgas_long")), SoundSource.NEUTRAL, 3, 1);
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:gasgas_long")), SoundSource.NEUTRAL, 3, 1, false);
 					}
-				}.check(sourceentity) + 1)));
-			if (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
-					}
-					return 0;
 				}
-			}.check(sourceentity) + 1 == 5) {
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(x, y, z),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:gasgas_long")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1);
-				} else {
-					((World) world).playSound(x, y, z,
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:gasgas_long")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
-				}
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity)
-							.addPotionEffect(new EffectInstance(SotestpotionPotionEffect.potion, (int) 200, (int) 1, (false), (false)));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.SOTESTPOTION, 200, 1, false, false));
 			}
-			if (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
+			if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) + 1 == 10) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:nuke")), SoundSource.NEUTRAL, 3, 1);
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:nuke")), SoundSource.NEUTRAL, 3, 1, false);
 					}
-					return 0;
-				}
-			}.check(sourceentity) + 1 == 10) {
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(x, y, z),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:nuke")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1);
-				} else {
-					((World) world).playSound(x, y, z,
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:nuke")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
 				}
 			}
 		}

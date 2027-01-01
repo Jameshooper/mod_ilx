@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Nonmagicalium"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:Nonmagicalium"
-      },
-      {
-        "value": "Items.PAPER"
-      },
-      {
-        "value": "CUSTOM:Allnotebooks"
-      },
-      {
-        "value": "Items.PAPER"
-      },
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      },
-      {
-        "value": "CUSTOM:Unknowncrystalitem"
-      },
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      }
+      "CUSTOM:Nonmagicalium",
+      "CUSTOM:Magicalium",
+      "CUSTOM:Nonmagicalium",
+      "Items.PAPER",
+      "CUSTOM:Allnotebooks",
+      "Items.PAPER",
+      "CUSTOM:CandycaneBlock",
+      "CUSTOM:Unknowncrystalitem",
+      "CUSTOM:CandycaneBlock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Mitten"
-    },
+    "recipeReturnStack": "CUSTOM:Mitten",
     "name": "mittenrecipe",
     "namespace": "mod"
   }

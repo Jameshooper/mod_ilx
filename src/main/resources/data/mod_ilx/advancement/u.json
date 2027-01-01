@@ -1,0 +1,33 @@
+{
+  "display": {
+    "background": "minecraft:block/stone",
+    "icon": {
+      "id": "mod_ilx:lotso"
+    },
+    "title": {
+      "translate": "advancements.u.title"
+    },
+    "description": {
+      "translate": "advancements.u.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "u_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2,
+    "recipes": [
+      "mod_ilx:diir",
+      "mod_ilx:dfv",
+      "mod_ilx:dsfc",
+      "mod_ilx:gfbg",
+      "mod_ilx:f"
+    ]
+  }
+}

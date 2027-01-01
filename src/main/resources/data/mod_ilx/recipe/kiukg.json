@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "ada"
+  ],
+  "key": {
+    "a": "minecraft:stone",
+    "b": "mod_ilx:gate",
+    "c": "mod_ilx:piiki",
+    "d": "mod_ilx:itym"
+  },
+  "result": {
+    "id": "mod_ilx:spikeblock",
+    "count": 1
+  }
+}

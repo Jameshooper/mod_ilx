@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "Items.ARROW",
+    "showParticles": true,
+    "actionSound": "CUSTOM:baaaaaam",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 0.6,
+    "damage": 19.900000000000002,
+    "knockback": 64,
+    "entityModel": "Default",
+    "customModelTexture": "asddfvc.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsEntity": "GoldenballBulletHitsBlock",
+    "onFlyingTick": "GoldenballWhileBulletFlyingTick"
+  }
+}

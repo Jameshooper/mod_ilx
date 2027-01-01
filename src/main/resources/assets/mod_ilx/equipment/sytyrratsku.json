@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mod_ilx:sytyrratsku"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mod_ilx:sytyrratsku"
+      }
+    ]
+  }
+}

@@ -1,30 +1,33 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Special",
     "renderType": 1,
+    "blockingRenderType": 0,
     "texture": "tttttttttttttttttttttttttttttttttntttttttt",
     "customModelName": "ampumis_jutu:default",
+    "blockingModelName": "Normal blocking",
     "name": "Tntgun",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Special",
-    "harvestLevel": 1,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 4.0,
     "usageCount": 15000,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "TntgunRightClickedInAir"
-    }
+    "onRightClickedInAir": "TntgunRightClickedInAir"
   }
 }

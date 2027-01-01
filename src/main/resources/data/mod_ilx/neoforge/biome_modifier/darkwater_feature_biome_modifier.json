@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:vaarametsa",
+  "features": "mod_ilx:darkwater_feature",
+  "step": "lakes"
+}

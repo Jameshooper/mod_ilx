@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potion",
   "definition": {
     "potionName": "Goldenpotion",
@@ -8,10 +8,9 @@
     "arrowName": "Arrow of Goldenpotion",
     "effects": [
       {
-        "effect": {
-          "value": "CUSTOM:Goldenpotion"
-        },
+        "effect": "CUSTOM:Goldenpotion",
         "duration": 3600,
+        "infinite": false,
         "amplifier": 0,
         "ambient": false,
         "showParticles": true

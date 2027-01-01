@@ -1,19 +1,18 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Blasting",
-    "xpReward": 6.0,
-    "cookingTime": 150,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 6.0,
+    "cookingTime": 150,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "blastingInputStack": {
-      "value": "CUSTOM:Blagaimnum"
-    },
-    "blastingReturnStack": {
-      "value": "CUSTOM:Blagaimnumingot"
-    },
+    "blastingInputStack": "CUSTOM:Blagaimnum",
+    "blastingReturnStack": "CUSTOM:Blagaimnumingot",
     "name": "mkwdkjs",
     "namespace": "mod"
   }

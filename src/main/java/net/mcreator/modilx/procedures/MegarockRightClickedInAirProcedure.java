@@ -1,99 +1,69 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.permissions.LevelBasedPermissionSet;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandSource;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.gen.feature.template.Template;
-import net.minecraft.world.gen.feature.template.PlacementSettings;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.Rotation;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.Mirror;
-import net.minecraft.util.DamageSource;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.ImmunetomegarockPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class MegarockRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure MegarockRightClickedInAir!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure MegarockRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure MegarockRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure MegarockRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure MegarockRightClickedInAir!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
 		if (!(entity.getDisplayName().getString()).equals("timit38")) {
-			if (entity.getPersistentData().getBoolean("stoned")) {
+			if (entity.getPersistentData().getBooleanOr("stoned", false)) {
 				{
 					Entity _ent = entity;
-					if (!_ent.world.isRemote && _ent.world.getServer() != null) {
-						_ent.world.getServer().getCommandManager().handleCommand(
-								_ent.getCommandSource().withFeedbackDisabled().withPermissionLevel(4), "fill ~1 ~1 ~1 ~-4 ~-4 ~-4 air");
+					if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
+						_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
+								LevelBasedPermissionSet.OWNER, _ent.level().getServer(), _ent), "fill ~1 ~1 ~1 ~-4 ~-4 ~-4 air");
 					}
 				}
-				if (entity instanceof LivingEntity) {
-					((LivingEntity) entity).removePotionEffect(ImmunetomegarockPotionEffect.potion);
-				}
-				entity.getPersistentData().putBoolean("stoned", (false));
+				if (entity instanceof LivingEntity _entity)
+					_entity.removeEffect(ModIlxModMobEffects.IMMUNETOMEGAROCK);
+				entity.getPersistentData().putBoolean("stoned", false);
 			} else {
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity)
-							.addPotionEffect(new EffectInstance(ImmunetomegarockPotionEffect.potion, (int) 999999999, (int) 1, (false), (false)));
-				if (world instanceof ServerWorld) {
-					Template template = ((ServerWorld) world).getStructureTemplateManager()
-							.getTemplateDefaulted(new ResourceLocation("mod_ilx", "megarock"));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.IMMUNETOMEGAROCK, 999999999, 1, false, false));
+				if (world instanceof ServerLevel _serverworld) {
+					StructureTemplate template = _serverworld.getStructureTemplateManager().getOrCreate(Identifier.fromNamespaceAndPath("mod_ilx", "megarock"));
 					if (template != null) {
-						template.func_237144_a_((ServerWorld) world, new BlockPos(x + 1, y + 1, z + 1),
-								new PlacementSettings().setRotation(Rotation.NONE).setMirror(Mirror.NONE).setChunk(null).setIgnoreEntities(false),
-								((World) world).rand);
+						template.placeInWorld(_serverworld, BlockPos.containing(x + 1, y + 1, z + 1), BlockPos.containing(x + 1, y + 1, z + 1), new StructurePlaceSettings().setRotation(Rotation.NONE).setMirror(Mirror.NONE).setIgnoreEntities(false),
+								_serverworld.getRandom(), 3);
 					}
 				}
-				entity.getPersistentData().putBoolean("stoned", (true));
+				entity.getPersistentData().putBoolean("stoned", true);
 			}
 		} else {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 0.6);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 0.6, false);
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 1, (float) 0.6);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 1, (float) 0.6, false);
+				}
 			}
-			entity.attackEntityFrom(DamageSource.OUT_OF_WORLD, (float) 30);
+			{
+				Entity _ent = entity;
+				if (_ent.level() instanceof ServerLevel _serverLevel) {
+					_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.FELL_OUT_OF_WORLD)), 30);
+				}
+			}
 		}
 	}
 }

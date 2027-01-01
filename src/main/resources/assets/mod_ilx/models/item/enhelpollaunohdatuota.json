@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/taa_on_vaikeempi_paiva_en_helpolla_unohda_tuota"
+    "layer0": "mod_ilx:item/taa_on_vaikeempi_paiva_en_helpolla_unohda_tuota"
   }
 }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "veryop",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:MagicaliumBlock"
-      },
-      {
-        "value": "Items.DRAGON_BREATH"
-      },
-      {
-        "value": "Blocks.NETHERITE_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Mustikka"
-      },
-      {
-        "value": "CUSTOM:Prupruttelu"
-      },
-      {
-        "value": "CUSTOM:Rainbowcrosaant"
-      },
-      {
-        "value": "CUSTOM:Sakunium"
-      },
-      {
-        "value": "CUSTOM:Ambush"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      }
+      "CUSTOM:MagicaliumBlock",
+      "Items.DRAGON_BREATH",
+      "Blocks.NETHERITE_BLOCK",
+      "CUSTOM:Mustikka",
+      "CUSTOM:Prupruttelu",
+      "CUSTOM:Rainbowcrosaant",
+      "CUSTOM:Sakunium",
+      "CUSTOM:Ambush",
+      "CUSTOM:Unoreverseblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ultraberry"
-    },
+    "recipeReturnStack": "CUSTOM:Ultraberry",
     "name": "recipeformodilx_25",
     "namespace": "mod"
   }

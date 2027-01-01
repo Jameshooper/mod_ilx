@@ -1,7 +1,7 @@
 {
   "parent": "block/fence_inventory",
   "textures": {
-    "texture": "mod_ilx:blocks/lally_planks",
-    "particle": "mod_ilx:blocks/lally_planks"
+    "texture": "mod_ilx:block/lally_planks",
+    "particle": "mod_ilx:block/lally_planks"
   }
 }

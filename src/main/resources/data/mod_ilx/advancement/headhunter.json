@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:rattlebones"
+    },
+    "title": {
+      "translate": "advancements.headhunter.title"
+    },
+    "description": {
+      "translate": "advancements.headhunter.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "headhunter_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 150
+  },
+  "parent": "mod_ilx:insanekiller"
+}

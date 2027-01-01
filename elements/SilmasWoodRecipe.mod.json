@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:SilmasLog"
-      },
-      {
-        "value": "CUSTOM:SilmasLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:SilmasLog"
-      },
-      {
-        "value": "CUSTOM:SilmasLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:SilmasLog",
+      "CUSTOM:SilmasLog",
+      "",
+      "CUSTOM:SilmasLog",
+      "CUSTOM:SilmasLog",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:SilmasWood"
-    },
+    "recipeReturnStack": "CUSTOM:SilmasWood",
     "name": "silmas_wood_recipe",
     "namespace": "mod"
   }

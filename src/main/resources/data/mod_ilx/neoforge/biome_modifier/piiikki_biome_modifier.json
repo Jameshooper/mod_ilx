@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:gd",
+  "features": "mod_ilx:piiikki",
+  "step": "vegetal_decoration"
+}

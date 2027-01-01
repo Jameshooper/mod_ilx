@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#c:sandstone/blocks",
+  "result": {
+    "id": "mod_ilx:chiselled_sand_stone_mod_ilx",
+    "count": 1
+  }
+}

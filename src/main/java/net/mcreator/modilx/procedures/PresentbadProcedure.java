@@ -1,277 +1,213 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.fml.network.NetworkHooks;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.LightningBolt;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.Explosion;
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.util.text.ITextComponent;
-import net.minecraft.util.math.vector.Vector3d;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.Hand;
-import net.minecraft.util.DamageSource;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.network.PacketBuffer;
-import net.minecraft.nbt.CompoundNBT;
-import net.minecraft.item.ItemStack;
-import net.minecraft.inventory.container.INamedContainerProvider;
-import net.minecraft.inventory.container.Container;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerInventory;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.passive.BatEntity;
-import net.minecraft.entity.monster.WitchEntity;
-import net.minecraft.entity.item.ItemEntity;
-import net.minecraft.entity.effect.LightningBoltEntity;
-import net.minecraft.entity.SpawnReason;
-import net.minecraft.entity.MobEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.ILivingEntityData;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.Entity;
-import net.minecraft.block.Blocks;
-
-import net.mcreator.modilx.potion.StopPotionEffect;
-import net.mcreator.modilx.potion.ConfushionPotionEffect;
-import net.mcreator.modilx.gui.MailedGui;
-import net.mcreator.modilx.entity.TosicringeEntity;
-import net.mcreator.modilx.block.PoopBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.world.inventory.MailedMenu;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModEntities;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
 import io.netty.buffer.Unpooled;
 
 public class PresentbadProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Presentbad!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Presentbad!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Presentbad!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Presentbad!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Presentbad!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Presentbad!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
 		if (Math.random() < 0) {
-			sourceentity.setMotionMultiplier(Blocks.AIR.getDefaultState(), new Vector3d(0.25D, (double) 0.05F, 0.25D));
+			sourceentity.makeStuckInBlock(Blocks.AIR.defaultBlockState(), new Vec3(0.25, 0.05, 0.25));
 		} else if (Math.random() < 0.05) {
-			sourceentity.attackEntityFrom(DamageSource.GENERIC, (float) 8);
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+			{
+				Entity _ent = sourceentity;
+				if (_ent.level() instanceof ServerLevel _serverLevel) {
+					_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.GENERIC)), 8);
+				}
+			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 1, 1, false);
+				}
 			}
 		} else if (Math.random() < 0.1) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:kaikupier")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:kaikupier")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:kaikupier")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:kaikupier")), SoundSource.NEUTRAL, 1, 1, false);
+				}
 			}
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PoopBlock.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.POOP.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		} else if (Math.random() < 0.15) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 220, (int) 1, (false), (false)));
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:scream")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:scream")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 220, 1, false, false));
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:scream")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:scream")), SoundSource.NEUTRAL, 1, 1, false);
+				}
 			}
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 440, (int) 1));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 440, 1));
 		} else if (Math.random() < 0.2) {
-			world.setBlockState(new BlockPos(x, 200, z), Blocks.CHIPPED_ANVIL.getDefaultState(), 3);
+			world.setBlock(BlockPos.containing(x, 200, z), Blocks.CHIPPED_ANVIL.defaultBlockState(), 3);
 		} else if (Math.random() < 0.25) {
-			if (entity instanceof LivingEntity) {
-				((LivingEntity) entity).swing(Hand.OFF_HAND, true);
-			}
+			if (entity instanceof LivingEntity _entity)
+				_entity.swing(InteractionHand.OFF_HAND, SwingAnimation.DEFAULT, true);
 		} else if (Math.random() < 0.3) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.WITHER, (int) 220, (int) 1, (true), (true)));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.WITHER, 220, 1, true, true));
 		} else if (Math.random() < 0.35) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.POISON, (int) 220, (int) 1, (true), (true)));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 220, 1, true, true));
 		} else if (Math.random() < 0.4) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:fart/pooooping")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:fart/pooooping")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:fart/pooooping")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:fart/pooooping")), SoundSource.NEUTRAL, 1, 1, false);
+				}
 			}
-			for (int index0 = 0; index0 < (int) (20); index0++) {
-				if (world instanceof World && !world.isRemote()) {
-					ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PoopBlock.block));
-					entityToSpawn.setPickupDelay((int) 10);
-					world.addEntity(entityToSpawn);
+			for (int _i1 = 0; _i1 < 20; _i1++) {
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.POOP.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
 				}
 			}
 		} else if (Math.random() < 0.45) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:fart/pooooping")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:fart/pooooping")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:fart/pooooping")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:fart/pooooping")), SoundSource.NEUTRAL, 1, 1, false);
+				}
 			}
-			for (int index1 = 0; index1 < (int) (20); index1++) {
-				if (world instanceof World && !world.isRemote()) {
-					ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PoopBlock.block));
-					entityToSpawn.setPickupDelay((int) 10);
-					world.addEntity(entityToSpawn);
+			for (int _i1 = 0; _i1 < 20; _i1++) {
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.POOP.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
 				}
 			}
 		} else if (Math.random() < 0.5) {
-			if (world instanceof ServerWorld) {
-				Entity entityToSpawn = new BatEntity(EntityType.BAT, (World) world);
-				entityToSpawn.setLocationAndAngles(x, y, z, world.getRandom().nextFloat() * 360F, 0);
-				if (entityToSpawn instanceof MobEntity)
-					((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world, world.getDifficultyForLocation(entityToSpawn.getPosition()),
-							SpawnReason.MOB_SUMMONED, (ILivingEntityData) null, (CompoundNBT) null);
-				world.addEntity(entityToSpawn);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:x")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:x")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
-			}
-		} else if (Math.random() < 0.55) {
-			if (world instanceof World && !((World) world).isRemote) {
-				((World) world).createExplosion(null, (int) x, (int) y, (int) z, (float) 4, Explosion.Mode.NONE);
-			}
-		} else if (Math.random() < 0.6) {
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(false);
-				((World) world).addEntity(_ent);
-			}
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 120, (int) 1));
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) 120, (int) 1));
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 120, (int) 1));
-		} else if (Math.random() < 0.65) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.BLINDNESS, (int) 120, (int) 1));
-		} else if (Math.random() < 0.7) {
-			sourceentity.setMotion(0, 1, 0);
-			sourceentity.fallDistance = (float) (20);
-		} else if (Math.random() < 0.75) {
-			if (sourceentity instanceof PlayerEntity) {
-				if (sourceentity instanceof PlayerEntity)
-					((PlayerEntity) sourceentity).getFoodStats().setFoodLevel((int) 0);
-				if (sourceentity instanceof PlayerEntity && !sourceentity.world.isRemote()) {
-					((PlayerEntity) sourceentity).sendStatusMessage(new StringTextComponent("need food"), (false));
+			if (world instanceof ServerLevel _level) {
+				Entity entityToSpawn = EntityTypes.BAT.spawn(_level, BlockPos.containing(x, y, z), EntitySpawnReason.MOB_SUMMONED);
+				if (entityToSpawn != null) {
+					entityToSpawn.setYRot(world.getRandom().nextFloat() * 360F);
 				}
 			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:x")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:x")), SoundSource.NEUTRAL, 1, 1, false);
+				}
+			}
+		} else if (Math.random() < 0.55) {
+			if (world instanceof Level _level && !_level.isClientSide())
+				_level.explode(null, x, y, z, 4, Level.ExplosionInteraction.NONE);
+		} else if (Math.random() < 0.6) {
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));;
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 120, 1));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 120, 1));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 120, 1));
+		} else if (Math.random() < 0.65) {
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 120, 1));
+		} else if (Math.random() < 0.7) {
+			sourceentity.setDeltaMovement(new Vec3(0, 1, 0));
+			sourceentity.fallDistance = 20;
+		} else if (Math.random() < 0.75) {
+			if (sourceentity instanceof Player) {
+				if (sourceentity instanceof Player _player)
+					_player.getFoodData().setFoodLevel(0);
+				if (sourceentity instanceof ServerPlayer _player)
+					_player.sendSystemMessage(Component.literal("need food"), false);
+			}
 		} else if (Math.random() < 0.8) {
-			sourceentity.setFire((int) 12);
+			sourceentity.igniteForSeconds(12);
 		} else if (Math.random() < 0.85) {
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(ConfushionPotionEffect.potion, (int) 400, (int) 1));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.CONFUSHION, 400, 1));
 		} else if (Math.random() < 0.9) {
-			if (sourceentity instanceof PlayerEntity) {
-				{
-					Entity _ent = sourceentity;
-					if (_ent instanceof ServerPlayerEntity) {
-						BlockPos _bpos = new BlockPos(x, y, z);
-						NetworkHooks.openGui((ServerPlayerEntity) _ent, new INamedContainerProvider() {
-							@Override
-							public ITextComponent getDisplayName() {
-								return new StringTextComponent("Mailed");
-							}
+			if (sourceentity instanceof Player) {
+				if (sourceentity instanceof ServerPlayer _ent) {
+					BlockPos _bpos = BlockPos.containing(x, y, z);
+					_ent.openMenu(new MenuProvider() {
+						@Override
+						public Component getDisplayName() {
+							return Component.literal("Mailed");
+						}
 
-							@Override
-							public Container createMenu(int id, PlayerInventory inventory, PlayerEntity player) {
-								return new MailedGui.GuiContainerMod(id, inventory, new PacketBuffer(Unpooled.buffer()).writeBlockPos(_bpos));
-							}
-						}, _bpos);
-					}
+						@Override
+						public boolean shouldTriggerClientSideContainerClosingOnOpen() {
+							return false;
+						}
+
+						@Override
+						public AbstractContainerMenu createMenu(int id, Inventory inventory, Player player) {
+							return new MailedMenu(id, inventory, new FriendlyByteBuf(Unpooled.buffer()).writeBlockPos(_bpos));
+						}
+					}, _bpos);
 				}
 			}
 		} else if (Math.random() < 0.95) {
-			if (world instanceof ServerWorld) {
-				Entity entityToSpawn = new WitchEntity(EntityType.WITCH, (World) world);
-				entityToSpawn.setLocationAndAngles(x, y, z, world.getRandom().nextFloat() * 360F, 0);
-				if (entityToSpawn instanceof MobEntity)
-					((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world, world.getDifficultyForLocation(entityToSpawn.getPosition()),
-							SpawnReason.MOB_SUMMONED, (ILivingEntityData) null, (CompoundNBT) null);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				Entity entityToSpawn = EntityTypes.WITCH.spawn(_level, BlockPos.containing(x, y, z), EntitySpawnReason.MOB_SUMMONED);
+				if (entityToSpawn != null) {
+					entityToSpawn.setYRot(world.getRandom().nextFloat() * 360F);
+				}
 			}
 		} else {
-			if (world instanceof ServerWorld) {
-				Entity entityToSpawn = new TosicringeEntity.CustomEntity(TosicringeEntity.entity, (World) world);
-				entityToSpawn.setLocationAndAngles(x, y, z, (float) 0, (float) 0);
-				entityToSpawn.setRenderYawOffset((float) 0);
-				entityToSpawn.setRotationYawHead((float) 0);
-				entityToSpawn.setMotion(0, 0.7, 0);
-				if (entityToSpawn instanceof MobEntity)
-					((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world, world.getDifficultyForLocation(entityToSpawn.getPosition()),
-							SpawnReason.MOB_SUMMONED, (ILivingEntityData) null, (CompoundNBT) null);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				Entity entityToSpawn = ModIlxModEntities.TOSICRINGE.get().spawn(_level, BlockPos.containing(x, y, z), EntitySpawnReason.MOB_SUMMONED);
+				if (entityToSpawn != null) {
+					entityToSpawn.setDeltaMovement(0, 0.7, 0);
+				}
 			}
 		}
-		if (!entity.world.isRemote())
-			entity.remove();
+		if (!entity.level().isClientSide())
+			entity.discard();
 	}
 }

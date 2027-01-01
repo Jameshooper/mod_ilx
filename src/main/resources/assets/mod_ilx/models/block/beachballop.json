@@ -1,14 +1,18 @@
 {
-  "parent": "forge:item/default",
-  "loader": "forge:composite",
-  "parts": {
+  "parent": "neoforge:item/default",
+  "loader": "neoforge:composite",
+  "children": {
     "part1": {
-      "loader": "forge:obj",
+      "loader": "neoforge:obj",
+      "render_type": "solid",
       "model": "mod_ilx:models/item/beachball.obj",
-      "ambientToFullbright": true
+      "emissive_ambient": true,
+      "textures": {
+        "particle": "mod_ilx:block/robloxbeachball"
+      }
     }
   },
   "textures": {
-    "particle": "mod_ilx:blocks/robloxbeachball"
+    "particle": "mod_ilx:block/robloxbeachball"
   }
 }

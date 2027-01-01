@@ -1,111 +1,69 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.Explosion;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.DamageSource;
-import net.minecraft.particles.ParticleTypes;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.core.particles.SimpleParticleType;
+import net.minecraft.core.particles.ParticleTypes;
 
-import net.mcreator.modilx.particle.FlamessParticle;
-import net.mcreator.modilx.ModIlxMod;
+import net.mcreator.modilx.init.ModIlxModParticleTypes;
 
-import java.util.stream.Collectors;
-import java.util.function.Function;
-import java.util.Map;
-import java.util.List;
 import java.util.Comparator;
 
 public class MeteoriittiOnEntityTickUpdateProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure MeteoriittiOnEntityTickUpdate!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure MeteoriittiOnEntityTickUpdate!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure MeteoriittiOnEntityTickUpdate!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure MeteoriittiOnEntityTickUpdate!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure MeteoriittiOnEntityTickUpdate!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity.isOnGround()) {
-			if (!entity.world.isRemote())
-				entity.remove();
+		if (entity.onGround()) {
+			if (!entity.level().isClientSide())
+				entity.discard();
 			{
-				List<Entity> _entfound = world
-						.getEntitiesWithinAABB(Entity.class,
-								new AxisAlignedBB(x - (2 / 2d), y - (2 / 2d), z - (2 / 2d), x + (2 / 2d), y + (2 / 2d), z + (2 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).collect(Collectors.toList());
-				for (Entity entityiterator : _entfound) {
-					entityiterator.attackEntityFrom(DamageSource.FALLING_BLOCK, (float) 8);
+				final Vec3 _center = new Vec3(x, y, z);
+				for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(2 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+					{
+						Entity _ent = entityiterator;
+						if (_ent.level() instanceof ServerLevel _serverLevel) {
+							_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.FALLING_BLOCK)), 8);
+						}
+					}
 				}
 			}
 			{
-				List<Entity> _entfound = world
-						.getEntitiesWithinAABB(Entity.class,
-								new AxisAlignedBB(x - (4 / 2d), y - (4 / 2d), z - (4 / 2d), x + (4 / 2d), y + (4 / 2d), z + (4 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).collect(Collectors.toList());
-				for (Entity entityiterator : _entfound) {
-					entityiterator.attackEntityFrom(DamageSource.FALLING_BLOCK, (float) 6);
+				final Vec3 _center = new Vec3(x, y, z);
+				for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(4 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+					{
+						Entity _ent = entityiterator;
+						if (_ent.level() instanceof ServerLevel _serverLevel) {
+							_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.FALLING_BLOCK)), 6);
+						}
+					}
 				}
 			}
 			{
-				List<Entity> _entfound = world
-						.getEntitiesWithinAABB(Entity.class,
-								new AxisAlignedBB(x - (8 / 2d), y - (8 / 2d), z - (8 / 2d), x + (8 / 2d), y + (8 / 2d), z + (8 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).collect(Collectors.toList());
-				for (Entity entityiterator : _entfound) {
-					entityiterator.attackEntityFrom(DamageSource.FALLING_BLOCK, (float) 2);
+				final Vec3 _center = new Vec3(x, y, z);
+				for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(8 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+					{
+						Entity _ent = entityiterator;
+						if (_ent.level() instanceof ServerLevel _serverLevel) {
+							_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.FALLING_BLOCK)), 2);
+						}
+					}
 				}
 			}
-			if (world instanceof World && !((World) world).isRemote) {
-				((World) world).createExplosion(null, (int) x, (int) y, (int) z, (float) 5, Explosion.Mode.NONE);
-			}
-			if (world instanceof World && !((World) world).isRemote) {
-				((World) world).createExplosion(null, (int) x, (int) y, (int) z, (float) 1, Explosion.Mode.BREAK);
-			}
+			if (world instanceof Level _level && !_level.isClientSide())
+				_level.explode(null, x, y, z, 5, Level.ExplosionInteraction.NONE);
+			if (world instanceof Level _level && !_level.isClientSide())
+				_level.explode(null, x, y, z, 1, Level.ExplosionInteraction.TNT);
 		}
-		entity.setMotion(0, (-2), 0);
-		if (world instanceof ServerWorld) {
-			((ServerWorld) world).spawnParticle(FlamessParticle.particle, x, y, z, (int) 20, 3, 3, 3, 0);
-		}
-		if (world instanceof ServerWorld) {
-			((ServerWorld) world).spawnParticle(ParticleTypes.LARGE_SMOKE, x, y, z, (int) 5, 3, 3, 3, 0);
-		}
+		entity.setDeltaMovement(new Vec3(0, (-2), 0));
+		if (world instanceof ServerLevel _level)
+			_level.sendParticles((SimpleParticleType) (ModIlxModParticleTypes.FLAMESS.get()), x, y, z, 20, 3, 3, 3, 0);
+		if (world instanceof ServerLevel _level)
+			_level.sendParticles(ParticleTypes.LARGE_SMOKE, x, y, z, 5, 3, 3, 3, 0);
 	}
 }

@@ -1,7 +1,7 @@
 {
   "parent": "block/cross",
   "textures": {
-    "cross": "mod_ilx:blocks/sdfsd",
-    "particle": "mod_ilx:blocks/sdfsd"
+    "cross": "mod_ilx:block/sdfsd",
+    "particle": "mod_ilx:block/sdfsd"
   }
 }

@@ -1,28 +1,17 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.network.ModIlxModVariables;
 
 public class Plus50Procedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Plus50!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
 		{
-			double _setval = ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-					.orElse(new ModIlxModVariables.PlayerVariables())).kills + 50);
-			entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-				capability.kills = _setval;
-				capability.syncPlayerVariables(entity);
-			});
+			ModIlxModVariables.PlayerVariables _vars = entity.getData(ModIlxModVariables.PLAYER_VARIABLES);
+			_vars.kills = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).kills + 50;
+			_vars.markSyncDirty();
 		}
 	}
 }

@@ -1,59 +1,65 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Kaupunki"
-      },
-      {
-        "value": "jungle"
-      },
-      {
-        "value": "jungle_edge"
-      },
-      {
-        "value": "mutated_forest"
-      },
-      {
-        "value": "void"
-      },
-      {
-        "value": "end_highlands"
-      }
+      "CUSTOM:Kaupunki",
+      "jungle",
+      "jungle_edge",
+      "mutated_forest",
+      "void",
+      "end_highlands"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Nether like gen",
-    "mainFillerBlock": {
-      "value": "CUSTOM:Likritiilki"
-    },
-    "fluidBlock": {
-      "value": "CUSTOM:Looloi"
-    },
+    "mainFillerBlock": "CUSTOM:Likritiilki",
+    "fluidBlock": "CUSTOM:Looloi",
+    "seaLevel": 32,
+    "generateOreVeins": false,
+    "generateAquifers": false,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
     "airColor": {
       "value": -5590292,
       "falpha": 0.0
     },
+    "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": false,
-    "isDark": false,
+    "ambientLight": 0.5,
     "doesWaterVaporize": false,
-    "sleepResult": "ALLOW",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": true,
     "hasSkyLight": false,
     "imitateOverworldBehaviour": false,
-    "portalFrame": {
-      "value": ""
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 11,
+    "maxMonsterSpawnLightLimit": 11,
+    "monsterSpawnBlockLightLimit": 15,
+    "portalFrame": "",
+    "portalParticles": "CUSTOM:Kylmyjaa",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Hekkora Portal Igniter",
-    "igniterTab": {
-      "value": "TOOLS"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "texture": "",
     "portalTexture": "",
     "enablePortal": false

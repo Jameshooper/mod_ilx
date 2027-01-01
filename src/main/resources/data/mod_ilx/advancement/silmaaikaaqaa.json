@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:rakaniislikru"
+    },
+    "title": {
+      "translate": "advancements.silmaaikaaqaa.title"
+    },
+    "description": {
+      "translate": "advancements.silmaaikaaqaa.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "silmaaikaaqaa_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:silmaaika"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:silmaat"
+}

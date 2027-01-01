@@ -1,14 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Slapbattles",
-    "groundBlock": {
-      "value": "Blocks.AIR"
-    },
-    "undergroundBlock": {
-      "value": "Blocks.AIR"
-    },
+    "groundBlock": "Blocks.AIR",
+    "undergroundBlock": "Blocks.AIR",
     "grassColor": {
       "value": -16711936,
       "falpha": 0.0
@@ -25,59 +21,52 @@
       "value": -16777012,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": "CUSTOM:biomemusicslabbattles"
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "CUSTOM:biomemusicslabbattles",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
     "rainingPossibility": 0.0,
     "temperature": 0.6,
-    "baseHeight": 0.1,
-    "heightVariation": 0.1,
     "spawnBiome": true,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 20,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 0,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 0,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 0,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.33333333333333337,
+      "max": 0.4666666666666667
+    },
+    "genHumidity": {
+      "min": -1.4,
+      "max": -0.6
+    },
+    "genContinentalness": {
+      "min": 0.10999999999999999,
+      "max": 0.91
+    },
+    "genErosion": {
+      "min": 0.4999999999999999,
+      "max": 1.2999999999999998
+    },
+    "genWeirdness": {
+      "min": -0.23471072773864743,
+      "max": 0.5652892722613526
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 0,
     "vanillaTreeType": "Default",
     "treeType": 0,
     "minHeight": 7,
-    "treeStem": {
-      "value": ""
-    },
-    "treeBranch": {
-      "value": ""
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": ""
-    },
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [],
     "spawnStronghold": false,
     "spawnMineshaft": false,
     "spawnMineshaftMesa": false,
@@ -98,93 +87,72 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [],
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Tosicringe"
-        },
+        "entity": "CUSTOM:Tosicringe",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 1,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Inho"
-        },
+        "entity": "CUSTOM:Inho",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 2,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Arsy"
-        },
+        "entity": "CUSTOM:Arsy",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 3,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Aija"
-        },
+        "entity": "CUSTOM:Aija",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 7,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Katra"
-        },
+        "entity": "CUSTOM:Katra",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 5,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Stiv"
-        },
+        "entity": "CUSTOM:Stiv",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 2,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "EntityGiantZombie"
-        },
+        "entity": "EntityGiantZombie",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 4,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "EntityZombie"
-        },
+        "entity": "EntityZombie",
         "minGroup": 1,
         "maxGroup": 4,
         "weight": 12,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "EntitySkeleton"
-        },
+        "entity": "EntitySkeleton",
         "minGroup": 1,
         "maxGroup": 2,
         "weight": 7,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Nokka"
-        },
+        "entity": "CUSTOM:Nokka",
         "minGroup": 1,
         "maxGroup": 1,
         "weight": 1,

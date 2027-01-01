@@ -1,34 +1,35 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "gtregf",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Hyhyliini sword",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Sword",
-    "harvestLevel": 5,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 9.0,
     "attackSpeed": 3.5,
     "enchantability": 13,
     "damageVsEntity": 16.5,
     "usageCount": 500,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
-      {
-        "value": "CUSTOM:Hyhyliini"
-      }
+      "CUSTOM:Hyhyliini"
     ],
     "immuneToFire": false,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onEntityHitWith": {
-      "name": "MikkikylmykkiliinimieksuLivingEntityIsHitWithTool"
-    }
+    "onEntityHitWith": "MikkikylmykkiliinimieksuLivingEntityIsHitWithTool"
   }
 }

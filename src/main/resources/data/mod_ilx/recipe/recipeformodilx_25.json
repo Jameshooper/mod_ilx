@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "veryop",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "mod_ilx:magicalium_block",
+    "b": "minecraft:dragon_breath",
+    "c": "minecraft:netherite_block",
+    "d": "mod_ilx:mustikka",
+    "e": "mod_ilx:prupruttelu",
+    "f": "mod_ilx:rainbowcrosaant",
+    "g": "mod_ilx:sakunium",
+    "h": "mod_ilx:ambush",
+    "i": "mod_ilx:unoreverseblock"
+  },
+  "result": {
+    "id": "mod_ilx:ultraberry",
+    "count": 1
+  }
+}

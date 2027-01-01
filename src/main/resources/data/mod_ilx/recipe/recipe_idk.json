@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    " bc",
+    " c "
+  ],
+  "key": {
+    "a": "mod_ilx:raha_5000",
+    "b": "mod_ilx:unium",
+    "c": "mod_ilx:blood_planks"
+  },
+  "result": {
+    "id": "mod_ilx:counter",
+    "count": 1
+  }
+}

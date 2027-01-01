@@ -1,0 +1,15 @@
+{
+  "type": "mod_ilx:structure_feature",
+  "structure": "mod_ilx:kuollupuu",
+  "random_rotation": true,
+  "random_mirror": true,
+  "ignored_blocks": [
+    "minecraft:structure_block",
+    "minecraft:air"
+  ],
+  "offset": [
+    0,
+    -1,
+    0
+  ]
+}

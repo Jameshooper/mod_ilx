@@ -1,7 +1,7 @@
 {
   "parent": "block/fence_inventory",
   "textures": {
-    "texture": "mod_ilx:blocks/silmas_planks",
-    "particle": "mod_ilx:blocks/silmas_planks"
+    "texture": "mod_ilx:block/silmas_planks",
+    "particle": "mod_ilx:block/silmas_planks"
   }
 }

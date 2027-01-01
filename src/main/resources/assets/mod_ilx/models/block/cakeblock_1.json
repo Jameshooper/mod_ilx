@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/kivakivaosa",
-    "up": "mod_ilx:blocks/kivakivaosa",
-    "north": "mod_ilx:blocks/cikkk",
-    "east": "mod_ilx:blocks/cikkk",
-    "south": "mod_ilx:blocks/cikkk",
-    "west": "mod_ilx:blocks/cikkk",
-    "particle": "mod_ilx:blocks/kivakivaosa"
+    "down": "mod_ilx:block/kivakivaosa",
+    "up": "mod_ilx:block/kivakivaosa",
+    "north": "mod_ilx:block/cikkk",
+    "east": "mod_ilx:block/cikkk",
+    "south": "mod_ilx:block/cikkk",
+    "west": "mod_ilx:block/cikkk",
+    "particle": "mod_ilx:block/kivakivaosa"
   }
 }

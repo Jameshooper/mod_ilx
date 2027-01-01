@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "veryop",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Allnotebooks"
-      },
-      {
-        "value": "CUSTOM:Warpspeed"
-      },
-      {
-        "value": "CUSTOM:Pruprupikseli"
-      },
-      {
-        "value": "Items.BLAZE_ROD"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.BLAZE_ROD"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Allnotebooks",
+      "CUSTOM:Warpspeed",
+      "CUSTOM:Pruprupikseli",
+      "Items.BLAZE_ROD",
+      "CUSTOM:Unobtainium",
+      "",
+      "Items.BLAZE_ROD",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ultimatepik"
-    },
+    "recipeReturnStack": "CUSTOM:Ultimatepik",
     "name": "oppickrecipe",
     "namespace": "mod"
   }

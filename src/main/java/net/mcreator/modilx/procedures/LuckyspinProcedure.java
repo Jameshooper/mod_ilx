@@ -1,735 +1,360 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.items.IItemHandlerModifiable;
-import net.minecraftforge.items.CapabilityItemHandler;
+import net.neoforged.neoforge.transfer.item.ItemUtil;
+import net.neoforged.neoforge.transfer.item.ItemResource;
+import net.neoforged.neoforge.transfer.ResourceHandler;
+import net.neoforged.neoforge.common.extensions.ILevelExtension;
+import net.neoforged.neoforge.capabilities.Capabilities;
 
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.tileentity.TileEntity;
-import net.minecraft.item.Items;
-import net.minecraft.item.ItemStack;
-import net.minecraft.block.Blocks;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.Container;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.core.BlockPos;
 
-import net.mcreator.modilx.world.BuyrandomitemsGameRule;
-import net.mcreator.modilx.item.WoahItem;
-import net.mcreator.modilx.item.UltrasugarItem;
-import net.mcreator.modilx.item.UltimatepikItem;
-import net.mcreator.modilx.item.TableflipItem;
-import net.mcreator.modilx.item.SilmooniItem;
-import net.mcreator.modilx.item.SillitikkuItem;
-import net.mcreator.modilx.item.RaketirepuItem;
-import net.mcreator.modilx.item.Raha500Item;
-import net.mcreator.modilx.item.Raha5000Item;
-import net.mcreator.modilx.item.Raha50000Item;
-import net.mcreator.modilx.item.Raha500000Item;
-import net.mcreator.modilx.item.Raha1000Item;
-import net.mcreator.modilx.item.Raha10000Item;
-import net.mcreator.modilx.item.PomppujalatItem;
-import net.mcreator.modilx.item.OverkillItem;
-import net.mcreator.modilx.item.NopeehakkuItem;
-import net.mcreator.modilx.item.NopeeboootsItem;
-import net.mcreator.modilx.item.LyikgryystallytliItem;
-import net.mcreator.modilx.item.LaskaItem;
-import net.mcreator.modilx.item.KillstreakItem;
-import net.mcreator.modilx.item.IceswordItem;
-import net.mcreator.modilx.item.GodsswordItem;
-import net.mcreator.modilx.item.GlowelektroniikkaItem;
-import net.mcreator.modilx.item.ExplodestickItem;
-import net.mcreator.modilx.item.ElektroniikkaItem;
-import net.mcreator.modilx.item.ElektrikkiyrItem;
-import net.mcreator.modilx.item.ERRORtoolItem;
-import net.mcreator.modilx.item.BlockstickItem;
-import net.mcreator.modilx.item.AlarolaItem;
-import net.mcreator.modilx.block.Suojelublocklvl3Block;
-import net.mcreator.modilx.block.Suojelublocklvl2Block;
-import net.mcreator.modilx.block.FeikkisolartomatomuussiBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.concurrent.atomic.AtomicReference;
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
+import net.mcreator.modilx.init.ModIlxModGameRules;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
 public class LuckyspinProcedure {
+	public static void execute(LevelAccessor world, double x, double y, double z) {
+		if ((world instanceof ServerLevel _serverLevelGR0 && _serverLevelGR0.getGameRules().get(ModIlxModGameRules.BUYRANDOMITEMS.get())) == true) {
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_1000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ULTRASUGAR.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.RAHA_500.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.LASKA.get()).copy();
+							_setstack.setCount(3);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.POMPPUJALAT_BOOTS.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(Items.NAME_TAG).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_5000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.KILLSTREAK.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.NOPEEBOOOTS_BOOTS.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ELEKTRIKKIYR.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.SILLITIKKU.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.SILMOONI.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_10000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ELEKTRIKKIYR.get()).copy();
+							_setstack.setCount(3);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ULTIMATEPIK.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.BLOCKSTICK.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.WOAH.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.TABLEFLIP.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_50000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.LYIKGRYYSTALLYTLI.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModBlocks.SUOJELUBLOCKLVL_2.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.WOAH.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.RAKETIREPU_CHESTPLATE.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.EXPLODESTICK.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_500000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.GODSSWORD.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModBlocks.SUOJELUBLOCKLVL_3.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.OVERKILL.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.GLOWELEKTRONIIKKA.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ERRO_RTOOL.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+			if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem() == ModIlxModItems.RAHA_1000.get() && (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 1).copy()).getItem() == Blocks.AIR.asItem()) {
+				if (world instanceof ServerLevel _serverLevel) {
+					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+					if (_be instanceof Container _container) {
+						_container.removeItem(0, 1);
+					}
+				}
+				if (Math.random() < 0.2) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ALAROLA.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.4) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ICESWORD.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.6) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModBlocks.FEIKKISOLARTOMATOMUUSSI.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else if (Math.random() < 0.8) {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.ELEKTRONIIKKA.get()).copy();
+							_setstack.setCount(5);
+							_container.setItem(1, _setstack);
+						}
+					}
+				} else {
+					if (world instanceof ServerLevel _serverLevel) {
+						BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
+						if (_be instanceof Container _container) {
+							ItemStack _setstack = new ItemStack(ModIlxModItems.NOPEEHAKKU.get()).copy();
+							_setstack.setCount(1);
+							_container.setItem(1, _setstack);
+						}
+					}
+				}
+			}
+		}
+	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Luckyspin!");
-			return;
+	private static ItemStack itemFromBlockInventory(LevelAccessor world, BlockPos pos, int slot) {
+		if (world instanceof ILevelExtension ext) {
+			ResourceHandler<ItemResource> itemHandler = ext.getCapability(Capabilities.Item.BLOCK, pos, null);
+			if (itemHandler != null)
+				return ItemUtil.getStack(itemHandler, slot);
 		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Luckyspin!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Luckyspin!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Luckyspin!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		if (world.getWorldInfo().getGameRulesInstance().getBoolean(BuyrandomitemsGameRule.gamerule) == true) {
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha1000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(UltrasugarItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(Raha500Item.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(LaskaItem.block);
-							_setstack.setCount((int) 3);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(PomppujalatItem.boots);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(Items.NAME_TAG);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha5000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(KillstreakItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(NopeeboootsItem.boots);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(ElektrikkiyrItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(SillitikkuItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(SilmooniItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha10000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(ElektrikkiyrItem.block);
-							_setstack.setCount((int) 3);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(UltimatepikItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(BlockstickItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(WoahItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(TableflipItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha50000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(LyikgryystallytliItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(Suojelublocklvl2Block.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(WoahItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(RaketirepuItem.body);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(ExplodestickItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha500000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(GodsswordItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(Suojelublocklvl3Block.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(OverkillItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(GlowelektroniikkaItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(ERRORtoolItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-			if ((new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (0))).getItem() == Raha1000Item.block && (new Object() {
-				public ItemStack getItemStack(BlockPos pos, int sltid) {
-					AtomicReference<ItemStack> _retval = new AtomicReference<>(ItemStack.EMPTY);
-					TileEntity _ent = world.getTileEntity(pos);
-					if (_ent != null) {
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							_retval.set(capability.getStackInSlot(sltid).copy());
-						});
-					}
-					return _retval.get();
-				}
-			}.getItemStack(new BlockPos(x, y, z), (int) (1))).getItem() == Blocks.AIR.asItem()) {
-				{
-					TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-					if (_ent != null) {
-						final int _sltid = (int) (0);
-						final int _amount = (int) 1;
-						_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-							if (capability instanceof IItemHandlerModifiable) {
-								ItemStack _stk = capability.getStackInSlot(_sltid).copy();
-								_stk.shrink(_amount);
-								((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _stk);
-							}
-						});
-					}
-				}
-				if (Math.random() < 0.2) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(AlarolaItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.4) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(IceswordItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.6) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(FeikkisolartomatomuussiBlock.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else if (Math.random() < 0.8) {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(ElektroniikkaItem.block);
-							_setstack.setCount((int) 5);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				} else {
-					{
-						TileEntity _ent = world.getTileEntity(new BlockPos(x, y, z));
-						if (_ent != null) {
-							final int _sltid = (int) (1);
-							final ItemStack _setstack = new ItemStack(NopeehakkuItem.block);
-							_setstack.setCount((int) 1);
-							_ent.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-								if (capability instanceof IItemHandlerModifiable) {
-									((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-								}
-							});
-						}
-					}
-				}
-			}
-		}
+		return ItemStack.EMPTY;
 	}
 }

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "siu",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:sugar",
+    "b": "mod_ilx:ultrasugar"
+  },
+  "result": {
+    "id": "mod_ilx:candycane_block",
+    "count": 2
+  }
+}

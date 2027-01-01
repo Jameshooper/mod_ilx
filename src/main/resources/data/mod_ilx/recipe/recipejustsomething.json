@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "idk2",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    " b",
+    "a "
+  ],
+  "key": {
+    "a": "mod_ilx:infinityblock",
+    "b": "mod_ilx:loopblock"
+  },
+  "result": {
+    "id": "mod_ilx:flash",
+    "count": 1
+  }
+}

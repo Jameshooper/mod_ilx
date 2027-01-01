@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:glovadust",
+    "b": "minecraft:gold_ingot",
+    "c": "minecraft:golden_sword"
+  },
+  "result": {
+    "id": "mod_ilx:goldentool",
+    "count": 1
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:AncientDust"
-            },
+            "item": "CUSTOM:AncientDust",
             "weight": 2,
             "minCount": 4,
             "maxCount": 6,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.SAND#0"
-            },
+            "item": "Blocks.SAND#0",
             "weight": 1,
             "minCount": 3,
             "maxCount": 5,
@@ -50,9 +46,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Lyikgryystallytli"
-            },
+            "item": "CUSTOM:Lyikgryystallytli",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,
@@ -64,9 +58,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Reversium"
-            },
+            "item": "CUSTOM:Reversium",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -78,9 +70,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.DIAMOND"
-            },
+            "item": "Items.DIAMOND",
             "weight": 9,
             "minCount": 1,
             "maxCount": 3,
@@ -92,9 +82,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.EMERALD"
-            },
+            "item": "Items.EMERALD",
             "weight": 15,
             "minCount": 4,
             "maxCount": 8,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Lakala"
-            },
+            "item": "CUSTOM:Lakala",
             "weight": 7,
             "minCount": 3,
             "maxCount": 4,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Old50"
-            },
+            "item": "CUSTOM:Old50",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Laska"
-            },
+            "item": "CUSTOM:Laska",
             "weight": 5,
             "minCount": 2,
             "maxCount": 4,
@@ -148,9 +130,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Uiiiiinium"
-            },
+            "item": "CUSTOM:Uiiiiinium",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,
@@ -171,9 +151,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:AncientStuff"
-            },
+            "item": "CUSTOM:AncientStuff",
             "weight": 16,
             "minCount": 2,
             "maxCount": 4,
@@ -185,9 +163,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:AncientRod"
-            },
+            "item": "CUSTOM:AncientRod",
             "weight": 5,
             "minCount": 1,
             "maxCount": 2,
@@ -199,9 +175,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Reversium"
-            },
+            "item": "CUSTOM:Reversium",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -213,9 +187,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Helppoooo"
-            },
+            "item": "CUSTOM:Helppoooo",
             "weight": 4,
             "minCount": 1,
             "maxCount": 1,
@@ -227,9 +199,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Loopblock"
-            },
+            "item": "CUSTOM:Loopblock",
             "weight": 7,
             "minCount": 1,
             "maxCount": 1,

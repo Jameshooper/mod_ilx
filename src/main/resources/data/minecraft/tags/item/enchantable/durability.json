@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:violetball",
+    "mod_ilx:gun",
+    "mod_ilx:twisted_substance",
+    "mod_ilx:mobcloneritem",
+    "mod_ilx:animalcloneritem",
+    "mod_ilx:explodestick",
+    "mod_ilx:goldenball",
+    "mod_ilx:antitimi_shield",
+    "mod_ilx:stun_ball_ranged",
+    "mod_ilx:notfor",
+    "mod_ilx:slapthrow",
+    "mod_ilx:pipeshooter"
+  ]
+}

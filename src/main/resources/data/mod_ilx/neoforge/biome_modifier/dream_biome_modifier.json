@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:slapbattles",
+  "spawners": {
+    "type": "mod_ilx:dream",
+    "weight": 12,
+    "count": 1
+  }
+}

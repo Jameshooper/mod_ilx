@@ -1,58 +1,32 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.chat.Component;
 
-import net.mcreator.modilx.potion.KillsPotionEffect;
-import net.mcreator.modilx.item.GoldentoolItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class CooldownPotionExpiresProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure CooldownPotionExpires!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
+		if ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 100
+				&& (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) > 74 && entity.isAlive()) {
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(Component.literal("ability is ready"), false);
+		} else if (hasEntityInInventory(entity, new ItemStack(ModIlxModItems.GOLDENTOOL.get()))) {
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(Component.literal("ability is ready"), true);
 		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(entity) < 100 && new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(entity) > 74 && entity.isAlive()) {
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent("ability is ready"), (false));
-			}
-		} else if ((entity instanceof PlayerEntity) ? ((PlayerEntity) entity).inventory.hasItemStack(new ItemStack(GoldentoolItem.block)) : false) {
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent("ability is ready"), (true));
-			}
-		}
+	}
+
+	private static boolean hasEntityInInventory(Entity entity, ItemStack itemstack) {
+		if (entity instanceof Player player)
+			return player.getInventory().contains(stack -> !stack.isEmpty() && ItemStack.isSameItem(stack, itemstack));
+		return false;
 	}
 }

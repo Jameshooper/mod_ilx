@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "biooo",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:notebook_2",
+    "mod_ilx:notebook_3",
+    "mod_ilx:notebookitem"
+  ],
+  "result": {
+    "id": "mod_ilx:allnotebooks",
+    "count": 1
+  }
+}

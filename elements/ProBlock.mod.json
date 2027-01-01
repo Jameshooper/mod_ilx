@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Blocks.CONCRETE#1"
-      },
-      {
-        "value": "CUSTOM:Nerdblock"
-      },
-      {
-        "value": "Blocks.CONCRETE#1"
-      },
-      {
-        "value": "Blocks.STAINED_GLASS#15"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "Blocks.STAINED_GLASS#15"
-      },
-      {
-        "value": "Blocks.CONCRETE#1"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "Blocks.CONCRETE#1"
-      }
+      "Blocks.CONCRETE#1",
+      "CUSTOM:Nerdblock",
+      "Blocks.CONCRETE#1",
+      "Blocks.STAINED_GLASS#15",
+      "CUSTOM:Blagaimnumingot",
+      "Blocks.STAINED_GLASS#15",
+      "Blocks.CONCRETE#1",
+      "CUSTOM:Unobtainium",
+      "Blocks.CONCRETE#1"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Proo"
-    },
+    "recipeReturnStack": "CUSTOM:Proo",
     "name": "pro_block",
     "namespace": "mod"
   }

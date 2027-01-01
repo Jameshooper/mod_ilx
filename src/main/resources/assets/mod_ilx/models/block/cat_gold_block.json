@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/catgold",
-    "up": "mod_ilx:blocks/catgold",
-    "north": "mod_ilx:blocks/catgold",
-    "east": "mod_ilx:blocks/catgold",
-    "south": "mod_ilx:blocks/catgold",
-    "west": "mod_ilx:blocks/catgold",
-    "particle": "mod_ilx:blocks/catgold"
+    "down": "mod_ilx:block/catgold",
+    "up": "mod_ilx:block/catgold",
+    "north": "mod_ilx:block/catgold",
+    "east": "mod_ilx:block/catgold",
+    "south": "mod_ilx:block/catgold",
+    "west": "mod_ilx:block/catgold",
+    "particle": "mod_ilx:block/catgold"
   }
 }

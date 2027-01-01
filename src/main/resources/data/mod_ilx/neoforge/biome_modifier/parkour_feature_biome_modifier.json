@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:baaad",
+  "features": "mod_ilx:parkour_feature",
+  "step": "underground_structures"
+}

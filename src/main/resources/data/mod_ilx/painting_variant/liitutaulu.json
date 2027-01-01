@@ -1,0 +1,13 @@
+{
+  "asset_id": "mod_ilx:liitutaulu",
+  "height": 2,
+  "width": 4,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.mod_ilx.liitutaulu.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.mod_ilx.liitutaulu.author"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "tryt.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 0.2,
     "height": 0.2,
-    "scale": 1.0,
+    "scale": {
+      "fixedValue": 1.0
+    },
+    "fixedScale": false,
     "speedFactor": 3.9,
     "gravity": -0.1,
     "maxAge": 15,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.01,
     "canCollide": false,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "OPAQUE"
   }
 }

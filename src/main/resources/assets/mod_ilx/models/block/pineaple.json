@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/ananas",
   "textures": {
-    "all": "mod_ilx:blocks/texture",
-    "particle": "mod_ilx:blocks/texture",
-    "0": "mod_ilx:blocks/texture"
+    "all": "mod_ilx:block/texture",
+    "particle": "mod_ilx:block/texture",
+    "0": "mod_ilx:block/texture"
   }
 }

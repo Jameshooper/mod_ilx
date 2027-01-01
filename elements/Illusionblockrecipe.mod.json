@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "blo",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Nerdblock"
-      },
-      {
-        "value": "CUSTOM:Manfaceblock"
-      },
-      {
-        "value": "CUSTOM:Nerdblock"
-      },
-      {
-        "value": "CUSTOM:Manfaceblock"
-      },
-      {
-        "value": "CUSTOM:Nerdblock"
-      },
-      {
-        "value": "CUSTOM:Manfaceblock"
-      },
-      {
-        "value": "CUSTOM:Nerdblock"
-      },
-      {
-        "value": "CUSTOM:Manfaceblock"
-      },
-      {
-        "value": "CUSTOM:Nerdblock"
-      }
+      "CUSTOM:Nerdblock",
+      "CUSTOM:Manfaceblock",
+      "CUSTOM:Nerdblock",
+      "CUSTOM:Manfaceblock",
+      "CUSTOM:Nerdblock",
+      "CUSTOM:Manfaceblock",
+      "CUSTOM:Nerdblock",
+      "CUSTOM:Manfaceblock",
+      "CUSTOM:Nerdblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Illusionblock"
-    },
+    "recipeReturnStack": "CUSTOM:Illusionblock",
     "name": "illusionblockrecipe",
     "namespace": "mod"
   }

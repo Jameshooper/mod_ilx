@@ -1,15 +1,15 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Tohkola",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "Blocks.SAND#0"
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "Blocks.SAND#0",
     "airColor": {
+      "value": -1713501,
+      "falpha": 0.0
+    },
+    "fogColor": {
       "value": -1713501,
       "falpha": 0.0
     },
@@ -21,59 +21,57 @@
       "value": -1713501,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
     "rainingPossibility": 0.5,
     "temperature": 0.5,
-    "baseHeight": 0.1,
-    "heightVariation": 0.2,
     "spawnBiome": true,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 23,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 4,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 0,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 0,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.46,
+      "max": 0.46
+    },
+    "genHumidity": {
+      "min": -0.46,
+      "max": 0.46
+    },
+    "genContinentalness": {
+      "min": 0.04999999999999999,
+      "max": 0.97
+    },
+    "genErosion": {
+      "min": 0.34,
+      "max": 1.26
+    },
+    "genWeirdness": {
+      "min": -0.832556781722068,
+      "max": 0.08744321827793194
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 36,
     "vanillaTreeType": "Big trees",
     "treeType": 1,
     "minHeight": 29,
-    "treeStem": {
-      "value": "CUSTOM:TohkowoodLog"
-    },
-    "treeBranch": {
-      "value": "CUSTOM:TohkowoodLeaves"
-    },
-    "treeVines": {
-      "value": "CUSTOM:TohkowoodLeaves"
-    },
-    "treeFruits": {
-      "value": "CUSTOM:Tohkorym"
-    },
+    "treeStem": "CUSTOM:TohkowoodLog",
+    "treeBranch": "CUSTOM:TohkowoodLeaves",
+    "treeVines": "CUSTOM:TohkowoodLeaves",
+    "treeFruits": "CUSTOM:Tohkorym",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass"
+    ],
     "spawnStronghold": false,
     "spawnMineshaft": false,
     "spawnMineshaftMesa": false,
@@ -94,16 +92,9 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Otokka"
-        },
+        "entity": "CUSTOM:Otokka",
         "minGroup": 4,
         "maxGroup": 4,
         "weight": 11,

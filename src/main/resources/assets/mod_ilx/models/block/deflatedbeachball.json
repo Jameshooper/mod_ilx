@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/deflatedbeachball",
   "textures": {
-    "all": "mod_ilx:blocks/texturedeflatedbeachball",
-    "particle": "mod_ilx:blocks/texturedeflatedbeachball",
-    "0": "mod_ilx:blocks/texturedeflatedbeachball"
+    "all": "mod_ilx:block/texturedeflatedbeachball",
+    "particle": "mod_ilx:block/texturedeflatedbeachball",
+    "0": "mod_ilx:block/texturedeflatedbeachball"
   }
 }

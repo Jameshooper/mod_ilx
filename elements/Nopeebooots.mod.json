@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "armor",
   "definition": {
     "enableHelmet": false,
@@ -10,21 +10,27 @@
     "textureLeggings": "",
     "enableBoots": true,
     "textureBoots": "nopee_boots",
-    "onBootsTick": {
-      "name": "NopeeboootsBootsTickEvent"
-    },
-    "creativeTab": {
-      "value": "COMBAT"
-    },
+    "onBootsTick": "NopeeboootsBootsTickEvent",
+    "creativeTabs": [
+      "COMBAT"
+    ],
     "armorTextureFile": "nopee",
     "helmetName": "Nopeebooots Helmet",
     "bodyName": "Nopeebooots Body",
     "leggingsName": "Nopeebooots Leggings",
     "bootsName": "Nopeebooots Boots",
-    "helmetSpecialInfo": [],
-    "bodySpecialInfo": [],
-    "leggingsSpecialInfo": [],
-    "bootsSpecialInfo": [],
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
     "helmetModelName": "Default",
     "helmetModelPart": "Helmet",
     "helmetModelTexture": "From armor",
@@ -41,6 +47,18 @@
     "bootsModelPartL": "Boots L",
     "bootsModelPartR": "Boots R",
     "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetTranslucency": false,
+    "bodyTranslucency": false,
+    "leggingsTranslucency": false,
+    "bootsTranslucency": false,
     "helmetImmuneToFire": false,
     "bodyImmuneToFire": false,
     "leggingsImmuneToFire": false,
@@ -53,13 +71,11 @@
     "enchantability": 9,
     "toughness": 5.6,
     "knockbackResistance": 1.5,
-    "equipSound": {
-      "value": ""
-    },
+    "equipSound": "",
     "repairItems": [
-      {
-        "value": "CUSTOM:Raha50"
-      }
-    ]
+      "CUSTOM:Raha50"
+    ],
+    "rarity": "COMMON",
+    "attributeModifiers": []
   }
 }

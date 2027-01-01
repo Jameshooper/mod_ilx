@@ -1,0 +1,20 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:extre",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:lollomaha",
+    "mod_ilx:gd",
+    "mod_ilx:saulibiome",
+    "swamp",
+    "forest",
+    "river",
+    "plains",
+    "desert"
+  ],
+  "spawners": {
+    "type": "mod_ilx:muurkanut",
+    "weight": 7,
+    "count": 4
+  }
+}

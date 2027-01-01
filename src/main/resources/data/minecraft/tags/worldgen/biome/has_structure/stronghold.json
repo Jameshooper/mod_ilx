@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:timibiome",
+    "mod_ilx:bloodbiome",
+    "mod_ilx:magical_woods",
+    "mod_ilx:lokko",
+    "mod_ilx:ohiobiome",
+    "mod_ilx:volcano_biome",
+    "mod_ilx:fruitbiome"
+  ]
+}

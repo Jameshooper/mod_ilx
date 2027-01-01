@@ -1,22 +1,19 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Smithing",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "mastery",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "smithingInputStack": {
-      "value": "CUSTOM:Stun"
-    },
-    "smithingInputAdditionStack": {
-      "value": "CUSTOM:TheMastery"
-    },
-    "smithingReturnStack": {
-      "value": "CUSTOM:Stunmastered"
-    },
+    "smithingInputStack": "CUSTOM:Stun",
+    "smithingInputAdditionStack": "CUSTOM:TheMastery",
+    "smithingReturnStack": "CUSTOM:Stunmastered",
     "name": "masteredstun_recipe",
     "namespace": "mod"
   }

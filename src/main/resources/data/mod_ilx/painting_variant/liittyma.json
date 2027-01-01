@@ -1,0 +1,13 @@
+{
+  "asset_id": "mod_ilx:liittyma",
+  "height": 1,
+  "width": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.mod_ilx.liittyma.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.mod_ilx.liittyma.author"
+  }
+}

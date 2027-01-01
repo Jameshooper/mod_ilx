@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lollll",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    "b  "
+  ],
+  "key": {
+    "a": "minecraft:cake",
+    "b": "mod_ilx:titan_ingot",
+    "c": "mod_ilx:unobtainium",
+    "d": "mod_ilx:sakunaama"
+  },
+  "result": {
+    "id": "mod_ilx:makeitcake",
+    "count": 1
+  }
+}

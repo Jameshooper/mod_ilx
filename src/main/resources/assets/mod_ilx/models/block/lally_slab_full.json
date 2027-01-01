@@ -1,8 +1,9 @@
 {
   "parent": "block/cube_bottom_top",
   "textures": {
-    "bottom": "mod_ilx:blocks/lally_planks",
-    "top": "mod_ilx:blocks/lally_planks",
-    "side": "mod_ilx:blocks/lally_planks"
+    "particle": "mod_ilx:block/lally_planks",
+    "bottom": "mod_ilx:block/lally_planks",
+    "top": "mod_ilx:block/lally_planks",
+    "side": "mod_ilx:block/lally_planks"
   }
 }

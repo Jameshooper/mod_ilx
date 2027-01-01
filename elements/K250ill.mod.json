@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "K 2 5 0ill",
@@ -9,12 +9,11 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": false,
+    "mobEffectCategory": "NEUTRAL",
     "renderStatusInInventory": false,
     "renderStatusInHUD": false,
-    "onExpired": {
-      "name": "K250illPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onExpired": "K250illPotionExpires"
   }
 }

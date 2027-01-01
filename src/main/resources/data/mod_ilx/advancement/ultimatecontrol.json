@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:willget"
+    },
+    "title": {
+      "translate": "advancements.ultimatecontrol.title"
+    },
+    "description": {
+      "translate": "advancements.ultimatecontrol.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "ultimatecontrol_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:reverseincidentbadge"
+}

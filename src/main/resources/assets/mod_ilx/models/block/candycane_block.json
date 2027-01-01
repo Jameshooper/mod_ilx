@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/candycaneblocktexture",
-    "up": "mod_ilx:blocks/candycaneblocktexture",
-    "north": "mod_ilx:blocks/candycaneblocktexture",
-    "east": "mod_ilx:blocks/candycaneblocktexture",
-    "south": "mod_ilx:blocks/candycaneblocktexture",
-    "west": "mod_ilx:blocks/candycaneblocktexture",
-    "particle": "mod_ilx:blocks/candycaneblocktexture"
+    "down": "mod_ilx:block/candycaneblocktexture",
+    "up": "mod_ilx:block/candycaneblocktexture",
+    "north": "mod_ilx:block/candycaneblocktexture",
+    "east": "mod_ilx:block/candycaneblocktexture",
+    "south": "mod_ilx:block/candycaneblocktexture",
+    "west": "mod_ilx:block/candycaneblocktexture",
+    "particle": "mod_ilx:block/candycaneblocktexture"
   }
 }

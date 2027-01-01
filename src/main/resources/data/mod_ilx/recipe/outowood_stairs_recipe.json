@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:outowood_planks"
+  },
+  "result": {
+    "id": "mod_ilx:outowood_stairs",
+    "count": 4
+  }
+}

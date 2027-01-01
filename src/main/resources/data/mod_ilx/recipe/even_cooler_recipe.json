@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "flex",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:raha_1000000",
+    "b": "minecraft:gold_block",
+    "c": "mod_ilx:goldentool"
+  },
+  "result": {
+    "id": "mod_ilx:theflex",
+    "count": 1
+  }
+}

@@ -1,0 +1,1 @@
+give @a mod_ilx:kuksu_boots 1

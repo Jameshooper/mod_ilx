@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/rtuuyu",
-    "up": "mod_ilx:blocks/rtuuyu",
-    "north": "mod_ilx:blocks/rtuuyu",
-    "east": "mod_ilx:blocks/rtuuyu",
-    "south": "mod_ilx:blocks/rtuuyu",
-    "west": "mod_ilx:blocks/rtuuyu",
-    "particle": "mod_ilx:blocks/rtuuyu"
+    "down": "mod_ilx:block/rtuuyu",
+    "up": "mod_ilx:block/rtuuyu",
+    "north": "mod_ilx:block/rtuuyu",
+    "east": "mod_ilx:block/rtuuyu",
+    "south": "mod_ilx:block/rtuuyu",
+    "west": "mod_ilx:block/rtuuyu",
+    "particle": "mod_ilx:block/rtuuyu"
   }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "block/template_fence_gate_open",
   "textures": {
-    "texture": "mod_ilx:blocks/vaara_planks"
+    "texture": "mod_ilx:block/vaara_planks",
+    "particle": "mod_ilx:block/vaara_planks"
   }
 }

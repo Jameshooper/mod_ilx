@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:inf",
+    "mod_ilx:bloodbiome"
+  ],
+  "features": "mod_ilx:isosaar_feature",
+  "step": "raw_generation"
+}

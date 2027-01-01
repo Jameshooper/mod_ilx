@@ -1,109 +1,66 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.monster.ZombieEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.monster.zombie.Zombie;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
 
-import net.mcreator.modilx.potion.ToxiphobiaPotionEffect;
-import net.mcreator.modilx.potion.PyrophobiaPotionEffect;
-import net.mcreator.modilx.potion.PharmacophobiaPotionEffect;
-import net.mcreator.modilx.potion.OdontophobiaPotionEffect;
-import net.mcreator.modilx.potion.GelotophobiaPotionEffect;
-import net.mcreator.modilx.potion.ClaustrophobiaPotionEffect;
-import net.mcreator.modilx.potion.ArachnophobiaPotionEffect;
-import net.mcreator.modilx.potion.AchluophobiaPotionEffect;
-import net.mcreator.modilx.item.FobiasitemItem;
-import net.mcreator.modilx.ModIlxMod;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 
-import java.util.Map;
-import java.util.HashMap;
+import javax.annotation.Nullable;
 
+@EventBusSubscriber
 public class PhopiasitemzombiehitsProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onEntityAttacked(LivingAttackEvent event) {
-			if (event != null && event.getEntity() != null) {
-				Entity entity = event.getEntity();
-				Entity sourceentity = event.getSource().getTrueSource();
-				Entity immediatesourceentity = event.getSource().getImmediateSource();
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				double amount = event.getAmount();
-				World world = entity.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("amount", amount);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("sourceentity", sourceentity);
-				dependencies.put("immediatesourceentity", immediatesourceentity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
+	@SubscribeEvent
+	public static void onEntityAttacked(LivingIncomingDamageEvent event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getEntity().level(), event.getEntity(), event.getSource().getEntity());
 		}
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Phopiasitemzombiehits!");
+	public static void execute(LevelAccessor world, Entity entity, Entity sourceentity) {
+		execute(null, world, entity, sourceentity);
+	}
+
+	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Phopiasitemzombiehits!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Phopiasitemzombiehits!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
 		double randomNumberValue = 0;
-		if (sourceentity instanceof ZombieEntity
-				&& ((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
-						.getItem() == FobiasitemItem.block) {
-			if (!world.isRemote()) {
+		if (sourceentity instanceof Zombie && (sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.FOBIASITEM.get()) {
+			if (!world.isClientSide()) {
 				randomNumberValue = Math.floor(Math.random() * 8);
 				if (randomNumberValue == 0) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(ArachnophobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.ARACHNOPHOBIA, 200, 1));
 				} else if (randomNumberValue == 1) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(AchluophobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.ACHLUOPHOBIA, 200, 1));
 				} else if (randomNumberValue == 2) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(ClaustrophobiaPotionEffect.potion, (int) 300, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.CLAUSTROPHOBIA, 300, 1));
 				} else if (randomNumberValue == 3) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(OdontophobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.ODONTOPHOBIA, 200, 1));
 				} else if (randomNumberValue == 4) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(GelotophobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.GELOTOPHOBIA, 200, 1));
 				} else if (randomNumberValue == 5) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(PharmacophobiaPotionEffect.potion, (int) 400, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.PHARMACOPHOBIA, 400, 1));
 				} else if (randomNumberValue == 6) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(PyrophobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.PYROPHOBIA, 200, 1));
 				} else {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity).addPotionEffect(new EffectInstance(ToxiphobiaPotionEffect.potion, (int) 200, (int) 1));
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.TOXIPHOBIA, 200, 1));
 				}
 			}
 		}

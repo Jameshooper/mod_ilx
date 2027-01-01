@@ -1,25 +1,15 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.entity.Entity;
 
 public class UndetectableEffectStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure UndetectableEffectStartedapplied!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
 		if (entity.isAlive()) {
-			for (net.minecraft.entity.MobEntity mob : entity.world.getEntitiesWithinAABB(net.minecraft.entity.MobEntity.class,
-					entity.getBoundingBox().grow(64), e -> true)) {
-				if (mob.getAttackTarget() == entity) {
-					mob.setAttackTarget(null);
+			for (net.minecraft.world.entity.Mob mob : entity.level().getEntitiesOfClass(net.minecraft.world.entity.Mob.class, entity.getBoundingBox().inflate(64), e -> true)) {
+				if (mob.getTarget() == entity) {
+					mob.setTarget(null);
 				}
 			}
 		}

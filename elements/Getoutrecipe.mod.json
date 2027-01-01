@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Raheli3"
-      },
-      {
-        "value": "CUSTOM:Raheli3"
-      },
-      {
-        "value": "CUSTOM:Raheli3"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Haavaitem"
-      },
-      {
-        "value": "CUSTOM:Allnotebooks"
-      },
-      {
-        "value": "CUSTOM:Haavaitem"
-      }
+      "CUSTOM:Raheli3",
+      "CUSTOM:Raheli3",
+      "CUSTOM:Raheli3",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Magicalium",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Haavaitem",
+      "CUSTOM:Allnotebooks",
+      "CUSTOM:Haavaitem"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:GetOut"
-    },
+    "recipeReturnStack": "CUSTOM:GetOut",
     "name": "getoutrecipe",
     "namespace": "mod"
   }

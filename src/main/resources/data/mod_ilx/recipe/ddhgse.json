@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:blood_planks",
+    "b": "mod_ilx:redailii"
+  },
+  "result": {
+    "id": "mod_ilx:plodayre",
+    "count": 1
+  }
+}

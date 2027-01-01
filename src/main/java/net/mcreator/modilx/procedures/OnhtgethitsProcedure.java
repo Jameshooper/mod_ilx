@@ -1,56 +1,33 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.World;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.ModIlxMod;
+import javax.annotation.Nullable;
 
-import java.util.Map;
-import java.util.HashMap;
-
+@EventBusSubscriber
 public class OnhtgethitsProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onEntityAttacked(LivingAttackEvent event) {
-			if (event != null && event.getEntity() != null) {
-				Entity entity = event.getEntity();
-				Entity sourceentity = event.getSource().getTrueSource();
-				Entity immediatesourceentity = event.getSource().getImmediateSource();
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				double amount = event.getAmount();
-				World world = entity.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("amount", amount);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("sourceentity", sourceentity);
-				dependencies.put("immediatesourceentity", immediatesourceentity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
+	@SubscribeEvent
+	public static void onEntityAttacked(LivingIncomingDamageEvent event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getSource().getEntity());
 		}
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Onhtgethits!");
+	public static void execute(Entity sourceentity) {
+		execute(null, sourceentity);
+	}
+
+	private static void execute(@Nullable Event event, Entity sourceentity) {
+		if (sourceentity == null)
 			return;
-		}
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
-		if (sourceentity instanceof PlayerEntity) {
-			sourceentity.getPersistentData().putDouble("hits", (sourceentity.getPersistentData().getDouble("hits") + 1));
+		if (sourceentity instanceof Player) {
+			sourceentity.getPersistentData().putDouble("hits", (sourceentity.getPersistentData().getDoubleOr("hits", 0) + 1));
 		}
 	}
 }

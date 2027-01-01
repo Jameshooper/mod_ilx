@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "onethousandkillsabilitytexture.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 6.0,
     "height": 6.0,
-    "scale": 7.0,
+    "scale": {
+      "fixedValue": 7.0
+    },
+    "fixedScale": false,
     "speedFactor": 1.0,
     "gravity": 0.0,
     "maxAge": 20,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.0,
     "canCollide": false,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "TRANSLUCENT"
   }
 }

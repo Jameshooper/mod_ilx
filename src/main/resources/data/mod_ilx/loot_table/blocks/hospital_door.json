@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/hospital_door",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mod_ilx:hospital_door",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mod_ilx:hospital_door",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

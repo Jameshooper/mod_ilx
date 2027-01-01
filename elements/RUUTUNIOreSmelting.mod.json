@@ -1,51 +1,30 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Smelting",
-    "xpReward": 1.0499999999999998,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0499999999999998,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": ""
-    },
-    "smeltingInputStack": {
-      "value": "CUSTOM:RUUTUNIOre"
-    },
-    "smeltingReturnStack": {
-      "value": "CUSTOM:RUUTUNIIngot"
-    },
+    "recipeReturnStack": "",
+    "smeltingInputStack": "CUSTOM:RUUTUNIOre",
+    "smeltingReturnStack": "CUSTOM:RUUTUNIIngot",
     "name": "ruutuni_ore_smelting",
     "namespace": "mod"
   }

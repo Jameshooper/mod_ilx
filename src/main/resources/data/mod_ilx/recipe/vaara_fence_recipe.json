@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:vaara_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:vaara_fence",
+    "count": 3
+  }
+}

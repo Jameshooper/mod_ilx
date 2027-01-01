@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lanarecipe",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "abd"
+  ],
+  "key": {
+    "a": "mod_ilx:elektroniikka",
+    "b": "mod_ilx:raha_100",
+    "c": "mod_ilx:lana",
+    "d": "mod_ilx:lakala"
+  },
+  "result": {
+    "id": "mod_ilx:lanayper",
+    "count": 6
+  }
+}

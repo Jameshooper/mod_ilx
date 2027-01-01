@@ -1,0 +1,12 @@
+{
+  "type": "mod_ilx:structure_feature",
+  "structure": "mod_ilx:pyramidebutbetter",
+  "random_rotation": true,
+  "random_mirror": true,
+  "ignored_blocks": "minecraft:structure_block",
+  "offset": [
+    0,
+    -6,
+    0
+  ]
+}

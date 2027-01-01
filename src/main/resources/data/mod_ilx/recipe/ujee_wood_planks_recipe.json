@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#forge:ujee_wood_log"
+  ],
+  "result": {
+    "id": "mod_ilx:ujee_wood_planks",
+    "count": 4
+  }
+}

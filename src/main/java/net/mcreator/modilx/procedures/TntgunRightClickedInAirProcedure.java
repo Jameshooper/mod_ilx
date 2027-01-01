@@ -1,28 +1,53 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.registries.Registries;
 
-import net.mcreator.modilx.item.TntItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Random;
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModEntities;
+import net.mcreator.modilx.entity.TntProjectileEntity;
 
 public class TntgunRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure TntgunRightClickedInAir!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof LivingEntity) {
-			LivingEntity _ent = (LivingEntity) entity;
-			if (!_ent.world.isRemote()) {
-				TntItem.shoot(_ent.world, _ent, new Random(), 1, 5, 5);
+		{
+			Entity _shootFrom = entity;
+			Level projectileLevel = _shootFrom.level();
+			if (!projectileLevel.isClientSide()) {
+				Projectile _entityToSpawn = initArrowProjectile(new TntProjectileEntity(ModIlxModEntities.TNT_PROJECTILE.get(), 0, 0, 0, projectileLevel, createArrowWeaponItemStack(projectileLevel, 5, (byte) 0)), entity, 5, true, false, false,
+						AbstractArrow.Pickup.DISALLOWED);
+				_entityToSpawn.setPos(_shootFrom.getX(), _shootFrom.getEyeY() - 0.1, _shootFrom.getZ());
+				_entityToSpawn.shoot(_shootFrom.getLookAngle().x, _shootFrom.getLookAngle().y, _shootFrom.getLookAngle().z, 1, 0);
+				projectileLevel.addFreshEntity(_entityToSpawn);
 			}
 		}
+	}
+
+	private static AbstractArrow initArrowProjectile(AbstractArrow entityToSpawn, Entity shooter, float damage, boolean silent, boolean fire, boolean particles, AbstractArrow.Pickup pickup) {
+		entityToSpawn.setOwner(shooter);
+		entityToSpawn.setBaseDamage(damage);
+		if (silent)
+			entityToSpawn.setSilent(true);
+		if (fire)
+			entityToSpawn.igniteForSeconds(100);
+		if (particles)
+			entityToSpawn.setCritArrow(true);
+		entityToSpawn.pickup = pickup;
+		return entityToSpawn;
+	}
+
+	private static ItemStack createArrowWeaponItemStack(Level level, int knockback, byte piercing) {
+		ItemStack weapon = new ItemStack(Items.ARROW);
+		if (knockback > 0)
+			weapon.enchant(level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK), knockback);
+		if (piercing > 0)
+			weapon.enchant(level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.PIERCING), piercing);
+		return weapon;
 	}
 }

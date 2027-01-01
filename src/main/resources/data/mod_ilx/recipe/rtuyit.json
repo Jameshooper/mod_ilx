@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hullut",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ddd",
+    "de "
+  ],
+  "key": {
+    "a": "mod_ilx:titan_ingot",
+    "b": "mod_ilx:laika",
+    "c": "mod_ilx:silver",
+    "d": "mod_ilx:blagaimnumingot",
+    "e": "mod_ilx:elektroniikka"
+  },
+  "result": {
+    "id": "mod_ilx:moninaari",
+    "count": 1
+  }
+}

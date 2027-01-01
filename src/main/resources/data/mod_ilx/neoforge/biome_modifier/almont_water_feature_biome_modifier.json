@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:magical_woods",
+  "features": "mod_ilx:almont_water_feature",
+  "step": "lakes"
+}

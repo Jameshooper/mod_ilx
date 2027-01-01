@@ -1,39 +1,27 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
+import net.neoforged.neoforge.event.tick.LevelTickEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
 
-import net.mcreator.modilx.ModIlxMod;
+import javax.annotation.Nullable;
 
-import java.util.Map;
-import java.util.HashMap;
-
+@EventBusSubscriber
 public class TnttykkiNaturalEntitySpawningConditionProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onWorldTick(TickEvent.WorldTickEvent event) {
-			if (event.phase == TickEvent.Phase.END) {
-				IWorld world = event.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("world", world);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
-		}
+	@SubscribeEvent
+	public static void onWorldTick(LevelTickEvent.Post event) {
+		execute(event, event.getLevel());
 	}
 
-	public static boolean executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure TnttykkiNaturalEntitySpawningCondition!");
-			return false;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		return !((world instanceof World) ? ((World) world).isDaytime() : false);
+	public static boolean execute(LevelAccessor world) {
+		return execute(null, world);
+	}
+
+	private static boolean execute(@Nullable Event event, LevelAccessor world) {
+		return !(world instanceof Level _lvl0 && _lvl0.isBrightOutside());
 	}
 }

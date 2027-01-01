@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "mod_ilx:ruutuni_ingot",
+    "b": "mod_ilx:gtf",
+    "c": "mod_ilx:beemium",
+    "d": "mod_ilx:haaheli",
+    "e": "mod_ilx:lola",
+    "f": "minecraft:bucket"
+  },
+  "result": {
+    "id": "mod_ilx:lotso",
+    "count": 1
+  }
+}

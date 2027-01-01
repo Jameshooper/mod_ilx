@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -15,9 +15,9 @@
         "data": {
           "image": "popiiiyy.png",
           "use1Xscale": false,
-          "name": "popiiiyy.png",
           "x": 222,
-          "y": 71
+          "y": 71,
+          "locked": false
         }
       },
       {
@@ -26,16 +26,21 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "color": {
             "value": -16716033,
             "falpha": 0.0
           },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 178,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
@@ -43,9 +48,9 @@
         "data": {
           "image": "erytreyh.png",
           "use1Xscale": false,
-          "name": "erytreyh.png",
           "x": 198,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
@@ -53,9 +58,9 @@
         "data": {
           "image": "popiiiyy.png",
           "use1Xscale": false,
-          "name": "popiiiyy.png",
           "x": 213,
-          "y": 79
+          "y": 79,
+          "locked": false
         }
       },
       {
@@ -63,9 +68,9 @@
         "data": {
           "image": "popiiiyy.png",
           "use1Xscale": false,
-          "name": "popiiiyy.png",
           "x": 213,
-          "y": 62
+          "y": 62,
+          "locked": false
         }
       },
       {
@@ -73,23 +78,23 @@
         "data": {
           "image": "etgrhyt.png",
           "use1Xscale": false,
-          "name": "etgrhyt.png",
           "x": 160,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_z",
           "text": "z",
-          "onClick": {
-            "name": "Elektroniikkajutu"
-          },
+          "isUndecorated": false,
+          "onClick": "Elektroniikkajutu",
           "width": 30,
           "height": 20,
-          "name": "z",
           "x": 260,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
@@ -98,12 +103,17 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 1,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #1",
           "x": 139,
-          "y": 68
+          "y": 68,
+          "locked": false
         }
       },
       {
@@ -114,19 +124,21 @@
             "falpha": 0.0
           },
           "id": 2,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #2",
           "x": 239,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

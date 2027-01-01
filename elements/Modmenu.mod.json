@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,404 +13,427 @@
       {
         "type": "button",
         "data": {
+          "name": "button_spawn_zombie",
           "text": "spawn_zombie",
-          "onClick": {
-            "name": "Modmenu1zombie"
-          },
+          "isUndecorated": false,
+          "onClick": "Modmenu1zombie",
           "width": 85,
           "height": 20,
-          "name": "spawn_zombie",
           "x": 90,
-          "y": 29
+          "y": 29,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_night",
           "text": "night",
-          "onClick": {
-            "name": "Nighht"
-          },
+          "isUndecorated": false,
+          "onClick": "Nighht",
           "width": 50,
           "height": 20,
-          "name": "night",
           "x": 83,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_give_structure_block",
           "text": "give structure_block",
-          "onClick": {
-            "name": "Givestrbkck"
-          },
+          "isUndecorated": false,
+          "onClick": "Givestrbkck",
           "width": 125,
           "height": 20,
-          "name": "give structure_block",
           "x": 76,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "textfield",
         "data": {
           "placeholder": "mod_code             ",
+          "name": "imput_mod_code",
           "width": 120,
           "height": 20,
-          "name": "imput_mod_code",
           "x": 120,
-          "y": 191
+          "y": 191,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_woah",
           "text": "woah",
-          "onClick": {
-            "name": "WoahRightClickedInAir"
-          },
+          "isUndecorated": false,
+          "onClick": "WoahRightClickedInAir",
           "width": 45,
           "height": 20,
-          "name": "woah",
           "x": 69,
-          "y": 100
+          "y": 100,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_creative_mode",
           "text": "creative_mode",
-          "onClick": {
-            "name": "Creativeyr"
-          },
+          "isUndecorated": false,
+          "onClick": "Creativeyr",
           "width": 90,
           "height": 20,
-          "name": "creative_mode",
           "x": 85,
-          "y": 122
+          "y": 122,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_survival_mode",
           "text": "survival_mode",
-          "onClick": {
-            "name": "Survivoryr"
-          },
+          "isUndecorated": false,
+          "onClick": "Survivoryr",
           "width": 90,
           "height": 20,
-          "name": "survival_mode",
           "x": 84,
-          "y": 145
+          "y": 145,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_kuula_piv",
           "text": "kuula_p�iv�",
-          "onClick": {
-            "name": "Oivoieitaas"
-          },
+          "isUndecorated": false,
+          "onClick": "Oivoieitaas",
           "width": 80,
           "height": 20,
-          "name": "kuula_p�iv�",
           "x": 241,
-          "y": 29
+          "y": 29,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_day",
           "text": "day",
-          "onClick": {
-            "name": "Dday"
-          },
+          "isUndecorated": false,
+          "onClick": "Dday",
           "width": 40,
           "height": 20,
-          "name": "day",
           "x": 137,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_keep_inventory_on",
           "text": "keep_inventory on",
-          "onClick": {
-            "name": "Keepingyes"
-          },
+          "isUndecorated": false,
+          "onClick": "Keepingyes",
           "width": 95,
           "height": 20,
-          "name": "keep_inventory on",
           "x": 210,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_more",
           "text": "more...",
+          "isUndecorated": false,
           "width": 60,
           "height": 20,
-          "name": "more...",
           "x": 295,
-          "y": 189
+          "y": 189,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_off",
           "text": "off",
-          "onClick": {
-            "name": "Keepnot"
-          },
+          "isUndecorated": false,
+          "onClick": "Keepnot",
           "width": 40,
           "height": 20,
-          "name": "off",
           "x": 309,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_back",
           "text": "back",
-          "onClick": {
-            "name": "Ohback"
-          },
+          "isUndecorated": false,
+          "onClick": "Ohback",
           "width": 45,
           "height": 20,
-          "name": "back",
           "x": 71,
-          "y": 192
+          "y": 192,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_bad_effects_off",
           "text": "bad_effects off",
-          "onClick": {
-            "name": "Nobadeff"
-          },
+          "isUndecorated": false,
+          "onClick": "Nobadeff",
           "width": 100,
           "height": 20,
-          "name": "bad_effects off",
           "x": 228,
-          "y": 76
+          "y": 76,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_kill_all",
           "text": "kill_all",
-          "onClick": {
-            "name": "XRightClickedInAir"
-          },
+          "isUndecorated": false,
+          "onClick": "XRightClickedInAir",
           "width": 65,
           "height": 20,
-          "name": "kill_all",
           "x": 216,
-          "y": 99
+          "y": 99,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_players_only",
           "text": "players only",
-          "onClick": {
-            "name": "Killalllol"
-          },
+          "isUndecorated": false,
+          "onClick": "Killalllol",
           "width": 60,
           "height": 20,
-          "name": "players only",
           "x": 284,
-          "y": 99
+          "y": 99,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_fix_killstreak_music",
           "text": "fix killstreak music",
-          "onClick": {
-            "name": "Fixkillstreak"
-          },
+          "isUndecorated": false,
+          "onClick": "Fixkillstreak",
           "width": 130,
           "height": 20,
-          "name": "fix killstreak music",
           "x": 216,
-          "y": 122
+          "y": 122,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_spawn_random_entity",
           "text": "spawn random entity",
-          "onClick": {
-            "name": "Spawnrandomentity"
-          },
+          "isUndecorated": false,
+          "onClick": "Spawnrandomentity",
           "width": 120,
           "height": 20,
-          "name": "spawn random entity",
           "x": 225,
-          "y": 145
+          "y": 145,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_no_cooldown",
           "text": "no cooldown",
-          "onClick": {
-            "name": "Nocooldown"
-          },
+          "isUndecorated": false,
+          "onClick": "Nocooldown",
           "width": 80,
           "height": 20,
-          "name": "no cooldown",
           "x": 68,
-          "y": 167
+          "y": 167,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_100_hits",
           "text": "+100 hits",
-          "onClick": {
-            "name": "Plus100"
-          },
+          "isUndecorated": false,
+          "onClick": "Plus100",
           "width": 70,
           "height": 20,
-          "name": "+100 hits",
           "x": 185,
-          "y": 167
+          "y": 167,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_50_kills",
           "text": "+50 kills",
-          "onClick": {
-            "name": "Plus50"
-          },
+          "isUndecorated": false,
+          "onClick": "Plus50",
           "width": 70,
           "height": 20,
-          "name": "+50 kills",
           "x": 264,
-          "y": 167
+          "y": 167,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:nocooldownn>",
+          "name": "label_varnocooldownn",
+          "text": {
+            "fixedValue": "<VAR:nocooldownn>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<VAR:nocooldownn>",
+          "hasShadow": false,
           "x": 152,
-          "y": 172
+          "y": 172,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:joul>",
+          "name": "label_varjoul",
+          "text": {
+            "fixedValue": "<VAR:joul>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:joul>",
+          "hasShadow": false,
           "x": 368,
-          "y": 37
+          "y": 37,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "joulu:",
+          "name": "label_joulu",
+          "text": {
+            "fixedValue": "joulu:"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "joulu:",
+          "hasShadow": false,
           "x": 369,
-          "y": 27
+          "y": 27,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "This block is located at <x> <y> and <z>.",
+          "name": "label_this_block_is_located_at_x_y",
+          "text": {
+            "fixedValue": "This block is located at <x> <y> and <z>."
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "This block is located at <x> <y> and <z>.",
+          "hasShadow": false,
           "x": 1,
-          "y": 222
+          "y": 222,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_spawn",
           "text": "spawn",
-          "onClick": {
-            "name": "Tothespawn"
-          },
+          "isUndecorated": false,
+          "onClick": "Tothespawn",
           "width": 50,
           "height": 20,
-          "name": "spawn",
           "x": 158,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "tp to",
+          "name": "label_tp_to",
+          "text": {
+            "fixedValue": "tp to"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "tp to",
+          "hasShadow": false,
           "x": 130,
-          "y": 102
+          "y": 102,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_empty",
           "text": ">",
-          "onClick": {
-            "name": "Modnext"
-          },
+          "isUndecorated": false,
+          "onClick": "Modnext",
           "width": 30,
           "height": 20,
-          "name": ">",
           "x": 374,
-          "y": 105
+          "y": 105,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_set",
           "text": "set",
-          "onClick": {
-            "name": "Setmodcode"
-          },
+          "isUndecorated": false,
+          "onClick": "Setmodcode",
           "width": 40,
           "height": 20,
-          "name": "set",
           "x": 247,
-          "y": 190
+          "y": 190,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

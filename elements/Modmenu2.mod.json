@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,235 +13,273 @@
       {
         "type": "button",
         "data": {
+          "name": "button_more",
           "text": "more...",
+          "isUndecorated": false,
           "width": 60,
           "height": 20,
-          "name": "more...",
           "x": 295,
-          "y": 189
+          "y": 189,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_back",
           "text": "back",
-          "onClick": {
-            "name": "Ohback"
-          },
+          "isUndecorated": false,
+          "onClick": "Ohback",
           "width": 45,
           "height": 20,
-          "name": "back",
           "x": 71,
-          "y": 192
+          "y": 192,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:joul>",
+          "name": "label_varjoul",
+          "text": {
+            "fixedValue": "<VAR:joul>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:joul>",
+          "hasShadow": false,
           "x": 368,
-          "y": 37
+          "y": 37,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "joulu:",
+          "name": "label_joulu",
+          "text": {
+            "fixedValue": "joulu:"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "joulu:",
+          "hasShadow": false,
           "x": 369,
-          "y": 27
+          "y": 27,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "This block is located at <x> <y> and <z>.",
+          "name": "label_this_block_is_located_at_x_y",
+          "text": {
+            "fixedValue": "This block is located at <x> <y> and <z>."
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "This block is located at <x> <y> and <z>.",
+          "hasShadow": false,
           "x": 1,
-          "y": 222
+          "y": 222,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "true",
+          "name": "label_true",
+          "text": {
+            "fixedValue": "true"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "displayCondition": {
-            "name": "Gameruuul"
-          },
-          "name": "true",
+          "hasShadow": false,
+          "displayCondition": "Gameruuul",
           "x": 244,
-          "y": 34
+          "y": 34,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_can_steal_kills",
           "text": "can steal kills",
-          "onClick": {
-            "name": "Gameruuul"
-          },
+          "isUndecorated": false,
+          "onClick": "Gameruuul",
           "width": 80,
           "height": 20,
-          "name": "can steal kills",
           "x": 162,
-          "y": 30
+          "y": 30,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_remove_items",
           "text": "remove items",
-          "onClick": {
-            "name": "Itemremover"
-          },
+          "isUndecorated": false,
+          "onClick": "Itemremover",
           "width": 85,
           "height": 20,
-          "name": "remove items",
           "x": 162,
-          "y": 53
+          "y": 53,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "from ground",
+          "name": "label_from_ground",
+          "text": {
+            "fixedValue": "from ground"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "from ground",
+          "hasShadow": false,
           "x": 248,
-          "y": 59
+          "y": 59,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_kill_nearby",
           "text": "kill nearby",
-          "onClick": {
-            "name": "Killsnear"
-          },
+          "isUndecorated": false,
+          "onClick": "Killsnear",
           "width": 80,
           "height": 20,
-          "name": "kill nearby",
           "x": 162,
-          "y": 78
+          "y": 78,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:killnearbyentitities>",
+          "name": "label_varkillnearbyentitities",
+          "text": {
+            "fixedValue": "<VAR:killnearbyentitities>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<VAR:killnearbyentitities>",
+          "hasShadow": false,
           "x": 247,
-          "y": 82
+          "y": 82,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_no_bad_effects",
           "text": "no bad effects",
+          "isUndecorated": false,
           "width": 95,
           "height": 20,
-          "name": "no bad effects",
           "x": 162,
-          "y": 103
+          "y": 103,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "never",
+          "name": "label_never",
+          "text": {
+            "fixedValue": "never"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "never",
+          "hasShadow": false,
           "x": 133,
-          "y": 108
+          "y": 108,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "not working, yet...",
+          "name": "label_not_working_yet",
+          "text": {
+            "fixedValue": "not working, yet..."
+          },
           "color": {
             "value": -65536,
             "falpha": 0.0
           },
-          "name": "not working, yet...",
+          "hasShadow": false,
           "x": 260,
-          "y": 109
+          "y": 109,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_psyco_alert",
           "text": "psyco alert",
-          "onClick": {
-            "name": "Psycoaleeeeeeeeeeeeert"
-          },
+          "isUndecorated": false,
+          "onClick": "Psycoaleeeeeeeeeeeeert",
           "width": 80,
           "height": 20,
-          "name": "psyco alert",
           "x": 162,
-          "y": 126
+          "y": 126,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_more_players",
           "text": "more players",
-          "onClick": {
-            "name": "Moreplayers"
-          },
+          "isUndecorated": false,
+          "onClick": "Moreplayers",
           "width": 85,
           "height": 20,
-          "name": "more players",
           "x": 163,
-          "y": 152
+          "y": 152,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "only in sr",
+          "name": "label_only_in_sr",
+          "text": {
+            "fixedValue": "only in sr"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "only in sr",
+          "hasShadow": false,
           "x": 250,
-          "y": 156
+          "y": 156,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

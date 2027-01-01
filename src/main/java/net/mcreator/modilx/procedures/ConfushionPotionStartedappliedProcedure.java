@@ -1,66 +1,27 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
 
-import net.mcreator.modilx.potion.ConfushionPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class ConfushionPotionStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure ConfushionPotionStartedapplied!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof LivingEntity)
-			((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == ConfushionPotionEffect.potion)
-								return effect.getDuration();
-						}
-					}
-					return 0;
-				}
-			}.check(entity)), (int) 45, (false), (false)));
-		if (entity instanceof LivingEntity)
-			((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.NIGHT_VISION, (int) (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == ConfushionPotionEffect.potion)
-								return effect.getDuration();
-						}
-					}
-					return 0;
-				}
-			}.check(entity)), (int) 1, (false), (false)));
-		if (!(entity instanceof PlayerEntity)) {
-			if (entity instanceof LivingEntity)
-				((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.WEAKNESS, (int) (new Object() {
-					int check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == ConfushionPotionEffect.potion)
-									return effect.getDuration();
-							}
-						}
-						return 0;
-					}
-				}.check(entity)), (int) 1, (false), (false)));
+		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+			_entity.addEffect(
+					new MobEffectInstance(MobEffects.NAUSEA, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.CONFUSHION) ? _livEnt.getEffect(ModIlxModMobEffects.CONFUSHION).getDuration() : 0, 45, false, false));
+		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+			_entity.addEffect(
+					new MobEffectInstance(MobEffects.NIGHT_VISION, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.CONFUSHION) ? _livEnt.getEffect(ModIlxModMobEffects.CONFUSHION).getDuration() : 0, 1, false, false));
+		if (!(entity instanceof Player)) {
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(
+						new MobEffectInstance(MobEffects.WEAKNESS, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.CONFUSHION) ? _livEnt.getEffect(ModIlxModMobEffects.CONFUSHION).getDuration() : 0, 1, false, false));
 		}
 	}
 }

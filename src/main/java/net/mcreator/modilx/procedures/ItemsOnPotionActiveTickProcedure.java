@@ -1,143 +1,70 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
-
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.GameRules;
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.RegistryKey;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.network.play.server.SPlayerAbilitiesPacket;
-import net.minecraft.network.play.server.SPlaySoundEventPacket;
-import net.minecraft.network.play.server.SPlayEntityEffectPacket;
-import net.minecraft.network.play.server.SChangeGameStatePacket;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.network.protocol.game.ClientboundUpdateMobEffectPacket;
+import net.minecraft.network.protocol.game.ClientboundPlayerAbilitiesPacket;
+import net.minecraft.network.protocol.game.ClientboundLevelEventPacket;
+import net.minecraft.network.protocol.game.ClientboundGameEventPacket;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.BlockPos;
 import net.minecraft.advancements.AdvancementProgress;
-import net.minecraft.advancements.Advancement;
+import net.minecraft.advancements.AdvancementHolder;
 
-import net.mcreator.modilx.potion.ItemsPotionEffect;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Map;
-import java.util.Iterator;
-import java.util.Collection;
+import java.util.Set;
 
 public class ItemsOnPotionActiveTickProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure ItemsOnPotionActiveTick!");
+	public static void execute(LevelAccessor world, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure ItemsOnPotionActiveTick!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		Entity entity = (Entity) dependencies.get("entity");
-		if (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == ItemsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(entity) == 4) {
-			if (entity instanceof LivingEntity) {
-				((LivingEntity) entity).removePotionEffect(ItemsPotionEffect.potion);
-			}
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent("you found all items!"), (false));
-			}
-			if (entity instanceof ServerPlayerEntity) {
-				Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entity).server).getAdvancementManager()
-						.getAdvancement(new ResourceLocation("mod_ilx:exposed"));
-				AdvancementProgress _ap = ((ServerPlayerEntity) entity).getAdvancements().getProgress(_adv);
-				if (!_ap.isDone()) {
-					Iterator _iterator = _ap.getRemaningCriteria().iterator();
-					while (_iterator.hasNext()) {
-						String _criterion = (String) _iterator.next();
-						((ServerPlayerEntity) entity).getAdvancements().grantCriterion(_adv, _criterion);
+		if ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.ITEMS) ? _livEnt.getEffect(ModIlxModMobEffects.ITEMS).getAmplifier() : 0) == 4) {
+			if (entity instanceof LivingEntity _entity)
+				_entity.removeEffect(ModIlxModMobEffects.ITEMS);
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(Component.literal("you found all items!"), false);
+			if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+				AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:exposed"));
+				if (_adv != null) {
+					AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+					if (!_ap.isDone()) {
+						for (String criteria : _ap.getRemainingCriteria())
+							_player.getAdvancements().award(_adv, criteria);
 					}
 				}
 			}
-			new Object() {
-				private int ticks = 0;
-				private float waitTicks;
-				private IWorld world;
-
-				public void start(IWorld world, int waitTicks) {
-					this.waitTicks = waitTicks;
-					MinecraftForge.EVENT_BUS.register(this);
-					this.world = world;
-				}
-
-				@SubscribeEvent
-				public void tick(TickEvent.ServerTickEvent event) {
-					if (event.phase == TickEvent.Phase.END) {
-						this.ticks += 1;
-						if (this.ticks >= this.waitTicks)
-							run();
+			ModIlxMod.queueServerWork(60, () -> {
+				if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _serverLevel) {
+					ResourceKey<Level> destinationType = Level.OVERWORLD;
+					if (_player.level().dimension() == destinationType)
+						return;
+					ServerLevel nextLevel = _serverLevel.getServer().getLevel(destinationType);
+					if (nextLevel != null) {
+						_player.connection.send(new ClientboundGameEventPacket(ClientboundGameEventPacket.WIN_GAME, 0));
+						_player.teleportTo(nextLevel, _player.getX(), _player.getY(), _player.getZ(), Set.of(), _player.getYRot(), _player.getXRot(), true);
+						_player.connection.send(new ClientboundPlayerAbilitiesPacket(_player.getAbilities()));
+						for (MobEffectInstance _effectinstance : _player.getActiveEffects())
+							_player.connection.send(new ClientboundUpdateMobEffectPacket(_player.getId(), _effectinstance, false));
+						_player.connection.send(new ClientboundLevelEventPacket(1032, BlockPos.ZERO, 0, false));
 					}
 				}
-
-				private void run() {
-					{
-						Entity _ent = entity;
-						if (!_ent.world.isRemote && _ent instanceof ServerPlayerEntity) {
-							RegistryKey<World> destinationType = World.OVERWORLD;
-							ServerWorld nextWorld = _ent.getServer().getWorld(destinationType);
-							if (nextWorld != null) {
-								((ServerPlayerEntity) _ent).connection
-										.sendPacket(new SChangeGameStatePacket(SChangeGameStatePacket.field_241768_e_, 0));
-								((ServerPlayerEntity) _ent).teleport(nextWorld, nextWorld.getSpawnPoint().getX(),
-										nextWorld.getSpawnPoint().getY() + 1, nextWorld.getSpawnPoint().getZ(), _ent.rotationYaw, _ent.rotationPitch);
-								((ServerPlayerEntity) _ent).connection.sendPacket(new SPlayerAbilitiesPacket(((ServerPlayerEntity) _ent).abilities));
-								for (EffectInstance effectinstance : ((ServerPlayerEntity) _ent).getActivePotionEffects()) {
-									((ServerPlayerEntity) _ent).connection
-											.sendPacket(new SPlayEntityEffectPacket(_ent.getEntityId(), effectinstance));
-								}
-								((ServerPlayerEntity) _ent).connection.sendPacket(new SPlaySoundEventPacket(1032, BlockPos.ZERO, 0, false));
-							}
-						}
-					}
-					MinecraftForge.EVENT_BUS.unregister(this);
-				}
-			}.start(world, (int) 60);
-			if (world instanceof World) {
-				((World) world).getGameRules().get(GameRules.DO_MOB_SPAWNING).set((true), ((World) world).getServer());
-			}
+			});
+			if (world instanceof ServerLevel _serverLevel)
+				_serverLevel.getGameRules().set(GameRules.SPAWN_MOBS, true, world.getServer());
 		} else {
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent((new java.text.DecimalFormat("##.##").format(new Object() {
-					int check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == ItemsPotionEffect.potion)
-									return effect.getAmplifier();
-							}
-						}
-						return 0;
-					}
-				}.check(entity)))), (true));
-			}
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(
+						Component.literal((new java.text.DecimalFormat("##.##").format(entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.ITEMS) ? _livEnt.getEffect(ModIlxModMobEffects.ITEMS).getAmplifier() : 0))), true);
 		}
 	}
 }

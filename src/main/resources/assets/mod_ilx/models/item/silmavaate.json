@@ -1,7 +1,7 @@
 {
   "parent": "mod_ilx:custom/silma_vaate",
   "textures": {
-    "0": "mod_ilx:blocks/texturesilmaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-    "particle": "mod_ilx:items/texturesilmaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    "0": "mod_ilx:block/texturesilmaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "particle": "mod_ilx:item/texturesilmaaaaaaaaaaaaaaaaaaaaaaaaaaa"
   }
 }

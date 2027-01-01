@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:fruitbiome",
+  "spawners": {
+    "type": "mod_ilx:vesimelooni",
+    "weight": 18,
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    }
+  }
+}

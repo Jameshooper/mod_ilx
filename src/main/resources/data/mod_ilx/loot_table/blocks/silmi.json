@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/silmi",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mod_ilx:silmi",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mod_ilx:silmi",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

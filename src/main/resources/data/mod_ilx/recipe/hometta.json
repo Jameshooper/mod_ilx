@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:planks",
+    "mod_ilx:raha_1"
+  ],
+  "result": {
+    "id": "mod_ilx:homewood",
+    "count": 63
+  }
+}

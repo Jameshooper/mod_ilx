@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:vaarametsa",
+    "plains"
+  ],
+  "features": "mod_ilx:piikkipuska",
+  "step": "vegetal_decoration"
+}

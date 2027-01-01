@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "con",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bab",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:crying_obsidian",
+    "b": "mod_ilx:medication",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:confusion",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ancient",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:ender_eye",
+    "b": "mod_ilx:ancient_stuff",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:ancient_rod",
+    "count": 1
+  }
+}

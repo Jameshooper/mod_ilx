@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "slaaap",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "CUSTOM:Cottonitem"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:WanderingSoulItem",
+      "Blocks.WOOL",
+      "CUSTOM:WanderingSoulItem",
+      "Blocks.WOOL",
+      "CUSTOM:Cottonitem",
+      "Blocks.WOOL",
+      "",
+      "Items.STICK",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Glove"
-    },
+    "recipeReturnStack": "CUSTOM:Glove",
     "name": "recipe_for_mod_ilx_4",
     "namespace": "mod"
   }

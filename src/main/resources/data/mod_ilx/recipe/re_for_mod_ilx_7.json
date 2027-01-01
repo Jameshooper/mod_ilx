@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "leego",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:brick"
+  ],
+  "result": {
+    "id": "mod_ilx:leego",
+    "count": 1
+  }
+}

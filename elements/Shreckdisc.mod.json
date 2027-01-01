@@ -1,17 +1,56 @@
 {
-  "_fv": 28,
-  "_type": "musicdisc",
+  "_fv": 92,
+  "_type": "item",
   "definition": {
+    "renderType": 0,
     "texture": "sherere",
+    "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "animations": [],
     "name": "Shreckdisc",
-    "description": "some body stole my disc",
-    "creativeTab": {
-      "value": "MISC"
+    "rarity": "RARE",
+    "creativeTabs": [
+      "MISC"
+    ],
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 0,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "destroyAnyBlock": false,
+    "immuneToFire": false,
+    "isPiglinCurrency": false,
+    "repairItems": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "attackSpeed": 1.6,
+    "specialInformation": {
+      "fixedValue": []
     },
-    "music": {
-      "value": "CUSTOM:shrek_music"
+    "glowCondition": {
+      "fixedValue": false
     },
-    "specialInfo": [],
-    "hasGlow": false
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectileDisableAmmoCheck": false,
+    "isFood": false,
+    "nutritionalValue": 0,
+    "saturation": 0.30000001192092896,
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "animation": "none",
+    "isMusicDisc": true,
+    "musicDiscMusic": "CUSTOM:shrek_music",
+    "musicDiscDescription": "some body stole my disc",
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": [],
+    "attributeModifiers": []
   }
 }

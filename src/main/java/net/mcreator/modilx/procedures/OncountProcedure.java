@@ -1,724 +1,223 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.living.LivingHurtEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.GameType;
-import net.minecraft.world.Explosion;
-import net.minecraft.util.math.vector.Vector3d;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.effect.LightningBoltEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.Entity;
-import net.minecraft.client.network.play.NetworkPlayerInfo;
-import net.minecraft.client.entity.player.AbstractClientPlayerEntity;
-import net.minecraft.client.Minecraft;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.GameType;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.LightningBolt;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.mcreator.modilx.potion.StopPotionEffect;
-import net.mcreator.modilx.potion.InvincibilityPotionEffect;
-import net.mcreator.modilx.potion.HelmetPotionEffect;
-import net.mcreator.modilx.potion.CounterpotionPotionEffect;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Map;
-import java.util.HashMap;
-import java.util.Collection;
+import javax.annotation.Nullable;
 
+@EventBusSubscriber
 public class OncountProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onEntityAttacked(LivingHurtEvent event) {
-			if (event != null && event.getEntity() != null) {
-				Entity entity = event.getEntity();
-				Entity sourceentity = event.getSource().getTrueSource();
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				double amount = event.getAmount();
-				World world = entity.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("amount", amount);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("sourceentity", sourceentity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
+	@SubscribeEvent
+	public static void onEntityAttacked(LivingDamageEvent.Pre event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getEntity().level(), event.getEntity().getX(), event.getEntity().getY(), event.getEntity().getZ(), event.getEntity(), event.getSource().getEntity());
 		}
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Oncount!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		execute(null, world, x, y, z, entity, sourceentity);
+	}
+
+	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Oncount!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Oncount!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Oncount!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Oncount!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Oncount!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
 		if (entity.isAlive() && sourceentity.isAlive()) {
-			if (new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == CounterpotionPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity)) {
-				if (!(new Object() {
-					public boolean checkGamemode(Entity _ent) {
-						if (_ent instanceof ServerPlayerEntity) {
-							return ((ServerPlayerEntity) _ent).interactionManager.getGameType() == GameType.CREATIVE;
-						} else if (_ent instanceof PlayerEntity && _ent.world.isRemote()) {
-							NetworkPlayerInfo _npi = Minecraft.getInstance().getConnection()
-									.getPlayerInfo(((AbstractClientPlayerEntity) _ent).getGameProfile().getId());
-							return _npi != null && _npi.getGameType() == GameType.CREATIVE;
-						}
-						return false;
-					}
-				}.checkGamemode(sourceentity))) {
-					if (entity instanceof LivingEntity) {
-						((LivingEntity) entity).removePotionEffect(CounterpotionPotionEffect.potion);
-					}
+			if (entity instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(ModIlxModMobEffects.COUNTERPOTION)) {
+				if (!(sourceentity instanceof Player _plr3 && _plr3.gameMode() == GameType.CREATIVE)) {
+					if (entity instanceof LivingEntity _entity)
+						_entity.removeEffect(ModIlxModMobEffects.COUNTERPOTION);
 					if (Math.random() < 0.4) {
-						if (world instanceof World && !world.isRemote()) {
-							((World) world).playSound(null, new BlockPos(x, y, z),
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cat_laugh")),
-									SoundCategory.NEUTRAL, (float) 1, (float) 1);
-						} else {
-							((World) world).playSound(x, y, z,
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cat_laugh")),
-									SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+						if (world instanceof Level _level) {
+							if (!_level.isClientSide()) {
+								_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cat_laugh")), SoundSource.NEUTRAL, 1, 1);
+							} else {
+								_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cat_laugh")), SoundSource.NEUTRAL, 1, 1, false);
+							}
 						}
-						if (entity instanceof PlayerEntity) {
-							((PlayerEntity) entity).abilities.disableDamage = (true);
-							((PlayerEntity) entity).sendPlayerAbilities();
+						if (entity instanceof Player _player) {
+							_player.getAbilities().invulnerable = true;
+							_player.onUpdateAbilities();
 						}
-						if (sourceentity instanceof LivingEntity)
-							((LivingEntity) sourceentity)
-									.addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 100, (int) 1, (false), (false)));
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity)
-									.addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 100, (int) 1, (false), (false)));
-						new Object() {
-							private int ticks = 0;
-							private float waitTicks;
-							private IWorld world;
-
-							public void start(IWorld world, int waitTicks) {
-								this.waitTicks = waitTicks;
-								MinecraftForge.EVENT_BUS.register(this);
-								this.world = world;
+						if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 100, 1, false, false));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 100, 1, false, false));
+						ModIlxMod.queueServerWork(69, () -> {
+							if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.MINING_FATIGUE, 300, 1, false, false));
+							if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 300, 1, false, false));
+							if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 300, 1, false, false));
+							if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 300, 1, false, false));
+							if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 300, 1, false, false));
+							if (world instanceof ServerLevel _level) {
+								LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+								entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+								_level.addFreshEntity(entityToSpawn);
 							}
-
-							@SubscribeEvent
-							public void tick(TickEvent.ServerTickEvent event) {
-								if (event.phase == TickEvent.Phase.END) {
-									this.ticks += 1;
-									if (this.ticks >= this.waitTicks)
-										run();
+							ModIlxMod.queueServerWork(5, () -> {
+								if (world instanceof ServerLevel _level) {
+									LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+									entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+									_level.addFreshEntity(entityToSpawn);
 								}
-							}
-
-							private void run() {
-								if (sourceentity instanceof LivingEntity)
-									((LivingEntity) sourceentity)
-											.addPotionEffect(new EffectInstance(Effects.MINING_FATIGUE, (int) 300, (int) 1, (false), (false)));
-								if (sourceentity instanceof LivingEntity)
-									((LivingEntity) sourceentity)
-											.addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) 300, (int) 1, (false), (false)));
-								if (sourceentity instanceof LivingEntity)
-									((LivingEntity) sourceentity)
-											.addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 300, (int) 1, (false), (false)));
-								if (sourceentity instanceof LivingEntity)
-									((LivingEntity) sourceentity)
-											.addPotionEffect(new EffectInstance(Effects.BLINDNESS, (int) 300, (int) 1, (false), (false)));
-								if (sourceentity instanceof LivingEntity)
-									((LivingEntity) sourceentity)
-											.addPotionEffect(new EffectInstance(Effects.POISON, (int) 300, (int) 1, (false), (false)));
-								if (world instanceof ServerWorld) {
-									LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-									_ent.moveForced(Vector3d.copyCenteredHorizontally(
-											new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ())));
-									_ent.setEffectOnly(false);
-									((World) world).addEntity(_ent);
-								}
-								new Object() {
-									private int ticks = 0;
-									private float waitTicks;
-									private IWorld world;
-
-									public void start(IWorld world, int waitTicks) {
-										this.waitTicks = waitTicks;
-										MinecraftForge.EVENT_BUS.register(this);
-										this.world = world;
+								ModIlxMod.queueServerWork(5, () -> {
+									if (world instanceof ServerLevel _level) {
+										LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+										entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+										_level.addFreshEntity(entityToSpawn);
 									}
-
-									@SubscribeEvent
-									public void tick(TickEvent.ServerTickEvent event) {
-										if (event.phase == TickEvent.Phase.END) {
-											this.ticks += 1;
-											if (this.ticks >= this.waitTicks)
-												run();
+									ModIlxMod.queueServerWork(5, () -> {
+										if (world instanceof ServerLevel _level) {
+											LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+											entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+											_level.addFreshEntity(entityToSpawn);
 										}
-									}
-
-									private void run() {
-										if (world instanceof ServerWorld) {
-											LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-											_ent.moveForced(Vector3d.copyCenteredHorizontally(
-													new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ())));
-											_ent.setEffectOnly(false);
-											((World) world).addEntity(_ent);
-										}
-										new Object() {
-											private int ticks = 0;
-											private float waitTicks;
-											private IWorld world;
-
-											public void start(IWorld world, int waitTicks) {
-												this.waitTicks = waitTicks;
-												MinecraftForge.EVENT_BUS.register(this);
-												this.world = world;
+										ModIlxMod.queueServerWork(5, () -> {
+											if (world instanceof ServerLevel _level) {
+												LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+												entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+												_level.addFreshEntity(entityToSpawn);
 											}
-
-											@SubscribeEvent
-											public void tick(TickEvent.ServerTickEvent event) {
-												if (event.phase == TickEvent.Phase.END) {
-													this.ticks += 1;
-													if (this.ticks >= this.waitTicks)
-														run();
+											ModIlxMod.queueServerWork(5, () -> {
+												if (world instanceof ServerLevel _level) {
+													LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+													entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+													_level.addFreshEntity(entityToSpawn);
 												}
-											}
-
-											private void run() {
-												if (world instanceof ServerWorld) {
-													LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-													_ent.moveForced(Vector3d.copyCenteredHorizontally(
-															new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ())));
-													_ent.setEffectOnly(false);
-													((World) world).addEntity(_ent);
-												}
-												new Object() {
-													private int ticks = 0;
-													private float waitTicks;
-													private IWorld world;
-
-													public void start(IWorld world, int waitTicks) {
-														this.waitTicks = waitTicks;
-														MinecraftForge.EVENT_BUS.register(this);
-														this.world = world;
+												ModIlxMod.queueServerWork(5, () -> {
+													if (world instanceof ServerLevel _level) {
+														LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+														entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+														_level.addFreshEntity(entityToSpawn);
 													}
-
-													@SubscribeEvent
-													public void tick(TickEvent.ServerTickEvent event) {
-														if (event.phase == TickEvent.Phase.END) {
-															this.ticks += 1;
-															if (this.ticks >= this.waitTicks)
-																run();
+													ModIlxMod.queueServerWork(5, () -> {
+														if (world instanceof ServerLevel _level) {
+															LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+															entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+															_level.addFreshEntity(entityToSpawn);
 														}
-													}
-
-													private void run() {
-														if (world instanceof ServerWorld) {
-															LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-															_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(sourceentity.getPosX(),
-																	sourceentity.getPosY(), sourceentity.getPosZ())));
-															_ent.setEffectOnly(false);
-															((World) world).addEntity(_ent);
-														}
-														new Object() {
-															private int ticks = 0;
-															private float waitTicks;
-															private IWorld world;
-
-															public void start(IWorld world, int waitTicks) {
-																this.waitTicks = waitTicks;
-																MinecraftForge.EVENT_BUS.register(this);
-																this.world = world;
+														ModIlxMod.queueServerWork(5, () -> {
+															if (world instanceof ServerLevel _level) {
+																LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+																entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ())));;
+																_level.addFreshEntity(entityToSpawn);
 															}
-
-															@SubscribeEvent
-															public void tick(TickEvent.ServerTickEvent event) {
-																if (event.phase == TickEvent.Phase.END) {
-																	this.ticks += 1;
-																	if (this.ticks >= this.waitTicks)
-																		run();
+															ModIlxMod.queueServerWork(5, () -> {
+																if (!(entity instanceof Player _plr50 && _plr50.gameMode() == GameType.CREATIVE)) {
+																	if (entity instanceof Player _player) {
+																		_player.getAbilities().invulnerable = false;
+																		_player.onUpdateAbilities();
+																	}
 																}
-															}
-
-															private void run() {
-																if (world instanceof ServerWorld) {
-																	LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-																	_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(
-																			sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ())));
-																	_ent.setEffectOnly(false);
-																	((World) world).addEntity(_ent);
-																}
-																new Object() {
-																	private int ticks = 0;
-																	private float waitTicks;
-																	private IWorld world;
-
-																	public void start(IWorld world, int waitTicks) {
-																		this.waitTicks = waitTicks;
-																		MinecraftForge.EVENT_BUS.register(this);
-																		this.world = world;
-																	}
-
-																	@SubscribeEvent
-																	public void tick(TickEvent.ServerTickEvent event) {
-																		if (event.phase == TickEvent.Phase.END) {
-																			this.ticks += 1;
-																			if (this.ticks >= this.waitTicks)
-																				run();
-																		}
-																	}
-
-																	private void run() {
-																		if (world instanceof ServerWorld) {
-																			LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT
-																					.create((World) world);
-																			_ent.moveForced(Vector3d
-																					.copyCenteredHorizontally(new BlockPos(sourceentity.getPosX(),
-																							sourceentity.getPosY(), sourceentity.getPosZ())));
-																			_ent.setEffectOnly(false);
-																			((World) world).addEntity(_ent);
-																		}
-																		new Object() {
-																			private int ticks = 0;
-																			private float waitTicks;
-																			private IWorld world;
-
-																			public void start(IWorld world, int waitTicks) {
-																				this.waitTicks = waitTicks;
-																				MinecraftForge.EVENT_BUS.register(this);
-																				this.world = world;
-																			}
-
-																			@SubscribeEvent
-																			public void tick(TickEvent.ServerTickEvent event) {
-																				if (event.phase == TickEvent.Phase.END) {
-																					this.ticks += 1;
-																					if (this.ticks >= this.waitTicks)
-																						run();
-																				}
-																			}
-
-																			private void run() {
-																				if (world instanceof ServerWorld) {
-																					LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT
-																							.create((World) world);
-																					_ent.moveForced(Vector3d.copyCenteredHorizontally(
-																							new BlockPos(sourceentity.getPosX(),
-																									sourceentity.getPosY(), sourceentity.getPosZ())));
-																					_ent.setEffectOnly(false);
-																					((World) world).addEntity(_ent);
-																				}
-																				new Object() {
-																					private int ticks = 0;
-																					private float waitTicks;
-																					private IWorld world;
-
-																					public void start(IWorld world, int waitTicks) {
-																						this.waitTicks = waitTicks;
-																						MinecraftForge.EVENT_BUS.register(this);
-																						this.world = world;
-																					}
-
-																					@SubscribeEvent
-																					public void tick(TickEvent.ServerTickEvent event) {
-																						if (event.phase == TickEvent.Phase.END) {
-																							this.ticks += 1;
-																							if (this.ticks >= this.waitTicks)
-																								run();
-																						}
-																					}
-
-																					private void run() {
-																						if (world instanceof ServerWorld) {
-																							LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT
-																									.create((World) world);
-																							_ent.moveForced(Vector3d.copyCenteredHorizontally(
-																									new BlockPos(sourceentity.getPosX(),
-																											sourceentity.getPosY(),
-																											sourceentity.getPosZ())));
-																							_ent.setEffectOnly(false);
-																							((World) world).addEntity(_ent);
-																						}
-																						new Object() {
-																							private int ticks = 0;
-																							private float waitTicks;
-																							private IWorld world;
-
-																							public void start(IWorld world, int waitTicks) {
-																								this.waitTicks = waitTicks;
-																								MinecraftForge.EVENT_BUS.register(this);
-																								this.world = world;
-																							}
-
-																							@SubscribeEvent
-																							public void tick(TickEvent.ServerTickEvent event) {
-																								if (event.phase == TickEvent.Phase.END) {
-																									this.ticks += 1;
-																									if (this.ticks >= this.waitTicks)
-																										run();
-																								}
-																							}
-
-																							private void run() {
-																								if (world instanceof ServerWorld) {
-																									LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT
-																											.create((World) world);
-																									_ent.moveForced(Vector3d.copyCenteredHorizontally(
-																											new BlockPos(sourceentity.getPosX(),
-																													sourceentity.getPosY(),
-																													sourceentity.getPosZ())));
-																									_ent.setEffectOnly(false);
-																									((World) world).addEntity(_ent);
-																								}
-																								new Object() {
-																									private int ticks = 0;
-																									private float waitTicks;
-																									private IWorld world;
-
-																									public void start(IWorld world, int waitTicks) {
-																										this.waitTicks = waitTicks;
-																										MinecraftForge.EVENT_BUS.register(this);
-																										this.world = world;
-																									}
-
-																									@SubscribeEvent
-																									public void tick(
-																											TickEvent.ServerTickEvent event) {
-																										if (event.phase == TickEvent.Phase.END) {
-																											this.ticks += 1;
-																											if (this.ticks >= this.waitTicks)
-																												run();
-																										}
-																									}
-
-																									private void run() {
-																										if (!(new Object() {
-																											public boolean checkGamemode(
-																													Entity _ent) {
-																												if (_ent instanceof ServerPlayerEntity) {
-																													return ((ServerPlayerEntity) _ent).interactionManager
-																															.getGameType() == GameType.CREATIVE;
-																												} else if (_ent instanceof PlayerEntity
-																														&& _ent.world.isRemote()) {
-																													NetworkPlayerInfo _npi = Minecraft
-																															.getInstance()
-																															.getConnection()
-																															.getPlayerInfo(
-																																	((AbstractClientPlayerEntity) _ent)
-																																			.getGameProfile()
-																																			.getId());
-																													return _npi != null && _npi
-																															.getGameType() == GameType.CREATIVE;
-																												}
-																												return false;
-																											}
-																										}.checkGamemode(entity))) {
-																											if (entity instanceof PlayerEntity) {
-																												((PlayerEntity) entity).abilities.disableDamage = (false);
-																												((PlayerEntity) entity)
-																														.sendPlayerAbilities();
-																											}
-																										}
-																										MinecraftForge.EVENT_BUS.unregister(this);
-																									}
-																								}.start(world, (int) 5);
-																								MinecraftForge.EVENT_BUS.unregister(this);
-																							}
-																						}.start(world, (int) 5);
-																						MinecraftForge.EVENT_BUS.unregister(this);
-																					}
-																				}.start(world, (int) 5);
-																				MinecraftForge.EVENT_BUS.unregister(this);
-																			}
-																		}.start(world, (int) 5);
-																		MinecraftForge.EVENT_BUS.unregister(this);
-																	}
-																}.start(world, (int) 5);
-																MinecraftForge.EVENT_BUS.unregister(this);
-															}
-														}.start(world, (int) 5);
-														MinecraftForge.EVENT_BUS.unregister(this);
-													}
-												}.start(world, (int) 5);
-												MinecraftForge.EVENT_BUS.unregister(this);
-											}
-										}.start(world, (int) 5);
-										MinecraftForge.EVENT_BUS.unregister(this);
-									}
-								}.start(world, (int) 5);
-								MinecraftForge.EVENT_BUS.unregister(this);
-							}
-						}.start(world, (int) 69);
+															});
+														});
+													});
+												});
+											});
+										});
+									});
+								});
+							});
+						});
 					} else if (Math.random() < 0.7) {
-						if (world instanceof World && !world.isRemote()) {
-							((World) world).playSound(null, new BlockPos(x, y, z),
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:nopee")),
-									SoundCategory.NEUTRAL, (float) 3, (float) 1);
-						} else {
-							((World) world).playSound(x, y, z,
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:nopee")),
-									SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
-						}
-						if (entity instanceof PlayerEntity) {
-							((PlayerEntity) entity).abilities.disableDamage = (true);
-							((PlayerEntity) entity).sendPlayerAbilities();
-						}
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity).addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 60, (int) 1, (false), (false)));
-						new Object() {
-							private int ticks = 0;
-							private float waitTicks;
-							private IWorld world;
-
-							public void start(IWorld world, int waitTicks) {
-								this.waitTicks = waitTicks;
-								MinecraftForge.EVENT_BUS.register(this);
-								this.world = world;
+						if (world instanceof Level _level) {
+							if (!_level.isClientSide()) {
+								_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:nopee")), SoundSource.NEUTRAL, 3, 1);
+							} else {
+								_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:nopee")), SoundSource.NEUTRAL, 3, 1, false);
 							}
-
-							@SubscribeEvent
-							public void tick(TickEvent.ServerTickEvent event) {
-								if (event.phase == TickEvent.Phase.END) {
-									this.ticks += 1;
-									if (this.ticks >= this.waitTicks)
-										run();
-								}
-							}
-
-							private void run() {
-								if (world instanceof World && !world.isRemote()) {
-									((World) world)
-											.playSound(null, new BlockPos(x, y, z),
-													(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-															.getValue(new ResourceLocation("mod_ilx:sonic")),
-													SoundCategory.NEUTRAL, (float) 3, (float) 1);
+						}
+						if (entity instanceof Player _player) {
+							_player.getAbilities().invulnerable = true;
+							_player.onUpdateAbilities();
+						}
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 60, 1, false, false));
+						ModIlxMod.queueServerWork(35, () -> {
+							if (world instanceof Level _level) {
+								if (!_level.isClientSide()) {
+									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:sonic")), SoundSource.NEUTRAL, 3, 1);
 								} else {
-									((World) world).playSound(x, y, z,
-											(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-													.getValue(new ResourceLocation("mod_ilx:sonic")),
-											SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
+									_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:sonic")), SoundSource.NEUTRAL, 3, 1, false);
 								}
-								new Object() {
-									private int ticks = 0;
-									private float waitTicks;
-									private IWorld world;
-
-									public void start(IWorld world, int waitTicks) {
-										this.waitTicks = waitTicks;
-										MinecraftForge.EVENT_BUS.register(this);
-										this.world = world;
-									}
-
-									@SubscribeEvent
-									public void tick(TickEvent.ServerTickEvent event) {
-										if (event.phase == TickEvent.Phase.END) {
-											this.ticks += 1;
-											if (this.ticks >= this.waitTicks)
-												run();
-										}
-									}
-
-									private void run() {
-										if (world instanceof World && !((World) world).isRemote) {
-											((World) world).createExplosion(null, (int) (entity.getPosX()), (int) (entity.getPosY()),
-													(int) (entity.getPosZ()), (float) 10, Explosion.Mode.NONE);
-										}
-										new Object() {
-											private int ticks = 0;
-											private float waitTicks;
-											private IWorld world;
-
-											public void start(IWorld world, int waitTicks) {
-												this.waitTicks = waitTicks;
-												MinecraftForge.EVENT_BUS.register(this);
-												this.world = world;
-											}
-
-											@SubscribeEvent
-											public void tick(TickEvent.ServerTickEvent event) {
-												if (event.phase == TickEvent.Phase.END) {
-													this.ticks += 1;
-													if (this.ticks >= this.waitTicks)
-														run();
-												}
-											}
-
-											private void run() {
-												if (world instanceof World && !((World) world).isRemote) {
-													((World) world).createExplosion(null, (int) (entity.getPosX()), (int) (entity.getPosY()),
-															(int) (entity.getPosZ()), (float) 10, Explosion.Mode.NONE);
-												}
-												new Object() {
-													private int ticks = 0;
-													private float waitTicks;
-													private IWorld world;
-
-													public void start(IWorld world, int waitTicks) {
-														this.waitTicks = waitTicks;
-														MinecraftForge.EVENT_BUS.register(this);
-														this.world = world;
-													}
-
-													@SubscribeEvent
-													public void tick(TickEvent.ServerTickEvent event) {
-														if (event.phase == TickEvent.Phase.END) {
-															this.ticks += 1;
-															if (this.ticks >= this.waitTicks)
-																run();
-														}
-													}
-
-													private void run() {
-														if (world instanceof World && !((World) world).isRemote) {
-															((World) world).createExplosion(null, (int) (entity.getPosX()), (int) (entity.getPosY()),
-																	(int) (entity.getPosZ()), (float) 10, Explosion.Mode.NONE);
-														}
-														new Object() {
-															private int ticks = 0;
-															private float waitTicks;
-															private IWorld world;
-
-															public void start(IWorld world, int waitTicks) {
-																this.waitTicks = waitTicks;
-																MinecraftForge.EVENT_BUS.register(this);
-																this.world = world;
-															}
-
-															@SubscribeEvent
-															public void tick(TickEvent.ServerTickEvent event) {
-																if (event.phase == TickEvent.Phase.END) {
-																	this.ticks += 1;
-																	if (this.ticks >= this.waitTicks)
-																		run();
-																}
-															}
-
-															private void run() {
-																if (!(new Object() {
-																	public boolean checkGamemode(Entity _ent) {
-																		if (_ent instanceof ServerPlayerEntity) {
-																			return ((ServerPlayerEntity) _ent).interactionManager
-																					.getGameType() == GameType.CREATIVE;
-																		} else if (_ent instanceof PlayerEntity && _ent.world.isRemote()) {
-																			NetworkPlayerInfo _npi = Minecraft.getInstance().getConnection()
-																					.getPlayerInfo(((AbstractClientPlayerEntity) _ent)
-																							.getGameProfile().getId());
-																			return _npi != null && _npi.getGameType() == GameType.CREATIVE;
-																		}
-																		return false;
-																	}
-																}.checkGamemode(entity))) {
-																	if (entity instanceof PlayerEntity) {
-																		((PlayerEntity) entity).abilities.disableDamage = (false);
-																		((PlayerEntity) entity).sendPlayerAbilities();
-																	}
-																}
-																MinecraftForge.EVENT_BUS.unregister(this);
-															}
-														}.start(world, (int) 20);
-														MinecraftForge.EVENT_BUS.unregister(this);
-													}
-												}.start(world, (int) 20);
-												MinecraftForge.EVENT_BUS.unregister(this);
-											}
-										}.start(world, (int) 20);
-										MinecraftForge.EVENT_BUS.unregister(this);
-									}
-								}.start(world, (int) 20);
-								MinecraftForge.EVENT_BUS.unregister(this);
 							}
-						}.start(world, (int) 35);
+							ModIlxMod.queueServerWork(20, () -> {
+								if (world instanceof Level _level && !_level.isClientSide())
+									_level.explode(null, (entity.getX()), (entity.getY()), (entity.getZ()), 10, Level.ExplosionInteraction.NONE);
+								ModIlxMod.queueServerWork(20, () -> {
+									if (world instanceof Level _level && !_level.isClientSide())
+										_level.explode(null, (entity.getX()), (entity.getY()), (entity.getZ()), 10, Level.ExplosionInteraction.NONE);
+									ModIlxMod.queueServerWork(20, () -> {
+										if (world instanceof Level _level && !_level.isClientSide())
+											_level.explode(null, (entity.getX()), (entity.getY()), (entity.getZ()), 10, Level.ExplosionInteraction.NONE);
+										ModIlxMod.queueServerWork(20, () -> {
+											if (!(entity instanceof Player _plr78 && _plr78.gameMode() == GameType.CREATIVE)) {
+												if (entity instanceof Player _player) {
+													_player.getAbilities().invulnerable = false;
+													_player.onUpdateAbilities();
+												}
+											}
+										});
+									});
+								});
+							});
+						});
 					} else {
-						if (world instanceof ServerWorld) {
-							LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-							_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(entity.getPosX(), entity.getPosY(), entity.getPosZ())));
-							_ent.setEffectOnly(true);
-							((World) world).addEntity(_ent);
+						if (world instanceof ServerLevel _level) {
+							LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+							entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(entity.getX(), entity.getY(), entity.getZ())));
+							entityToSpawn.setVisualOnly(true);
+							_level.addFreshEntity(entityToSpawn);
 						}
-						if (sourceentity instanceof LivingEntity)
-							((LivingEntity) sourceentity)
-									.addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 60, (int) 1, (false), (false)));
-						if (sourceentity instanceof LivingEntity)
-							((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.WEAKNESS, (int) 60, (int) 1, (false), (false)));
-						if (sourceentity instanceof LivingEntity)
-							((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.BLINDNESS, (int) 60, (int) 1, (false), (false)));
-						if (sourceentity instanceof LivingEntity)
-							((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) 60, (int) 5, (false), (false)));
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity)
-									.addPotionEffect(new EffectInstance(InvincibilityPotionEffect.potion, (int) 200, (int) 1, (true), (false)));
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity)
-									.addPotionEffect(new EffectInstance(HelmetPotionEffect.potion, (int) 200, (int) 14, (true), (false)));
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.STRENGTH, (int) 200, (int) 5, (true), (false)));
-						if (entity instanceof LivingEntity)
-							((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.REGENERATION, (int) 200, (int) 5, (true), (false)));
-						if (world instanceof World && !world.isRemote()) {
-							((World) world).playSound(null, new BlockPos(x, y, z),
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:flashbang")),
-									SoundCategory.NEUTRAL, (float) 1, (float) 1);
-						} else {
-							((World) world).playSound(x, y, z,
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:flashbang")),
-									SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+						if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 60, 1, false, false));
+						if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 60, 1, false, false));
+						if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 1, false, false));
+						if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 60, 5, false, false));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.INVINCIBILITY, 200, 1, true, false));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.HELMET, 200, 14, true, false));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 200, 5, true, false));
+						if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 200, 5, true, false));
+						if (world instanceof Level _level) {
+							if (!_level.isClientSide()) {
+								_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:flashbang")), SoundSource.NEUTRAL, 1, 1);
+							} else {
+								_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:flashbang")), SoundSource.NEUTRAL, 1, 1, false);
+							}
 						}
 					}
 				}

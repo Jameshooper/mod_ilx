@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:kiemura",
+  "features": "mod_ilx:kiemurablock",
+  "step": "underground_ores"
+}

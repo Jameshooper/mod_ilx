@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 8,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.IRON_NUGGET"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.IRON_NUGGET"
-      },
-      {
-        "value": "CUSTOM:Vahai"
-      },
-      {
-        "value": "Items.IRON_NUGGET"
-      },
-      {
-        "value": "Items.IRON_NUGGET"
-      },
-      {
-        "value": "Items.GUNPOWDER"
-      },
-      {
-        "value": "Items.IRON_NUGGET"
-      }
+      "",
+      "Items.IRON_NUGGET",
+      "",
+      "Items.IRON_NUGGET",
+      "CUSTOM:Vahai",
+      "Items.IRON_NUGGET",
+      "Items.IRON_NUGGET",
+      "Items.GUNPOWDER",
+      "Items.IRON_NUGGET"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ammo"
-    },
+    "recipeReturnStack": "CUSTOM:Ammo",
     "name": "ammio",
     "namespace": "mod"
   }

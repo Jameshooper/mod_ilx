@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "mod_ilx:tohkowood_planks"
+  },
+  "result": {
+    "id": "mod_ilx:tohkowood_fence_gate",
+    "count": 1
+  }
+}

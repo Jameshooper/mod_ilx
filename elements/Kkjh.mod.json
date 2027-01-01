@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 6,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "Items.DYE#4"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.SLIME_BALL"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Beemium",
+      "Items.DYE#4",
+      "CUSTOM:Beemium",
+      "Blocks.WOOL",
+      "Blocks.WOOL",
+      "Blocks.WOOL",
+      "",
+      "Items.SLIME_BALL",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Lana"
-    },
+    "recipeReturnStack": "CUSTOM:Lana",
     "name": "kkjh",
     "namespace": "mod"
   }

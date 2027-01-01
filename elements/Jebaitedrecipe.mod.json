@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "jebaitedcrafting",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Illusionblock"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Illusionblock"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "CUSTOM:Hamaham"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:Hamaham"
-      }
+      "CUSTOM:Illusionblock",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Illusionblock",
+      "CUSTOM:Clonerium",
+      "CUSTOM:Clonerium",
+      "CUSTOM:Clonerium",
+      "CUSTOM:Hamaham",
+      "CUSTOM:Magicalium",
+      "CUSTOM:Hamaham"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Jebaited"
-    },
+    "recipeReturnStack": "CUSTOM:Jebaited",
     "name": "jebaitedrecipe",
     "namespace": "mod"
   }

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#forge:silmas_log"
+  ],
+  "result": {
+    "id": "mod_ilx:silmas_planks",
+    "count": 4
+  }
+}

@@ -1,40 +1,56 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Gypryt"
-      }
+      "CUSTOM:Gypryt"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "CUSTOM:Gryminiimi"
-    },
-    "fluidBlock": {
-      "value": "Blocks.WATER"
-    },
+    "mainFillerBlock": "CUSTOM:Gryminiimi",
+    "fluidBlock": "Blocks.WATER",
+    "seaLevel": 63,
+    "generateOreVeins": true,
+    "generateAquifers": true,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
+    "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": false,
-    "isDark": true,
+    "ambientLight": 0.0,
     "doesWaterVaporize": false,
-    "sleepResult": "ALLOW",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": false,
-    "portalFrame": {
-      "value": "Blocks.CRYING_OBSIDIAN"
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 0,
+    "maxMonsterSpawnLightLimit": 7,
+    "monsterSpawnBlockLightLimit": 0,
+    "portalFrame": "Blocks.CRYING_OBSIDIAN",
+    "portalParticles": "CUSTOM:Kylmyjaa",
     "portalLuminance": 3,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Gyperdimension Portal Igniter",
-    "igniterTab": {
-      "value": "TOOLS"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "texture": "rerererrerrerer",
     "portalTexture": "wppoo",
     "enablePortal": true

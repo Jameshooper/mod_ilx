@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,28 +13,32 @@
       {
         "type": "button",
         "data": {
+          "name": "button_empty",
           "text": "                                      ok                                       ",
-          "onClick": {
-            "name": "Close"
-          },
+          "isUndecorated": false,
+          "onClick": "Close",
           "width": 225,
           "height": 20,
-          "name": "                                      ok                                       ",
           "x": 99,
-          "y": 195
+          "y": 195,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "you got mailed",
+          "name": "label_you_got_mailed",
+          "text": {
+            "fixedValue": "you got mailed"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "you got mailed",
+          "hasShadow": false,
           "x": 175,
-          "y": 20
+          "y": 20,
+          "locked": false
         }
       },
       {
@@ -42,23 +46,19 @@
         "data": {
           "image": "yellow_face_omg.png",
           "use1Xscale": true,
-          "name": "yellow_face_omg.png",
           "x": 124,
-          "y": 29
+          "y": 29,
+          "locked": false
         }
       }
     ],
-    "onOpen": {
-      "name": "MailedThisGUIIsOpened2"
-    },
-    "onClosed": {
-      "name": "MailedThisGUIIsClosed2"
-    },
+    "onOpen": "MailedThisGUIIsOpened2",
+    "onClosed": "MailedThisGUIIsClosed2",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    " e "
+  ],
+  "key": {
+    "a": "mod_ilx:blagaimnumingot",
+    "b": "minecraft:netherite_scrap",
+    "c": "mod_ilx:ancient_dust",
+    "d": "mod_ilx:ancient_rod",
+    "e": "mod_ilx:ancient_stuff"
+  },
+  "result": {
+    "id": "mod_ilx:ultimate_ancient_rod",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "cool",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "bca",
+    "a  "
+  ],
+  "key": {
+    "a": "mod_ilx:nakrium",
+    "b": "mod_ilx:glowelektroniikka",
+    "c": "mod_ilx:boost_2"
+  },
+  "result": {
+    "id": "mod_ilx:boost_3",
+    "count": 1
+  }
+}

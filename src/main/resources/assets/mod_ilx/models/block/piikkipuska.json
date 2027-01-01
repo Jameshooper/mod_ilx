@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/piikkipuska",
   "textures": {
-    "all": "mod_ilx:blocks/apiiikki",
-    "particle": "mod_ilx:blocks/apiiikki",
-    "0": "mod_ilx:blocks/apiiikki"
+    "all": "mod_ilx:block/apiiikki",
+    "particle": "mod_ilx:block/apiiikki",
+    "0": "mod_ilx:block/apiiikki"
   }
 }

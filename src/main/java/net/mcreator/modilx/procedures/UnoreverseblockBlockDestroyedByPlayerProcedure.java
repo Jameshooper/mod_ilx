@@ -1,24 +1,20 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.DamageSource;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.server.level.ServerLevel;
 
 public class UnoreverseblockBlockDestroyedByPlayerProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure UnoreverseblockBlockDestroyedByPlayer!");
+	public static void execute(LevelAccessor world, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof LivingEntity) {
-			((LivingEntity) entity).attackEntityFrom(new DamageSource("reverse").setDamageBypassesArmor(), (float) 340);
+		{
+			Entity _ent = entity;
+			if (_ent.level() instanceof ServerLevel _serverLevel) {
+				_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.GENERIC)), 340);
+			}
 		}
 	}
 }

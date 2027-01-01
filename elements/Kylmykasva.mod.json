@@ -1,5 +1,5 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "plant",
   "definition": {
     "renderType": 12,
@@ -11,10 +11,22 @@
     "tintType": "No tint",
     "isItemTinted": false,
     "plantType": "normal",
-    "staticPlantGenerationType": "Flower",
+    "suspiciousStewDuration": 0,
+    "secondaryTreeChance": 0.1,
+    "trees": [
+      null,
+      null
+    ],
+    "flowerTrees": [
+      null,
+      null
+    ],
+    "megaTrees": [
+      null,
+      null
+    ],
     "growapableSpawnType": "Plains",
     "growapableMaxHeight": 3,
-    "doublePlantGenerationType": "Flower",
     "customBoundingBox": false,
     "disableOffset": false,
     "boundingBoxes": [
@@ -29,41 +41,54 @@
       }
     ],
     "name": "Kylmykasva",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilx"
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "CUSTOM:Ilx"
+    ],
     "hardness": 0.0,
     "resistance": 0.0,
     "luminance": 0,
     "unbreakable": false,
-    "soundOnStep": {
-      "value": "PLANT"
-    },
+    "isSolid": false,
+    "isWaterloggable": false,
+    "hasBlockItem": true,
+    "maxStackSize": 64,
+    "rarity": "COMMON",
+    "immuneToFire": false,
+    "soundOnStep": "PLANT",
+    "isCustomSoundType": false,
     "useLootTableForDrops": false,
-    "customDrop": {
-      "value": "Items.STICK"
-    },
+    "customDrop": "Items.STICK",
     "dropAmount": 1,
+    "xpAmountMin": 0,
+    "xpAmountMax": 0,
     "forceTicking": false,
     "emissiveRendering": false,
     "hasTileEntity": false,
     "isReplaceable": false,
     "colorOnMap": "DEFAULT",
-    "creativePickItem": {
-      "value": ""
-    },
+    "creativePickItem": "",
     "offsetType": "XZ",
     "aiPathNodeType": "DEFAULT",
+    "ignitedByLava": false,
     "flammability": 100,
     "fireSpreadSpeed": 60,
     "jumpFactor": 1.0,
     "speedFactor": 1.0,
     "canBePlacedOn": [],
+    "isBonemealable": false,
     "frequencyOnChunks": 5,
-    "spawnWorldTypes": [
-      "CUSTOM:Kylmy"
+    "generateFeature": true,
+    "restrictionBiomes": [
+      "frozen_river",
+      "snowy_tundra",
+      "CUSTOM:Hyhyhy",
+      "CUSTOM:Extre"
     ],
-    "restrictionBiomes": []
+    "generationType": "Flower",
+    "patchSize": 64,
+    "generateAtAnyHeight": false
   }
 }

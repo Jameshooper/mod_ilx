@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    " e "
+  ],
+  "key": {
+    "a": "mod_ilx:magicalium",
+    "b": "minecraft:dragon_egg",
+    "c": "mod_ilx:almont_water_drink",
+    "d": "mod_ilx:mikkikylmykkiliinimieksu",
+    "e": "mod_ilx:sillitikku"
+  },
+  "result": {
+    "id": "mod_ilx:ultrainstict",
+    "count": 1
+  }
+}

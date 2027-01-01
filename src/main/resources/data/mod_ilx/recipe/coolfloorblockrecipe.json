@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stonee",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bbb",
+    "cba"
+  ],
+  "key": {
+    "a": "minecraft:polished_granite",
+    "b": "minecraft:stone",
+    "c": "minecraft:polished_blackstone"
+  },
+  "result": {
+    "id": "mod_ilx:cool_floor_block",
+    "count": 9
+  }
+}

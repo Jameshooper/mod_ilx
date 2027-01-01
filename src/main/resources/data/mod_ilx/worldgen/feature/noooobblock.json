@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "size": 5,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:grass_block"
+      },
+      "state": "mod_ilx:noooobblock"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:dirt"
+      },
+      "state": "mod_ilx:noooobblock"
+    }
+  ]
+}

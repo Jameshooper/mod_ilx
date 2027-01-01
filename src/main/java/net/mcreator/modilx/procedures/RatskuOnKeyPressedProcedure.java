@@ -1,38 +1,18 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.potion.RatskureptskuPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class RatskuOnKeyPressedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure RatskuOnKeyPressed!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (new Object() {
-			boolean check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == RatskureptskuPotionEffect.potion)
-							return true;
-					}
-				}
-				return false;
-			}
-		}.check(entity)) {
-			entity.fallDistance = (float) (2);
-			entity.setMotion(0, 0.7, 0);
+		if (entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(ModIlxModMobEffects.RATSKUREPTSKU)) {
+			entity.fallDistance = 2;
+			entity.setDeltaMovement(new Vec3(0, 0.7, 0));
 		}
 	}
 }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Silver"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      }
+      "CUSTOM:Glovadust",
+      "CUSTOM:Silver",
+      "CUSTOM:Glovadust",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Unium",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Elektra"
-    },
+    "recipeReturnStack": "CUSTOM:Elektra",
     "name": "elektrarecipe",
     "namespace": "mod"
   }

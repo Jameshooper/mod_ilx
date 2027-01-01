@@ -1,45 +1,28 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:PalapuuLog"
-      },
-      {
-        "value": "CUSTOM:PalapuuLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:PalapuuLog"
-      },
-      {
-        "value": "CUSTOM:PalapuuLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:PalapuuLog",
+      "CUSTOM:PalapuuLog",
+      "",
+      "CUSTOM:PalapuuLog",
+      "CUSTOM:PalapuuLog",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:PalapuuWood"
-    },
+    "recipeReturnStack": "CUSTOM:PalapuuWood",
     "name": "palapuu_wood_recipe",
     "namespace": "mod"
   }

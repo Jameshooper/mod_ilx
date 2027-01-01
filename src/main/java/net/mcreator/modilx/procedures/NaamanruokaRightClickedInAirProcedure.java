@@ -1,35 +1,24 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.items.ItemHandlerHelper;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.util.Prediction;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.item.NaamaruokaaukiItem;
-import net.mcreator.modilx.item.NaamanruokaItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class NaamanruokaRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure NaamanruokaRightClickedInAir!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
+		if (entity instanceof Player _player) {
+			ItemStack _stktoremove = new ItemStack(ModIlxModItems.NAAMANRUOKA.get());
+			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof PlayerEntity) {
-			ItemStack _stktoremove = new ItemStack(NaamanruokaItem.block);
-			((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-					((PlayerEntity) entity).container.func_234641_j_());
-		}
-		if (entity instanceof PlayerEntity) {
-			ItemStack _setstack = new ItemStack(NaamaruokaaukiItem.block);
-			_setstack.setCount((int) 1);
-			ItemHandlerHelper.giveItemToPlayer(((PlayerEntity) entity), _setstack);
+		if (entity instanceof Player _player) {
+			ItemStack _setstack = new ItemStack(ModIlxModItems.NAAMARUOKAAUKI.get()).copy();
+			_setstack.setCount(1);
+			_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 		}
 	}
 }

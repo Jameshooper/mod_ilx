@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 4,
     "group": "haaheli",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Haaheli"
-      },
-      {
-        "value": "CUSTOM:Lohkiili"
-      },
-      {
-        "value": "CUSTOM:Haaheli"
-      },
-      {
-        "value": "CUSTOM:Lohkiili"
-      },
-      {
-        "value": "Blocks.COBBLESTONE"
-      },
-      {
-        "value": "CUSTOM:Lohkiili"
-      },
-      {
-        "value": "CUSTOM:Haaheli"
-      },
-      {
-        "value": "CUSTOM:Lohkiili"
-      },
-      {
-        "value": "CUSTOM:Haaheli"
-      }
+      "CUSTOM:Haaheli",
+      "CUSTOM:Lohkiili",
+      "CUSTOM:Haaheli",
+      "CUSTOM:Lohkiili",
+      "Blocks.COBBLESTONE",
+      "CUSTOM:Lohkiili",
+      "CUSTOM:Haaheli",
+      "CUSTOM:Lohkiili",
+      "CUSTOM:Haaheli"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Hyyheli"
-    },
+    "recipeReturnStack": "CUSTOM:Hyyheli",
     "name": "haahelium",
     "namespace": "mod"
   }

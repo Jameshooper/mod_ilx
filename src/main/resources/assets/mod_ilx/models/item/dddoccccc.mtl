@@ -1,13 +1,14 @@
 newmtl m_0
+Ns 100.0
+d 1.0
 Ka 0.0 0.0 0.0
 Kd 0.0 0.0 0.0
 Ks 0.0 0.0 0.0
-map_Kd mod_ilx:blocks/docc
-Ns 100.0
-d 1.0
+map_Kd m_0
 newmtl none
+Ns 100.0
+d 1.0
 Ka 0.0 0.0 0.0
 Kd 0.0 0.0 0.0
 Ks 0.0 0.0 0.0
-Ns 100.0
-d 1.0
+map_Kd none

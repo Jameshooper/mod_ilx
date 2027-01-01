@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    " aa",
+    "  a"
+  ],
+  "key": {
+    "a": "#minecraft:planks"
+  },
+  "result": {
+    "id": "mod_ilx:avadiir",
+    "count": 1
+  }
+}

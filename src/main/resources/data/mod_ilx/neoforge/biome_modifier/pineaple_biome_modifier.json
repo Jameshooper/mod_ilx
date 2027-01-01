@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:fruitbiome",
+  "features": "mod_ilx:pineaple",
+  "step": "vegetal_decoration"
+}

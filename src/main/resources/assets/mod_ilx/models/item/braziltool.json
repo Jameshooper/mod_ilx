@@ -1,6 +1,6 @@
 {
   "parent": "item/handheld",
   "textures": {
-    "layer0": "mod_ilx:items/no_way"
+    "layer0": "mod_ilx:item/no_way"
   }
 }

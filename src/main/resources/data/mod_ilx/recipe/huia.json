@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": "mod_ilx:silver",
+    "b": "minecraft:redstone_block",
+    "c": "mod_ilx:elektroniikka",
+    "d": "mod_ilx:lakala",
+    "e": "mod_ilx:glovadust"
+  },
+  "result": {
+    "id": "mod_ilx:infinity",
+    "count": 1
+  }
+}

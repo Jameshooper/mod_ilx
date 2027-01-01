@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:wandering_soul_block"
+  ],
+  "result": {
+    "id": "mod_ilx:wandering_soul_item",
+    "count": 9
+  }
+}

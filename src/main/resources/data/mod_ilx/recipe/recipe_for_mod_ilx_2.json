@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "killahdus",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:wandering_soul_item",
+    "b": "mod_ilx:unobtainium",
+    "c": "mod_ilx:blagaimnumingot",
+    "d": "mod_ilx:nakriumn_sword"
+  },
+  "result": {
+    "id": "mod_ilx:killstreak",
+    "count": 1
+  }
+}

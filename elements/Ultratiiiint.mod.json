@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Hyyheli"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Babsium"
-      },
-      {
-        "value": "CUSTOM:Leteum"
-      },
-      {
-        "value": "CUSTOM:Babsium"
-      },
-      {
-        "value": "CUSTOM:Megatnt"
-      },
-      {
-        "value": "CUSTOM:Megatnt"
-      },
-      {
-        "value": "CUSTOM:Megatnt"
-      }
+      "CUSTOM:Unium",
+      "CUSTOM:Hyyheli",
+      "CUSTOM:Unium",
+      "CUSTOM:Babsium",
+      "CUSTOM:Leteum",
+      "CUSTOM:Babsium",
+      "CUSTOM:Megatnt",
+      "CUSTOM:Megatnt",
+      "CUSTOM:Megatnt"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Explodestick"
-    },
+    "recipeReturnStack": "CUSTOM:Explodestick",
     "name": "ultratiiiint",
     "namespace": "mod"
   }

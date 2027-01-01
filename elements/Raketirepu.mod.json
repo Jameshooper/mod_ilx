@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "armor",
   "definition": {
     "enableHelmet": false,
@@ -10,21 +10,27 @@
     "textureLeggings": "",
     "enableBoots": false,
     "textureBoots": "",
-    "onBodyTick": {
-      "name": "RaketirepuBodyTickEvent"
-    },
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
-    },
+    "onBodyTick": "RaketirepuBodyTickEvent",
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "armorTextureFile": "raketi",
     "helmetName": "Raketirepu Helmet",
     "bodyName": "Raketirepu Body",
     "leggingsName": "Raketirepu Leggings",
     "bootsName": "Raketirepu Boots",
-    "helmetSpecialInfo": [],
-    "bodySpecialInfo": [],
-    "leggingsSpecialInfo": [],
-    "bootsSpecialInfo": [],
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
     "helmetModelName": "Default",
     "helmetModelPart": "Helmet",
     "helmetModelTexture": "From armor",
@@ -41,6 +47,18 @@
     "bootsModelPartL": "Boots L",
     "bootsModelPartR": "Boots R",
     "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetTranslucency": false,
+    "bodyTranslucency": false,
+    "leggingsTranslucency": false,
+    "bootsTranslucency": false,
     "helmetImmuneToFire": false,
     "bodyImmuneToFire": false,
     "leggingsImmuneToFire": false,
@@ -50,12 +68,12 @@
     "damageValueBody": 6,
     "damageValueLeggings": 5,
     "damageValueBoots": 2,
-    "enchantability": 0,
+    "enchantability": 1,
     "toughness": 0.1,
     "knockbackResistance": 0.0,
-    "equipSound": {
-      "value": "item.armor.equip_iron"
-    },
-    "repairItems": []
+    "equipSound": "item.armor.equip_iron",
+    "repairItems": [],
+    "rarity": "COMMON",
+    "attributeModifiers": []
   }
 }

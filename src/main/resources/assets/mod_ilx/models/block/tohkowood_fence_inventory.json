@@ -1,7 +1,7 @@
 {
   "parent": "block/fence_inventory",
   "textures": {
-    "texture": "mod_ilx:blocks/tohkowood_planks",
-    "particle": "mod_ilx:blocks/tohkowood_planks"
+    "texture": "mod_ilx:block/tohkowood_planks",
+    "particle": "mod_ilx:block/tohkowood_planks"
   }
 }

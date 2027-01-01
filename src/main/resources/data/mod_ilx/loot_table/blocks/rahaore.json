@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/rahaore",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mod_ilx:raha"
+        }
+      ]
+    }
+  ]
+}

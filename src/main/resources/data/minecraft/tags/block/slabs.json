@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:kylma_slab",
+    "mod_ilx:saku_wood_slab",
+    "mod_ilx:silmas_slab",
+    "mod_ilx:timsku_slab",
+    "mod_ilx:vaara_slab",
+    "mod_ilx:lolaslap",
+    "mod_ilx:palapuu_slab",
+    "mod_ilx:lally_slab",
+    "mod_ilx:tohkowood_slab",
+    "mod_ilx:ujee_wood_slab",
+    "mod_ilx:ananas_wood_slab",
+    "mod_ilx:blood_slab",
+    "mod_ilx:outowood_slab"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/vymmy_kasva",
   "textures": {
-    "all": "mod_ilx:blocks/kasva",
-    "particle": "mod_ilx:blocks/kasva",
-    "0": "mod_ilx:blocks/kasva"
+    "all": "mod_ilx:block/kasva",
+    "particle": "mod_ilx:block/kasva",
+    "0": "mod_ilx:block/kasva"
   }
 }

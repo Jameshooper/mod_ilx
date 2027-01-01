@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -13,15 +13,15 @@
       {
         "type": "button",
         "data": {
+          "name": "button_buy",
           "text": "buy",
-          "onClick": {
-            "name": "Whenbought"
-          },
+          "isUndecorated": false,
+          "onClick": "Whenbought",
           "width": 40,
           "height": 20,
-          "name": "buy",
           "x": 198,
-          "y": 93
+          "y": 93,
+          "locked": false
         }
       },
       {
@@ -29,16 +29,19 @@
         "data": {
           "inputLimit": {
             "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
           },
           "id": 0,
-          "disableStackInteraction": false,
-          "dropItemsWhenNotBound": false,
-          "onTakenFromSlot": {
-            "name": "Nostealing"
+          "disablePickup": {
+            "fixedValue": false
           },
-          "name": "Slot #0",
+          "dropItemsWhenNotBound": false,
+          "onTakenFromSlot": "Nostealing",
           "x": 289,
-          "y": 33
+          "y": 33,
+          "locked": false
         }
       },
       {
@@ -46,67 +49,80 @@
         "data": {
           "inputLimit": {
             "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
           },
           "id": 1,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": false,
-          "name": "Slot #1",
           "x": 289,
-          "y": 55
+          "y": 55,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "price",
+          "name": "label_price",
+          "text": {
+            "fixedValue": "price"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "price",
+          "hasShadow": false,
           "x": 257,
-          "y": 58
+          "y": 58,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "item",
+          "name": "label_item",
+          "text": {
+            "fixedValue": "item"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "item",
+          "hasShadow": false,
           "x": 264,
-          "y": 36
+          "y": 36,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_set_price",
           "text": "set price",
-          "onClick": {
-            "name": "Setpricee"
-          },
+          "isUndecorated": false,
+          "onClick": "Setpricee",
           "width": 70,
           "height": 20,
-          "name": "set price",
           "x": 113,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_set_item",
           "text": "set item",
-          "onClick": {
-            "name": "Whenitem"
-          },
+          "isUndecorated": false,
+          "onClick": "Whenitem",
           "width": 65,
           "height": 20,
-          "name": "set item",
           "x": 113,
-          "y": 28
+          "y": 28,
+          "locked": false
         }
       },
       {
@@ -115,31 +131,38 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 2,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #2",
           "x": 174,
-          "y": 94
+          "y": 94,
+          "locked": false
         }
       },
       {
         "type": "outputslot",
         "data": {
           "id": 3,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #3",
           "x": 245,
-          "y": 94
+          "y": 94,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

@@ -1,63 +1,22 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.ItemUseAnimation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
 
-import net.minecraft.item.UseAction;
-import net.minecraft.item.Rarity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.block.BlockState;
-
-import net.mcreator.modilx.itemgroup.IlxItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
-
-@ModIlxModElements.ModElement.Tag
-public class LanayperItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:lanayper")
-	public static final Item block = null;
-
-	public LanayperItem(ModIlxModElements instance) {
-		super(instance, 207);
+public class LanayperItem extends Item {
+	public LanayperItem(Item.Properties properties) {
+		super(properties.rarity(Rarity.RARE));
 	}
 
 	@Override
-	public void initElements() {
-		elements.items.add(() -> new ItemCustom());
+	public ItemUseAnimation getUseAnimation(ItemStack itemstack) {
+		return ItemUseAnimation.EAT;
 	}
 
-	public static class ItemCustom extends Item {
-		public ItemCustom() {
-			super(new Item.Properties().group(IlxItemGroup.tab).maxStackSize(64).rarity(Rarity.RARE));
-			setRegistryName("lanayper");
-		}
-
-		@Override
-		public UseAction getUseAction(ItemStack itemstack) {
-			return UseAction.EAT;
-		}
-
-		@Override
-		public int getItemEnchantability() {
-			return 0;
-		}
-
-		@Override
-		public int getUseDuration(ItemStack itemstack) {
-			return 0;
-		}
-
-		@Override
-		public float getDestroySpeed(ItemStack par1ItemStack, BlockState par2Block) {
-			return 1F;
-		}
-
-		@Override
-		@OnlyIn(Dist.CLIENT)
-		public boolean hasEffect(ItemStack itemstack) {
-			return true;
-		}
+	@Override
+	public boolean isFoil(ItemStack itemstack) {
+		return true;
 	}
 }

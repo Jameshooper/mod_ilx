@@ -1,34 +1,21 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.component.DataComponents;
 
 public class AnchorLivingEntityIsHitWithToolProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure AnchorLivingEntityIsHitWithTool!");
+	public static void execute(Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure AnchorLivingEntityIsHitWithTool!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
 		double dx = 0;
 		double dy = 0;
 		double dz = 0;
-		if (itemstack.getOrCreateTag().getBoolean("flingSet")) {
-			dx = (itemstack.getOrCreateTag().getDouble("flingX") - entity.getPosX());
-			dy = (itemstack.getOrCreateTag().getDouble("flingY") - entity.getPosY());
-			dz = (itemstack.getOrCreateTag().getDouble("flingZ") - entity.getPosZ());
+		if (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBooleanOr("flingSet", false)) {
+			dx = itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingX", 0) - entity.getX();
+			dy = itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingY", 0) - entity.getY();
+			dz = itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingZ", 0) - entity.getZ();
 			double maxSpeed = 4.0; // nopeusraja
 			double dist = Math.sqrt(dx * dx + dz * dz);
 			// lentoaika tickeinä: pidempi matka = pidempi lento
@@ -40,7 +27,7 @@ public class AnchorLivingEntityIsHitWithToolProcedure {
 				vy = (dy + 3.92 * ticks) * 0.02 / (1 - Math.pow(0.98, ticks)) - 3.92;
 			}
 			// vaakanopeus, joka huomioi ilmanvastuksen ja maan kitkan
-			double factor = entity.isOnGround() ? 1 + 0.546 * (1 - Math.pow(0.91, ticks - 1)) / 0.09 : (1 - Math.pow(0.91, ticks)) / 0.09;
+			double factor = entity.onGround() ? 1 + 0.546 * (1 - Math.pow(0.91, ticks - 1)) / 0.09 : (1 - Math.pow(0.91, ticks)) / 0.09;
 			double vx = dx / factor;
 			double vz = dz / factor;
 			// nopeusraja
@@ -50,8 +37,8 @@ public class AnchorLivingEntityIsHitWithToolProcedure {
 				vz = vz * maxSpeed / speed;
 			}
 			vy = Math.min(vy, maxSpeed);
-			entity.setMotion(vx, vy, vz);
-			entity.velocityChanged = true;
+			entity.setDeltaMovement(vx, vy, vz);
+			entity.syncVelocity = true;
 		}
 	}
 }

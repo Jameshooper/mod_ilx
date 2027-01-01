@@ -1,89 +1,46 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-import net.minecraft.client.gui.widget.TextFieldWidget;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.server.permissions.LevelBasedPermissionSet;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.network.chat.Component;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandSource;
 
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.HashMap;
+import net.mcreator.modilx.init.ModIlxModMenus;
 
 public class SetmodcodeProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Setmodcode!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("guistate") == null) {
-			if (!dependencies.containsKey("guistate"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency guistate for procedure Setmodcode!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		HashMap guistate = (HashMap) dependencies.get("guistate");
-		if ((new Object() {
-			public String getText() {
-				TextFieldWidget _tf = (TextFieldWidget) guistate.get("text:imput_mod_code");
-				if (_tf != null) {
-					return _tf.getText();
-				}
-				return "";
-			}
-		}.getText()).equals("//speed 1")) {
-			if (entity instanceof LivingEntity)
-				((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.SPEED, (int) 999999, (int) 4, (false), (false)));
-		} else if ((new Object() {
-			public String getText() {
-				TextFieldWidget _tf = (TextFieldWidget) guistate.get("text:imput_mod_code");
-				if (_tf != null) {
-					return _tf.getText();
-				}
-				return "";
-			}
-		}.getText()).equals("//speed 2")) {
-			if (entity instanceof LivingEntity)
-				((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.SPEED, (int) 999999, (int) 10, (false), (false)));
-		} else if ((new Object() {
-			public String getText() {
-				TextFieldWidget _tf = (TextFieldWidget) guistate.get("text:imput_mod_code");
-				if (_tf != null) {
-					return _tf.getText();
-				}
-				return "";
-			}
-		}.getText()).equals("//speed 3")) {
-			if (entity instanceof LivingEntity)
-				((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.SPEED, (int) 999999, (int) 22, (false), (false)));
-		} else if ((new Object() {
-			public String getText() {
-				TextFieldWidget _tf = (TextFieldWidget) guistate.get("text:imput_mod_code");
-				if (_tf != null) {
-					return _tf.getText();
-				}
-				return "";
-			}
-		}.getText()).equals("//set {idk} as; \"mod\" shutdown")) {
+		if (((entity instanceof Player _entity0 && _entity0.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu0) ? _menu0.getMenuState(0, "imput_mod_code", "") : "").equals("//speed 1")) {
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 999999, 4, false, false));
+		} else if (((entity instanceof Player _entity2 && _entity2.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu2) ? _menu2.getMenuState(0, "imput_mod_code", "") : "").equals("//speed 2")) {
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 999999, 10, false, false));
+		} else if (((entity instanceof Player _entity4 && _entity4.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu4) ? _menu4.getMenuState(0, "imput_mod_code", "") : "").equals("//speed 3")) {
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 999999, 22, false, false));
+		} else if (((entity instanceof Player _entity6 && _entity6.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu6) ? _menu6.getMenuState(0, "imput_mod_code", "") : "").equals("//set {idk} as; \"mod\" shutdown")) {
 			{
 				Entity _ent = entity;
-				if (!_ent.world.isRemote && _ent.world.getServer() != null) {
-					_ent.world.getServer().getCommandManager().handleCommand(_ent.getCommandSource().withFeedbackDisabled().withPermissionLevel(4),
+				if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
+					_ent.level().getServer().getCommands().performPrefixedCommand(
+							new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null, LevelBasedPermissionSet.OWNER, _ent.level().getServer(), _ent),
 							"kick @e");
 				}
 			}
 		} else {
-			if (entity instanceof PlayerEntity)
-				((PlayerEntity) entity).closeScreen();
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent("We do not understand what you've just entered, please retry."),
-						(false));
-			}
+			if (entity instanceof Player _player)
+				_player.closeContainer();
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(Component.literal("We do not understand what you've just entered, please retry."), false);
 		}
 	}
 }

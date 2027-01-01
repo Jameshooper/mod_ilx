@@ -1,55 +1,27 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.state.Property;
-import net.minecraft.block.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.core.BlockPos;
 
-import net.mcreator.modilx.block.GateopenBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
 public class GateopenRedstoneOnProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure GateopenRedstoneOn!");
-			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure GateopenRedstoneOn!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure GateopenRedstoneOn!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure GateopenRedstoneOn!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
+	public static void execute(LevelAccessor world, double x, double y, double z) {
 		{
-			BlockPos _bp = new BlockPos(x, y, z);
-			BlockState _bs = GateopenBlock.block.getDefaultState();
+			BlockPos _bp = BlockPos.containing(x, y, z);
+			BlockState _bs = ModIlxModBlocks.GATEOPEN.get().defaultBlockState();
 			BlockState _bso = world.getBlockState(_bp);
-			for (Map.Entry<Property<?>, Comparable<?>> entry : _bso.getValues().entrySet()) {
-				Property _property = _bs.getBlock().getStateContainer().getProperty(entry.getKey().getName());
-				if (_property != null && _bs.get(_property) != null)
+			for (Property<?> _propertyOld : _bso.getProperties()) {
+				Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
+				if (_propertyNew != null && _bs.getValue(_propertyNew) != null)
 					try {
-						_bs = _bs.with(_property, (Comparable) entry.getValue());
+						_bs = _bs.setValue(_propertyNew, _bso.getValue(_propertyOld));
 					} catch (Exception e) {
 					}
 			}
-			world.setBlockState(_bp, _bs, 3);
+			world.setBlock(_bp, _bs, 3);
 		}
 	}
 }

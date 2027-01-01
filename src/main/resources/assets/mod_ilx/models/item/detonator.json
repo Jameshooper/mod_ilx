@@ -1,6 +1,6 @@
 {
   "parent": "item/handheld",
   "textures": {
-    "layer0": "mod_ilx:items/detonator_texture"
+    "layer0": "mod_ilx:item/detonator_texture"
   }
 }

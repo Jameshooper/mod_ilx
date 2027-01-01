@@ -1,35 +1,23 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.component.DataComponents;
 
 public class TooolhitProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Tooolhit!");
+	public static void execute(Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure Tooolhit!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if ((itemstack.getOrCreateTag().getString("direction")).equals("x")) {
-			entity.setMotion(3, 0.7, 0);
-		} else if ((itemstack.getOrCreateTag().getString("direction")).equals("z")) {
-			entity.setMotion(0, 0.7, 3);
-		} else if ((itemstack.getOrCreateTag().getString("direction")).equals("x_neg")) {
-			entity.setMotion((-3), 0.7, 0);
+		if ((itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getStringOr("direction", "")).equals("x")) {
+			entity.setDeltaMovement(new Vec3(3, 0.7, 0));
+		} else if ((itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getStringOr("direction", "")).equals("z")) {
+			entity.setDeltaMovement(new Vec3(0, 0.7, 3));
+		} else if ((itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getStringOr("direction", "")).equals("x_neg")) {
+			entity.setDeltaMovement(new Vec3((-3), 0.7, 0));
 		} else {
-			entity.setMotion(0, 0.7, (-3));
+			entity.setDeltaMovement(new Vec3(0, 0.7, (-3)));
 		}
 	}
 }

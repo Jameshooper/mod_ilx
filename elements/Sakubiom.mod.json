@@ -1,14 +1,10 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Sakubiom",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "CUSTOM:Sakunruoka"
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "CUSTOM:Sakunruoka",
     "grassColor": {
       "value": -2240365,
       "falpha": 0.0
@@ -25,83 +21,81 @@
       "value": -2240365,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
-    "parent": {
-      "value": "No parent"
-    },
     "rainingPossibility": 0.1,
     "temperature": 0.7999999999999999,
-    "baseHeight": 0.2,
-    "heightVariation": 0.2,
-    "biomeType": "WARM",
     "spawnBiome": true,
-    "biomeWeight": 21,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 4,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 4,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 0,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnInCaves": false,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.22000000000000003,
+      "max": 0.6199999999999999
+    },
+    "genHumidity": {
+      "min": -1.22,
+      "max": -0.38000000000000006
+    },
+    "genContinentalness": {
+      "min": 0.10000000000000003,
+      "max": 0.94
+    },
+    "genErosion": {
+      "min": 0.38000000000000006,
+      "max": 1.22
+    },
+    "genWeirdness": {
+      "min": -0.6072625236945746,
+      "max": 0.23273747630542535
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 18,
     "vanillaTreeType": "Default",
     "treeType": 1,
     "minHeight": 21,
-    "maxWaterDepth": 17,
-    "treeStem": {
-      "value": "CUSTOM:Saku_woodLog"
-    },
-    "treeBranch": {
-      "value": "CUSTOM:Saku_woodLeaves"
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": "CUSTOM:Sakunruoka"
-    },
+    "treeStem": "CUSTOM:Saku_woodLog",
+    "treeBranch": "CUSTOM:Saku_woodLeaves",
+    "treeVines": "",
+    "treeFruits": "CUSTOM:Sakunruoka",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass",
+      "DefaultFlowers"
+    ],
     "spawnStronghold": false,
     "spawnMineshaft": false,
+    "spawnMineshaftMesa": false,
     "spawnPillagerOutpost": false,
     "villageType": "none",
     "spawnWoodlandMansion": false,
     "spawnJungleTemple": false,
     "spawnDesertPyramid": false,
+    "spawnSwampHut": false,
     "spawnIgloo": false,
     "spawnOceanMonument": false,
     "spawnShipwreck": false,
+    "spawnShipwreckBeached": false,
+    "spawnBuriedTreasure": false,
     "oceanRuinType": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "NONE",
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Saku"
-        },
+        "entity": "CUSTOM:Saku",
         "minGroup": 4,
         "maxGroup": 4,
         "weight": 20,

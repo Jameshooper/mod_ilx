@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "killahdus",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:NakriumnSword"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      }
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:NakriumnSword",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:WanderingSoulItem"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Killstreak"
-    },
+    "recipeReturnStack": "CUSTOM:Killstreak",
     "name": "recipe_for_mod_ilx_2",
     "namespace": "mod"
   }

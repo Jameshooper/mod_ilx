@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "unadiosmaster",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": "minecraft:arrow",
+    "b": "mod_ilx:itym",
+    "c": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "mod_ilx:locateitem",
+    "count": 1
+  }
+}

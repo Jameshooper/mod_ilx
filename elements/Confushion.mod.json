@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Confushion",
@@ -9,15 +9,12 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": true,
-    "isBenefitical": false,
+    "mobEffectCategory": "HARMFUL",
     "renderStatusInInventory": true,
     "renderStatusInHUD": true,
-    "onStarted": {
-      "name": "ConfushionPotionStartedapplied"
-    },
-    "onActiveTick": {
-      "name": "ConfushionOnPotionActiveTick"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "ConfushionPotionStartedapplied",
+    "onActiveTick": "ConfushionOnPotionActiveTick"
   }
 }

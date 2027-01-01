@@ -1,158 +1,92 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
-
-import net.minecraft.world.World;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.ItemGroup;
-import net.minecraft.item.Item;
-import net.minecraft.item.IArmorMaterial;
-import net.minecraft.item.ArmorItem;
-import net.minecraft.inventory.EquipmentSlotType;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.equipment.EquipmentAssets;
+import net.minecraft.world.item.equipment.ArmorType;
+import net.minecraft.world.item.equipment.ArmorMaterial;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.tags.TagKey;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.modilx.procedures.NakriumarmorArmorLeggingsTickEventProcedure;
 import net.mcreator.modilx.procedures.NakriumarmorArmorHelmetTickEventProcedure;
 import net.mcreator.modilx.procedures.NakriumarmorArmorBootsTickEventProcedure;
 import net.mcreator.modilx.procedures.NakriumarmorArmorBodyTickEventProcedure;
-import net.mcreator.modilx.ModIlxModElements;
 
-import java.util.stream.Stream;
+import javax.annotation.Nullable;
+
 import java.util.Map;
-import java.util.HashMap;
-import java.util.AbstractMap;
 
-@ModIlxModElements.ModElement.Tag
-public class NakriumarmorArmorItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:nakriumarmor_armor_helmet")
-	public static final Item helmet = null;
-	@ObjectHolder("mod_ilx:nakriumarmor_armor_chestplate")
-	public static final Item body = null;
-	@ObjectHolder("mod_ilx:nakriumarmor_armor_leggings")
-	public static final Item legs = null;
-	@ObjectHolder("mod_ilx:nakriumarmor_armor_boots")
-	public static final Item boots = null;
+public abstract class NakriumarmorArmorItem extends Item {
+	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(98, Map.of(ArmorType.BOOTS, 12, ArmorType.LEGGINGS, 16, ArmorType.CHESTPLATE, 22, ArmorType.HELMET, 12, ArmorType.BODY, 22), 30,
+			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 0f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:nakriumarmor_armor_repair_items")),
+			ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("mod_ilx:nakriumarmor_armor")));
 
-	public NakriumarmorArmorItem(ModIlxModElements instance) {
-		super(instance, 102);
+	private NakriumarmorArmorItem(Item.Properties properties) {
+		super(properties);
 	}
 
-	@Override
-	public void initElements() {
-		IArmorMaterial armormaterial = new IArmorMaterial() {
-			@Override
-			public int getDurability(EquipmentSlotType slot) {
-				return new int[]{13, 15, 16, 11}[slot.getIndex()] * 98;
-			}
+	public static class Helmet extends NakriumarmorArmorItem {
+		public Helmet(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.HELMET));
+		}
 
-			@Override
-			public int getDamageReductionAmount(EquipmentSlotType slot) {
-				return new int[]{12, 16, 22, 12}[slot.getIndex()];
+		@Override
+		public void inventoryTick(ItemStack itemstack, ServerLevel world, Entity entity, @Nullable EquipmentSlot equipmentSlot) {
+			super.inventoryTick(itemstack, world, entity, equipmentSlot);
+			if (entity instanceof Player player && (equipmentSlot != null && equipmentSlot.getType() == EquipmentSlot.Type.HUMANOID_ARMOR)) {
+				NakriumarmorArmorHelmetTickEventProcedure.execute(entity);
 			}
-
-			@Override
-			public int getEnchantability() {
-				return 30;
-			}
-
-			@Override
-			public net.minecraft.util.SoundEvent getSoundEvent() {
-				return (net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(""));
-			}
-
-			@Override
-			public Ingredient getRepairMaterial() {
-				return Ingredient.fromStacks(new ItemStack(NakriumItem.block));
-			}
-
-			@OnlyIn(Dist.CLIENT)
-			@Override
-			public String getName() {
-				return "nakriumarmor_armor";
-			}
-
-			@Override
-			public float getToughness() {
-				return 0f;
-			}
-
-			@Override
-			public float getKnockbackResistance() {
-				return 0f;
-			}
-		};
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.HEAD, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/nakriumarmor_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-
-			@Override
-			public void onArmorTick(ItemStack itemstack, World world, PlayerEntity entity) {
-				super.onArmorTick(itemstack, world, entity);
-				double x = entity.getPosX();
-				double y = entity.getPosY();
-				double z = entity.getPosZ();
-
-				NakriumarmorArmorHelmetTickEventProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("entity", entity))
-						.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-			}
-		}.setRegistryName("nakriumarmor_armor_helmet"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.CHEST, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/nakriumarmor_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-
-			@Override
-			public void onArmorTick(ItemStack itemstack, World world, PlayerEntity entity) {
-				double x = entity.getPosX();
-				double y = entity.getPosY();
-				double z = entity.getPosZ();
-
-				NakriumarmorArmorBodyTickEventProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("entity", entity))
-						.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-			}
-		}.setRegistryName("nakriumarmor_armor_chestplate"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.LEGS, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/nakriumarmor_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-
-			@Override
-			public void onArmorTick(ItemStack itemstack, World world, PlayerEntity entity) {
-				double x = entity.getPosX();
-				double y = entity.getPosY();
-				double z = entity.getPosZ();
-
-				NakriumarmorArmorLeggingsTickEventProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("entity", entity))
-						.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-			}
-		}.setRegistryName("nakriumarmor_armor_leggings"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.FEET, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/nakriumarmor_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-
-			@Override
-			public void onArmorTick(ItemStack itemstack, World world, PlayerEntity entity) {
-				double x = entity.getPosX();
-				double y = entity.getPosY();
-				double z = entity.getPosZ();
-
-				NakriumarmorArmorBootsTickEventProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("entity", entity))
-						.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-			}
-		}.setRegistryName("nakriumarmor_armor_boots"));
+		}
 	}
 
+	public static class Chestplate extends NakriumarmorArmorItem {
+		public Chestplate(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.CHESTPLATE));
+		}
+
+		@Override
+		public void inventoryTick(ItemStack itemstack, ServerLevel world, Entity entity, @Nullable EquipmentSlot equipmentSlot) {
+			super.inventoryTick(itemstack, world, entity, equipmentSlot);
+			if (entity instanceof Player player && (equipmentSlot != null && equipmentSlot.getType() == EquipmentSlot.Type.HUMANOID_ARMOR)) {
+				NakriumarmorArmorBodyTickEventProcedure.execute(entity);
+			}
+		}
+	}
+
+	public static class Leggings extends NakriumarmorArmorItem {
+		public Leggings(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.LEGGINGS));
+		}
+
+		@Override
+		public void inventoryTick(ItemStack itemstack, ServerLevel world, Entity entity, @Nullable EquipmentSlot equipmentSlot) {
+			super.inventoryTick(itemstack, world, entity, equipmentSlot);
+			if (entity instanceof Player player && (equipmentSlot != null && equipmentSlot.getType() == EquipmentSlot.Type.HUMANOID_ARMOR)) {
+				NakriumarmorArmorLeggingsTickEventProcedure.execute(entity);
+			}
+		}
+	}
+
+	public static class Boots extends NakriumarmorArmorItem {
+		public Boots(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.BOOTS));
+		}
+
+		@Override
+		public void inventoryTick(ItemStack itemstack, ServerLevel world, Entity entity, @Nullable EquipmentSlot equipmentSlot) {
+			super.inventoryTick(itemstack, world, entity, equipmentSlot);
+			if (entity instanceof Player player && (equipmentSlot != null && equipmentSlot.getType() == EquipmentSlot.Type.HUMANOID_ARMOR)) {
+				NakriumarmorArmorBootsTickEventProcedure.execute(entity);
+			}
+		}
+	}
 }

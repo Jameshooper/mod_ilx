@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:silmabiome",
+  "features": "mod_ilx:portala_1_feature",
+  "step": "surface_structures"
+}

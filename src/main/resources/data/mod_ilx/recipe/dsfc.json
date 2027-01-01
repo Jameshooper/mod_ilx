@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "mod_ilx:itym"
+  },
+  "result": {
+    "id": "mod_ilx:itymarmor_boots",
+    "count": 1
+  }
+}

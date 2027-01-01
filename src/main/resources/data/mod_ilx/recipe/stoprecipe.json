@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "mod_ilx:warnigsign",
+    "b": "mod_ilx:stoptool"
+  },
+  "result": {
+    "id": "mod_ilx:stopsign",
+    "count": 1
+  }
+}

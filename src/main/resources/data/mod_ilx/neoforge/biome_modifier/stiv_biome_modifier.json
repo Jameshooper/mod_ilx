@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:ohiobiome",
+  "spawners": {
+    "type": "mod_ilx:stiv",
+    "weight": 17,
+    "count": 1
+  }
+}

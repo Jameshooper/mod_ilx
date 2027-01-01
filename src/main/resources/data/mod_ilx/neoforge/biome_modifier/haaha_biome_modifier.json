@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:hyhyhy",
+  "spawners": {
+    "type": "mod_ilx:haaha",
+    "weight": 20,
+    "count": 4
+  }
+}

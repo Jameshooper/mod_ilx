@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.ICE"
-            },
+            "item": "Blocks.ICE",
             "weight": 10,
             "minCount": 3,
             "maxCount": 6,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.PACKED_ICE"
-            },
+            "item": "Blocks.PACKED_ICE",
             "weight": 10,
             "minCount": 3,
             "maxCount": 5,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.BLUE_ICE"
-            },
+            "item": "Blocks.BLUE_ICE",
             "weight": 10,
             "minCount": 2,
             "maxCount": 3,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.SNOWBALL"
-            },
+            "item": "Items.SNOWBALL",
             "weight": 8,
             "minCount": 7,
             "maxCount": 12,
@@ -69,9 +61,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Icesword"
-            },
+            "item": "CUSTOM:Icesword",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,
@@ -83,9 +73,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Klova"
-            },
+            "item": "CUSTOM:Klova",
             "weight": 8,
             "minCount": 1,
             "maxCount": 1,
@@ -106,9 +94,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.STRING"
-            },
+            "item": "Items.STRING",
             "weight": 7,
             "minCount": 3,
             "maxCount": 5,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Elektrikkiyr"
-            },
+            "item": "CUSTOM:Elektrikkiyr",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Raha1000"
-            },
+            "item": "CUSTOM:Raha1000",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -148,9 +130,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Kirsikka2"
-            },
+            "item": "CUSTOM:Kirsikka2",
             "weight": 1,
             "minCount": 2,
             "maxCount": 3,
@@ -162,9 +142,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Ultrasugar"
-            },
+            "item": "CUSTOM:Ultrasugar",
             "weight": 3,
             "minCount": 3,
             "maxCount": 5,
@@ -176,9 +154,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Stoptool"
-            },
+            "item": "CUSTOM:Stoptool",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -190,9 +166,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Mitten"
-            },
+            "item": "CUSTOM:Mitten",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,

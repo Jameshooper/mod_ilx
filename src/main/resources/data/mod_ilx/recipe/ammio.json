@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "mod_ilx:vahai",
+    "c": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "mod_ilx:ammo",
+    "count": 8
+  }
+}

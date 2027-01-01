@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:redailii"
+    },
+    "title": {
+      "translate": "advancements.blood.title"
+    },
+    "description": {
+      "translate": "advancements.blood.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "blood_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:hekkora"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:uiua"
+}

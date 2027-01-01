@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:kylma_planks"
+  },
+  "result": {
+    "id": "mod_ilx:kylma_stairs",
+    "count": 4
+  }
+}

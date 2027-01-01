@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "buss",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "c c"
+  ],
+  "key": {
+    "a": "minecraft:white_concrete",
+    "b": "minecraft:blue_concrete",
+    "c": "minecraft:coal_block"
+  },
+  "result": {
+    "id": "mod_ilx:busitem",
+    "count": 1
+  }
+}

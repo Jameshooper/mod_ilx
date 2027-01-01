@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,50 +13,54 @@
       {
         "type": "label",
         "data": {
-          "text": "not enouch credits!",
+          "name": "label_not_enouch_credits",
+          "text": {
+            "fixedValue": "not enouch credits!"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "not enouch credits!",
+          "hasShadow": false,
           "x": 160,
-          "y": 77
+          "y": 77,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_buy_more_credits",
           "text": "buy more credits",
-          "onClick": {
-            "name": "HOnKeyPressed"
-          },
+          "isUndecorated": false,
+          "onClick": "HOnKeyPressed",
           "width": 105,
           "height": 20,
-          "name": "buy more credits",
           "x": 158,
-          "y": 114
+          "y": 114,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_cancel",
           "text": "    cancel    ",
-          "onClick": {
-            "name": "Back"
-          },
+          "isUndecorated": false,
+          "onClick": "Back",
           "width": 95,
           "height": 20,
-          "name": "    cancel    ",
           "x": 164,
-          "y": 139
+          "y": 139,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

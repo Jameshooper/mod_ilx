@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "mod_ilx:anchor",
+  "addition": "mod_ilx:the_mastery",
+  "result": {
+    "id": "mod_ilx:anchormastery"
+  }
+}

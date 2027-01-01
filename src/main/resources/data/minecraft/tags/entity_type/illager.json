@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:ambush_2",
+    "mod_ilx:dominanceabilityentity",
+    "mod_ilx:gem_2",
+    "mod_ilx:gem_3",
+    "mod_ilx:pallo",
+    "mod_ilx:gementity",
+    "mod_ilx:kills_50squareentity",
+    "mod_ilx:ambushentity"
+  ]
+}

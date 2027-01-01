@@ -1,22 +1,19 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Brewing",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "brewingInputStack": {
-      "value": "Items.POTIONITEM"
-    },
-    "brewingIngredientStack": {
-      "value": "CUSTOM:Elektrikkiyr"
-    },
-    "brewingReturnStack": {
-      "value": "CUSTOM:Speedydrink"
-    },
+    "brewingInputStack": "Items.POTIONITEM",
+    "brewingIngredientStack": "CUSTOM:Elektrikkiyr",
+    "brewingReturnStack": "CUSTOM:Speedydrink",
     "name": "myrecipeforidk_1",
     "namespace": "mod"
   }

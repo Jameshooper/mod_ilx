@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": "Blocks.DIRT"
-      },
-      {
-        "value": "CUSTOM:Raha010"
-      },
-      {
-        "value": "Blocks.DIRT"
-      },
-      {
-        "value": "Blocks.DIRT"
-      },
-      {
-        "value": "Blocks.DIRT"
-      },
-      {
-        "value": "Blocks.DIRT"
-      }
+      "Blocks.PLANKS",
+      "Blocks.PLANKS",
+      "Blocks.PLANKS",
+      "Blocks.DIRT",
+      "CUSTOM:Raha010",
+      "Blocks.DIRT",
+      "Blocks.DIRT",
+      "Blocks.DIRT",
+      "Blocks.DIRT"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Luckyblock"
-    },
+    "recipeReturnStack": "CUSTOM:Luckyblock",
     "name": "luckyrecipe",
     "namespace": "mod"
   }

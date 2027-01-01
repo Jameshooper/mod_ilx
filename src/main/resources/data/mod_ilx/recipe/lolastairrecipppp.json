@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:lola"
+  },
+  "result": {
+    "id": "mod_ilx:lolastairs",
+    "count": 6
+  }
+}

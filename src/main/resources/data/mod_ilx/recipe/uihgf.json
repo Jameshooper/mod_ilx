@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:leather_boots",
+    "b": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "mod_ilx:pomppujalat_boots",
+    "count": 1
+  }
+}

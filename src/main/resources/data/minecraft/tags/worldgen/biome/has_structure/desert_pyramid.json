@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:bloodbiome",
+    "mod_ilx:lokko",
+    "mod_ilx:ohiobiome",
+    "mod_ilx:inf",
+    "mod_ilx:fruitbiome"
+  ]
+}

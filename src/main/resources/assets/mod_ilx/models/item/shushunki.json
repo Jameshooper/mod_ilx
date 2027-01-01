@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/pro_texture"
+    "layer0": "mod_ilx:item/pro_texture"
   }
 }

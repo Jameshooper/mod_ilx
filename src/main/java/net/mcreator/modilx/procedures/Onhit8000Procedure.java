@@ -1,43 +1,30 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.inventory.container.Slot;
-import net.minecraft.inventory.container.Container;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.item.UltrainstictItem;
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.function.Supplier;
-import java.util.Map;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMenus;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class Onhit8000Procedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Onhit8000!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new ModIlxModVariables.PlayerVariables())).hits > 7999
-				&& !((entity instanceof PlayerEntity)
-						? ((PlayerEntity) entity).inventory.hasItemStack(new ItemStack(UltrainstictItem.block))
-						: false)) {
-			if (entity instanceof PlayerEntity) {
-				Container _current = ((PlayerEntity) entity).openContainer;
-				if (_current instanceof Supplier) {
-					Object invobj = ((Supplier) _current).get();
-					if (invobj instanceof Map) {
-						ItemStack _setstack = new ItemStack(UltrainstictItem.block);
-						_setstack.setCount((int) 1);
-						((Slot) ((Map) invobj).get((int) (0))).putStack(_setstack);
-						_current.detectAndSendChanges();
-					}
-				}
+		if (entity.getData(ModIlxModVariables.PLAYER_VARIABLES).hits > 7999 && !hasEntityInInventory(entity, new ItemStack(ModIlxModItems.ULTRAINSTICT.get()))) {
+			if (entity instanceof Player _player && _player.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu) {
+				ItemStack _setstack1 = new ItemStack(ModIlxModItems.ULTRAINSTICT.get()).copy();
+				_setstack1.setCount(1);
+				_menu.getSlots().get(0).set(_setstack1);
+				_player.containerMenu.broadcastChanges();
 			}
 		}
+	}
+
+	private static boolean hasEntityInInventory(Entity entity, ItemStack itemstack) {
+		if (entity instanceof Player player)
+			return player.getInventory().contains(stack -> !stack.isEmpty() && ItemStack.isSameItem(stack, itemstack));
+		return false;
 	}
 }

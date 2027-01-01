@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "mod_ilx:blocks/ujyuj",
-    "particle": "mod_ilx:blocks/ujyuj"
+    "all": "mod_ilx:block/ujyuj",
+    "particle": "mod_ilx:block/ujyuj"
   }
 }

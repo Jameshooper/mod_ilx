@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 4,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      },
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:CandycaneBlock"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:CandycaneBlock",
+      "CUSTOM:CandycaneBlock",
+      "",
+      "",
+      "CUSTOM:CandycaneBlock",
+      "",
+      "",
+      "CUSTOM:CandycaneBlock",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Candycane"
-    },
+    "recipeReturnStack": "CUSTOM:Candycane",
     "name": "candycanerecipe",
     "namespace": "mod"
   }

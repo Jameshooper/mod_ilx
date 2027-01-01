@@ -1,136 +1,101 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.item.Items;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.item.ItemEntity;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.server.level.ServerLevel;
 
-import net.mcreator.modilx.item.TyhjapulloItem;
-import net.mcreator.modilx.item.TitanIngotItem;
-import net.mcreator.modilx.item.PahviItem;
-import net.mcreator.modilx.item.PKeepingpulloItem;
-import net.mcreator.modilx.item.KaljaaItem;
-import net.mcreator.modilx.item.AmmoItem;
-import net.mcreator.modilx.block.PoopBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
 public class Sotku2koodProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Sotku2kood!");
-			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Sotku2kood!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Sotku2kood!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Sotku2kood!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
+	public static void execute(LevelAccessor world, double x, double y, double z) {
 		if (Math.random() < 0.9) {
 			if (Math.random() < 0.1) {
-				if (world instanceof World && !world.isRemote()) {
-					ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-					entityToSpawn.setPickupDelay((int) 10);
-					world.addEntity(entityToSpawn);
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
 				}
 			} else {
 				if (Math.random() < 0.2) {
-					for (int index0 = 0; index0 < (int) (2); index0++) {
-						if (world instanceof World && !world.isRemote()) {
-							ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-							entityToSpawn.setPickupDelay((int) 10);
-							world.addEntity(entityToSpawn);
+					for (int _i1 = 0; _i1 < 2; _i1++) {
+						if (world instanceof ServerLevel _level) {
+							ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+							entityToSpawn.setPickUpDelay(10);
+							_level.addFreshEntity(entityToSpawn);
 						}
 					}
 				} else {
 					if (Math.random() < 0.3) {
-						for (int index1 = 0; index1 < (int) (3); index1++) {
-							if (world instanceof World && !world.isRemote()) {
-								ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-								entityToSpawn.setPickupDelay((int) 10);
-								world.addEntity(entityToSpawn);
+						for (int _i1 = 0; _i1 < 3; _i1++) {
+							if (world instanceof ServerLevel _level) {
+								ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+								entityToSpawn.setPickUpDelay(10);
+								_level.addFreshEntity(entityToSpawn);
 							}
 						}
 					} else {
 						if (Math.random() < 0.4) {
-							for (int index2 = 0; index2 < (int) (4); index2++) {
-								if (world instanceof World && !world.isRemote()) {
-									ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-									entityToSpawn.setPickupDelay((int) 10);
-									world.addEntity(entityToSpawn);
+							for (int _i1 = 0; _i1 < 4; _i1++) {
+								if (world instanceof ServerLevel _level) {
+									ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+									entityToSpawn.setPickUpDelay(10);
+									_level.addFreshEntity(entityToSpawn);
 								}
 							}
 						} else {
 							if (Math.random() < 0.5) {
-								for (int index3 = 0; index3 < (int) (5); index3++) {
-									if (world instanceof World && !world.isRemote()) {
-										ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-										entityToSpawn.setPickupDelay((int) 10);
-										world.addEntity(entityToSpawn);
+								for (int _i1 = 0; _i1 < 5; _i1++) {
+									if (world instanceof ServerLevel _level) {
+										ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+										entityToSpawn.setPickUpDelay(10);
+										_level.addFreshEntity(entityToSpawn);
 									}
 								}
 							} else {
 								if (Math.random() < 0.6) {
-									for (int index4 = 0; index4 < (int) (6); index4++) {
-										if (world instanceof World && !world.isRemote()) {
-											ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-											entityToSpawn.setPickupDelay((int) 10);
-											world.addEntity(entityToSpawn);
+									for (int _i1 = 0; _i1 < 6; _i1++) {
+										if (world instanceof ServerLevel _level) {
+											ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+											entityToSpawn.setPickUpDelay(10);
+											_level.addFreshEntity(entityToSpawn);
 										}
 									}
 								} else {
 									if (Math.random() < 0.7) {
-										for (int index5 = 0; index5 < (int) (7); index5++) {
-											if (world instanceof World && !world.isRemote()) {
-												ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-												entityToSpawn.setPickupDelay((int) 10);
-												world.addEntity(entityToSpawn);
+										for (int _i1 = 0; _i1 < 7; _i1++) {
+											if (world instanceof ServerLevel _level) {
+												ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+												entityToSpawn.setPickUpDelay(10);
+												_level.addFreshEntity(entityToSpawn);
 											}
 										}
 									} else {
 										if (Math.random() < 0.8) {
-											for (int index6 = 0; index6 < (int) (8); index6++) {
-												if (world instanceof World && !world.isRemote()) {
-													ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PahviItem.block));
-													entityToSpawn.setPickupDelay((int) 10);
-													world.addEntity(entityToSpawn);
+											for (int _i1 = 0; _i1 < 8; _i1++) {
+												if (world instanceof ServerLevel _level) {
+													ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+													entityToSpawn.setPickUpDelay(10);
+													_level.addFreshEntity(entityToSpawn);
 												}
 											}
 										} else {
 											if (Math.random() < 0.9) {
-												for (int index7 = 0; index7 < (int) (9); index7++) {
-													if (world instanceof World && !world.isRemote()) {
-														ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z,
-																new ItemStack(PahviItem.block));
-														entityToSpawn.setPickupDelay((int) 10);
-														world.addEntity(entityToSpawn);
+												for (int _i1 = 0; _i1 < 9; _i1++) {
+													if (world instanceof ServerLevel _level) {
+														ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+														entityToSpawn.setPickUpDelay(10);
+														_level.addFreshEntity(entityToSpawn);
 													}
 												}
 											} else {
-												for (int index8 = 0; index8 < (int) (10); index8++) {
-													if (world instanceof World && !world.isRemote()) {
-														ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z,
-																new ItemStack(PahviItem.block));
-														entityToSpawn.setPickupDelay((int) 10);
-														world.addEntity(entityToSpawn);
+												for (int _i1 = 0; _i1 < 10; _i1++) {
+													if (world instanceof ServerLevel _level) {
+														ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.PAHVI.get()));
+														entityToSpawn.setPickUpDelay(10);
+														_level.addFreshEntity(entityToSpawn);
 													}
 												}
 											}
@@ -145,109 +110,109 @@ public class Sotku2koodProcedure {
 		}
 		if (Math.random() < 0.08) {
 			if (Math.random() < 0.5) {
-				if (world instanceof World && !world.isRemote()) {
-					ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PKeepingpulloItem.block));
-					entityToSpawn.setPickupDelay((int) 10);
-					world.addEntity(entityToSpawn);
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.P_KEEPINGPULLO.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
 				}
 			} else {
-				for (int index9 = 0; index9 < (int) (2); index9++) {
-					if (world instanceof World && !world.isRemote()) {
-						ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PKeepingpulloItem.block));
-						entityToSpawn.setPickupDelay((int) 10);
-						world.addEntity(entityToSpawn);
+				for (int _i1 = 0; _i1 < 2; _i1++) {
+					if (world instanceof ServerLevel _level) {
+						ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.P_KEEPINGPULLO.get()));
+						entityToSpawn.setPickUpDelay(10);
+						_level.addFreshEntity(entityToSpawn);
 					}
 				}
 			}
 		}
 		if (Math.random() < 0.7) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(TitanIngotItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.TITAN_INGOT.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.5) {
 			if (Math.random() < 0.2) {
-				if (world instanceof World && !world.isRemote()) {
-					ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(AmmoItem.block));
-					entityToSpawn.setPickupDelay((int) 10);
-					world.addEntity(entityToSpawn);
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.AMMO.get()));
+					entityToSpawn.setPickUpDelay(10);
+					_level.addFreshEntity(entityToSpawn);
 				}
 			} else {
 				if (Math.random() < 0.8) {
-					for (int index10 = 0; index10 < (int) (2); index10++) {
-						if (world instanceof World && !world.isRemote()) {
-							ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(AmmoItem.block));
-							entityToSpawn.setPickupDelay((int) 10);
-							world.addEntity(entityToSpawn);
+					for (int _i1 = 0; _i1 < 2; _i1++) {
+						if (world instanceof ServerLevel _level) {
+							ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.AMMO.get()));
+							entityToSpawn.setPickUpDelay(10);
+							_level.addFreshEntity(entityToSpawn);
 						}
 					}
 				} else {
-					for (int index11 = 0; index11 < (int) (4); index11++) {
-						if (world instanceof World && !world.isRemote()) {
-							ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(AmmoItem.block));
-							entityToSpawn.setPickupDelay((int) 10);
-							world.addEntity(entityToSpawn);
+					for (int _i1 = 0; _i1 < 4; _i1++) {
+						if (world instanceof ServerLevel _level) {
+							ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.AMMO.get()));
+							entityToSpawn.setPickUpDelay(10);
+							_level.addFreshEntity(entityToSpawn);
 						}
 					}
 				}
 			}
 		}
 		if (Math.random() < 0.9) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(TyhjapulloItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.TYHJAPULLO.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.7) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(TyhjapulloItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.TYHJAPULLO.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.5) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(TyhjapulloItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.TYHJAPULLO.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.3) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(KaljaaItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.KALJAA.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.1) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(KaljaaItem.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.KALJAA.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.1) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(PoopBlock.block));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.POOP.get()));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.8) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(Items.STICK));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(Items.STICK));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 		if (Math.random() < 0.8) {
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(Items.STICK));
-				entityToSpawn.setPickupDelay((int) 10);
-				world.addEntity(entityToSpawn);
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(Items.STICK));
+				entityToSpawn.setPickUpDelay(10);
+				_level.addFreshEntity(entityToSpawn);
 			}
 		}
 	}

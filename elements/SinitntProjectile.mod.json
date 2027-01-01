@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "CUSTOM:Sinitnt",
+    "showParticles": false,
+    "actionSound": "",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 1.4000000000000001,
+    "damage": 5.0,
+    "knockback": 5,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": "Blockkhit",
+    "onHitsEntity": "Entityhit"
+  }
+}

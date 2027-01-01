@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": true,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha100000"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha100000"
-      },
-      {
-        "value": "CUSTOM:Raha100000"
-      },
-      {
-        "value": "CUSTOM:Raha100000"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha100000"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Raha100000",
+      "",
+      "CUSTOM:Raha100000",
+      "CUSTOM:Raha100000",
+      "CUSTOM:Raha100000",
+      "",
+      "CUSTOM:Raha100000",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Raha500000"
-    },
+    "recipeReturnStack": "CUSTOM:Raha500000",
     "name": "rehaaaa",
     "namespace": "mod"
   }

@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:silmaaikaaaaa",
+    "mod_ilx:silmabiome"
+  ],
+  "features": "mod_ilx:kuumasilma",
+  "step": "vegetal_decoration"
+}

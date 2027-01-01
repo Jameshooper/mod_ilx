@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "CUSTOM:Gate"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "CUSTOM:Piiki"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "CUSTOM:Itym"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      }
+      "Blocks.STONE#0",
+      "CUSTOM:Gate",
+      "Blocks.STONE#0",
+      "Blocks.STONE#0",
+      "CUSTOM:Piiki",
+      "Blocks.STONE#0",
+      "Blocks.STONE#0",
+      "CUSTOM:Itym",
+      "Blocks.STONE#0"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Spikeblock"
-    },
+    "recipeReturnStack": "CUSTOM:Spikeblock",
     "name": "kiukg",
     "namespace": "mod"
   }

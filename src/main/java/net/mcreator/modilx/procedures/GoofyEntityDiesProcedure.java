@@ -1,56 +1,23 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.BlockPos;
 
-import net.mcreator.modilx.item.GoofyswordItem;
-import net.mcreator.modilx.block.NerdblockBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
 public class GoofyEntityDiesProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure GoofyEntityDies!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity sourceentity) {
+		if (sourceentity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure GoofyEntityDies!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure GoofyEntityDies!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure GoofyEntityDies!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure GoofyEntityDies!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
-		if (((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
-				.getItem() == GoofyswordItem.block) {
-			if (world.isAirBlock(new BlockPos(x, y, z))) {
-				world.setBlockState(new BlockPos(x, y, z), NerdblockBlock.block.getDefaultState(), 3);
-			} else if (world.isAirBlock(new BlockPos(x, y + 1, z))) {
-				world.setBlockState(new BlockPos(x, y + 1, z), NerdblockBlock.block.getDefaultState(), 3);
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.GOOFYSWORD.get()) {
+			if (world.isEmptyBlock(BlockPos.containing(x, y, z))) {
+				world.setBlock(BlockPos.containing(x, y, z), ModIlxModBlocks.NERDBLOCK.get().defaultBlockState(), 3);
+			} else if (world.isEmptyBlock(BlockPos.containing(x, y + 1, z))) {
+				world.setBlock(BlockPos.containing(x, y + 1, z), ModIlxModBlocks.NERDBLOCK.get().defaultBlockState(), 3);
 			}
 		}
 	}

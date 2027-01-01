@@ -1,22 +1,19 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Smithing",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "smithingInputStack": {
-      "value": "CUSTOM:NakriumarmorArmor.body"
-    },
-    "smithingInputAdditionStack": {
-      "value": "CUSTOM:Raketirepu.body"
-    },
-    "smithingReturnStack": {
-      "value": "CUSTOM:Nakriumarmorratsku.body"
-    },
+    "smithingInputStack": "CUSTOM:NakriumarmorArmor.body",
+    "smithingInputAdditionStack": "CUSTOM:Raketirepu.body",
+    "smithingReturnStack": "CUSTOM:Nakriumarmorratsku.body",
     "name": "nakriumyhistys",
     "namespace": "mod"
   }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "ability",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Slow"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Confusion"
-      },
-      {
-        "value": "Items.DIAMOND_SWORD"
-      },
-      {
-        "value": "CUSTOM:Goldentool"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.NETHERITE_SWORD"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Slow",
+      "",
+      "CUSTOM:Confusion",
+      "Items.DIAMOND_SWORD",
+      "CUSTOM:Goldentool",
+      "",
+      "Items.NETHERITE_SWORD",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Abilitytool"
-    },
+    "recipeReturnStack": "CUSTOM:Abilitytool",
     "name": "re_for_mod_ilx_11",
     "namespace": "mod"
   }

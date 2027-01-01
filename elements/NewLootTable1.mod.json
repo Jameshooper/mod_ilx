@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Error"
-            },
+            "item": "CUSTOM:Error",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Paistettumurkanut"
-            },
+            "item": "CUSTOM:Paistettumurkanut",
             "weight": 20,
             "minCount": 3,
             "maxCount": 6,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Ultrasugar"
-            },
+            "item": "CUSTOM:Ultrasugar",
             "weight": 6,
             "minCount": 1,
             "maxCount": 4,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Speedydrink"
-            },
+            "item": "CUSTOM:Speedydrink",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -69,9 +61,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Replica"
-            },
+            "item": "CUSTOM:Replica",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -92,9 +82,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Llavvaluul"
-            },
+            "item": "CUSTOM:Llavvaluul",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -115,9 +103,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.MAGMA"
-            },
+            "item": "Blocks.MAGMA",
             "weight": 20,
             "minCount": 2,
             "maxCount": 4,
@@ -129,9 +115,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.COBBLESTONE"
-            },
+            "item": "Blocks.COBBLESTONE",
             "weight": 20,
             "minCount": 2,
             "maxCount": 3,
@@ -143,9 +127,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Babsium"
-            },
+            "item": "CUSTOM:Babsium",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,

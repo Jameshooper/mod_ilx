@@ -1,11 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Ilx",
-    "icon": {
-      "value": "CUSTOM:Itym"
-    },
-    "showSearch": false
+    "icon": "CUSTOM:Itym",
+    "showSearch": false,
+    "hideTitle": false
   }
 }

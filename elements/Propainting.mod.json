@@ -1,9 +1,11 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "painting",
   "definition": {
     "texture": "riiviooverkill.png",
     "width": 32,
-    "height": 32
+    "height": 32,
+    "title": "Propainting",
+    "author": "Unknown"
   }
 }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 6,
     "group": "aaa",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "Blocks.SAND"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.SAND"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:WanderingSoulItem",
+      "Blocks.SAND",
+      "",
+      "Blocks.SAND",
+      "CUSTOM:WanderingSoulItem",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "Blocks.SOUL_SAND"
-    },
+    "recipeReturnStack": "Blocks.SOUL_SAND",
     "name": "wanderingsoulsandrecipe",
     "namespace": "mod"
   }

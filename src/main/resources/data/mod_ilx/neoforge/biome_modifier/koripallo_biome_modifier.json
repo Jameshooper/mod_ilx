@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:koripallobiome",
+  "spawners": {
+    "type": "mod_ilx:koripallo",
+    "weight": 20,
+    "count": 4
+  }
+}

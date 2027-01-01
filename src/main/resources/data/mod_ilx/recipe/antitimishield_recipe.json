@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:diamond",
+    "b": "mod_ilx:laika",
+    "c": "mod_ilx:timium",
+    "d": "mod_ilx:loca_timitimitimi"
+  },
+  "result": {
+    "id": "mod_ilx:antitimi_shield",
+    "count": 1
+  }
+}

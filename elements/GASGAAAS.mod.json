@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "achievement",
   "definition": {
     "achievementName": "GASGAS",
     "achievementDescription": "get some power...",
-    "achievementIcon": {
-      "value": "CUSTOM:Ultrasugar"
-    },
+    "achievementIcon": "CUSTOM:Ultrasugar",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -18,12 +16,9 @@
       "Ultrasugarrecipe2",
       "Ultrasugarrecipe3"
     ],
-    "rewardFunction": "No function",
     "rewardXP": 1,
     "achievementType": "task",
-    "parent": {
-      "value": "story/root"
-    },
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"custom_trigger\" x=\"43\" y=\"49\"><next><block type=\"advancement_trigger\" deletable=\"false\"></block></next></block></xml>"
+    "parent": "story/root",
+    "triggerxml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"advancement_trigger\" x=\"40\" y=\"80\"><next><block type=\"custom_trigger\" x=\"43\" y=\"49\"/></next></block></xml>"
   }
 }

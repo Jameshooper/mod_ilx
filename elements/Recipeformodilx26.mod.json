@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.SKULL#0"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.BONE"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "Items.BONE"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.BONE"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "Blocks.SKULL#0",
+      "",
+      "Items.BONE",
+      "CUSTOM:Magicalium",
+      "Items.BONE",
+      "",
+      "Items.BONE",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Rattlebones"
-    },
+    "recipeReturnStack": "CUSTOM:Rattlebones",
     "name": "recipeformodilx_26",
     "namespace": "mod"
   }

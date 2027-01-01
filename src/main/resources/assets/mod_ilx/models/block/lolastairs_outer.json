@@ -1,8 +1,9 @@
 {
   "parent": "block/outer_stairs",
   "textures": {
-    "bottom": "mod_ilx:blocks/y65y",
-    "top": "mod_ilx:blocks/y65y",
-    "side": "mod_ilx:blocks/y65y"
+    "particle": "mod_ilx:block/y65y",
+    "bottom": "mod_ilx:block/y65y",
+    "top": "mod_ilx:block/y65y",
+    "side": "mod_ilx:block/y65y"
   }
 }

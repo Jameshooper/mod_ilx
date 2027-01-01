@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "mod_ilx:tohkowood_log"
+  },
+  "result": {
+    "id": "mod_ilx:tohkowood_wood",
+    "count": 3
+  }
+}

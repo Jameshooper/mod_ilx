@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:nakriumarmor_armor_boots",
+    "mod_ilx:kuksu_boots",
+    "mod_ilx:nopeebooots_boots",
+    "mod_ilx:sytyr_boots",
+    "mod_ilx:pomppujalat_boots",
+    "mod_ilx:hyhyliiniarmor_boots",
+    "mod_ilx:itymarmor_boots"
+  ]
+}

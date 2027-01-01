@@ -1,146 +1,39 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.BlockItem;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.BlockState;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.BlockPos;
 
 public class BUIDERRightClickedOnBlockProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure BUIDERRightClickedOnBlock!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure BUIDERRightClickedOnBlock!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure BUIDERRightClickedOnBlock!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure BUIDERRightClickedOnBlock!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure BUIDERRightClickedOnBlock!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		world.setBlockState(new BlockPos(x, y, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 1, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 2, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 3, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 4, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 5, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 6, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 7, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 8, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 9, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 10, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
-		world.setBlockState(new BlockPos(x, y + 10, z), (new Object() {
-			public BlockState toBlock(ItemStack _stk) {
-				if (_stk.getItem() instanceof BlockItem) {
-					return ((BlockItem) _stk.getItem()).getBlock().getDefaultState();
-				}
-				return Blocks.AIR.getDefaultState();
-			}
-		}.toBlock(((entity instanceof LivingEntity) ? ((LivingEntity) entity).getHeldItemOffhand() : ItemStack.EMPTY))), 3);
+		world.setBlock(BlockPos.containing(x, y, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()), 3);
+		world.setBlock(BlockPos.containing(x, y + 1, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 2, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 3, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 4, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 5, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 6, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 7, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 8, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 9, z), ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()),
+				3);
+		world.setBlock(BlockPos.containing(x, y + 10, z),
+				((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()), 3);
+		world.setBlock(BlockPos.containing(x, y + 10, z),
+				((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() instanceof BlockItem _bi ? _bi.getBlock().defaultBlockState() : Blocks.AIR.defaultBlockState()), 3);
 	}
 }

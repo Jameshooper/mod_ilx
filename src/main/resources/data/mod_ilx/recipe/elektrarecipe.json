@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": "mod_ilx:glovadust",
+    "b": "mod_ilx:silver",
+    "c": "mod_ilx:ruutuni_ingot",
+    "d": "mod_ilx:unium",
+    "e": "mod_ilx:lola"
+  },
+  "result": {
+    "id": "mod_ilx:elektra",
+    "count": 1
+  }
+}

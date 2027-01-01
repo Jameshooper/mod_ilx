@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "lololol",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Poop"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Poop"
-      },
-      {
-        "value": "Blocks.DIRT#0"
-      },
-      {
-        "value": "CUSTOM:Poop"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Poop"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Poop",
+      "",
+      "CUSTOM:Poop",
+      "Blocks.DIRT#0",
+      "CUSTOM:Poop",
+      "",
+      "CUSTOM:Poop",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Nokkahullu"
-    },
+    "recipeReturnStack": "CUSTOM:Nokkahullu",
     "name": "recipe_for_mod_ilx_5",
     "namespace": "mod"
   }

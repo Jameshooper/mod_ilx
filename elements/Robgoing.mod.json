@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "robb.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 2.5,
     "height": 2.5,
-    "scale": 6.0,
+    "scale": {
+      "fixedValue": 6.0
+    },
+    "fixedScale": false,
     "speedFactor": 0.0,
     "gravity": -0.2,
     "maxAge": 888,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.0,
     "canCollide": true,
     "alwaysShow": true,
-    "renderType": "LIT"
+    "emissiveRendering": true,
+    "renderType": "OPAQUE"
   }
 }

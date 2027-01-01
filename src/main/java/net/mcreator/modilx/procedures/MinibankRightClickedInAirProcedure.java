@@ -1,37 +1,28 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.items.ItemHandlerHelper;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.util.Prediction;
+import net.minecraft.core.component.DataComponents;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.item.Raha100Item;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class MinibankRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure MinibankRightClickedInAir!");
+	public static void execute(Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure MinibankRightClickedInAir!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if (itemstack.getOrCreateTag().getBoolean("lolcool")) {
-			itemstack.getOrCreateTag().putBoolean("lolcool", (false));
-			if (entity instanceof PlayerEntity) {
-				ItemStack _setstack = new ItemStack(Raha100Item.block);
-				_setstack.setCount((int) 1);
-				ItemHandlerHelper.giveItemToPlayer(((PlayerEntity) entity), _setstack);
+		if (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBooleanOr("lolcool", false)) {
+			{
+				final String _tagName = "lolcool";
+				final boolean _tagValue = false;
+				CustomData.update(DataComponents.CUSTOM_DATA, itemstack, tag -> tag.putBoolean(_tagName, _tagValue));
+			}
+			if (entity instanceof Player _player) {
+				ItemStack _setstack = new ItemStack(ModIlxModItems.RAHA_100.get()).copy();
+				_setstack.setCount(1);
+				_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 			}
 		}
 	}

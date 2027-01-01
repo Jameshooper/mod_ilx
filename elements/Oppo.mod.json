@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "warning",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Murkkkk"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      },
-      {
-        "value": "CUSTOM:Warnigsign"
-      }
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Murkkkk",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign",
+      "CUSTOM:Warnigsign"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Dangerousblock"
-    },
+    "recipeReturnStack": "CUSTOM:Dangerousblock",
     "name": "oppo",
     "namespace": "mod"
   }

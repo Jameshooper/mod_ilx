@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:ore",
+  "size": 11,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "mod_ilx:laalastoneblock"
+      },
+      "state": "mod_ilx:unknowncrystal"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:stone"
+      },
+      "state": "mod_ilx:unknowncrystal"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:granite"
+      },
+      "state": "mod_ilx:unknowncrystal"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:diorite"
+      },
+      "state": "mod_ilx:unknowncrystal"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:andesite"
+      },
+      "state": "mod_ilx:unknowncrystal"
+    }
+  ]
+}

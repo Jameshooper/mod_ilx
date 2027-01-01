@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "ytuu.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 0.30000000000000004,
     "height": 0.30000000000000004,
-    "scale": 1.1,
+    "scale": {
+      "fixedValue": 1.1
+    },
+    "fixedScale": false,
     "speedFactor": 1.0,
     "gravity": 0.1,
     "maxAge": 16,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.04,
     "canCollide": false,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "TRANSLUCENT"
   }
 }

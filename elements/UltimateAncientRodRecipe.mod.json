@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "Items.NETHERITE_SCRAP"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:AncientDust"
-      },
-      {
-        "value": "CUSTOM:AncientRod"
-      },
-      {
-        "value": "CUSTOM:AncientDust"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:AncientStuff"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Blagaimnumingot",
+      "Items.NETHERITE_SCRAP",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:AncientDust",
+      "CUSTOM:AncientRod",
+      "CUSTOM:AncientDust",
+      "",
+      "CUSTOM:AncientStuff",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:UltimateAncientRod"
-    },
+    "recipeReturnStack": "CUSTOM:UltimateAncientRod",
     "name": "ultimate_ancient_rod_recipe",
     "namespace": "mod"
   }

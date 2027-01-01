@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,60 +13,69 @@
       {
         "type": "button",
         "data": {
+          "name": "button_buy",
           "text": "buy",
-          "onClick": {
-            "name": "Salasanajutu"
-          },
+          "isUndecorated": false,
+          "onClick": "Salasanajutu",
           "width": 40,
           "height": 20,
-          "name": "buy",
           "x": 189,
-          "y": 143
+          "y": 143,
+          "locked": false
         }
       },
       {
         "type": "textfield",
         "data": {
           "placeholder": "enter PIN",
+          "name": "sala_sana",
           "width": 120,
           "height": 20,
-          "name": "sala_sana",
           "x": 152,
-          "y": 107
+          "y": 107,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "laita salasana",
+          "name": "label_laita_salasana",
+          "text": {
+            "fixedValue": "laita salasana"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "laita salasana",
+          "hasShadow": false,
           "x": 172,
-          "y": 85
+          "y": 85,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:credits>",
+          "name": "label_varintegercredits",
+          "text": {
+            "fixedValue": "<VAR:integer:credits>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:credits>",
+          "hasShadow": false,
           "x": 188,
-          "y": 129
+          "y": 129,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

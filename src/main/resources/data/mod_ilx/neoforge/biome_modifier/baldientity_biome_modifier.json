@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "mod_ilx:baldientity",
+    "weight": 1,
+    "count": 1
+  }
+}

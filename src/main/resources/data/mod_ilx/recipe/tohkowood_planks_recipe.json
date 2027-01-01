@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#forge:tohkowood_log"
+  ],
+  "result": {
+    "id": "mod_ilx:tohkowood_planks",
+    "count": 4
+  }
+}

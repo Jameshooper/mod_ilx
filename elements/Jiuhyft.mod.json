@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.DIAMOND"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Hyhyliini",
+      "CUSTOM:Hyhyliini",
+      "CUSTOM:Hyhyliini",
+      "CUSTOM:Hyhyliini",
+      "",
+      "CUSTOM:Hyhyliini",
+      "",
+      "Items.DIAMOND",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Hyhyliiniarmor.helmet"
-    },
+    "recipeReturnStack": "CUSTOM:Hyhyliiniarmor.helmet",
     "name": "jiuhyft",
     "namespace": "mod"
   }

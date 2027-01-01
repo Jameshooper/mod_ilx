@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Blagaimnumingot"
-            },
+            "item": "CUSTOM:Blagaimnumingot",
             "weight": 2,
             "minCount": 1,
             "maxCount": 2,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Blagaimnum"
-            },
+            "item": "CUSTOM:Blagaimnum",
             "weight": 3,
             "minCount": 1,
             "maxCount": 3,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Lanayper"
-            },
+            "item": "CUSTOM:Lanayper",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Sillitikku"
-            },
+            "item": "CUSTOM:Sillitikku",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -69,9 +61,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Box"
-            },
+            "item": "CUSTOM:Box",
             "weight": 6,
             "minCount": 3,
             "maxCount": 5,
@@ -92,9 +82,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.ENDER_PEARL"
-            },
+            "item": "Items.ENDER_PEARL",
             "weight": 5,
             "minCount": 1,
             "maxCount": 1,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Bloodbricks"
-            },
+            "item": "CUSTOM:Bloodbricks",
             "weight": 7,
             "minCount": 1,
             "maxCount": 3,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.GUNPOWDER"
-            },
+            "item": "Items.GUNPOWDER",
             "weight": 5,
             "minCount": 4,
             "maxCount": 6,
@@ -143,9 +127,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Leteum"
-            },
+            "item": "CUSTOM:Leteum",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -157,9 +139,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.NETHERITE_SCRAP"
-            },
+            "item": "Items.NETHERITE_SCRAP",
             "weight": 4,
             "minCount": 1,
             "maxCount": 1,
@@ -171,9 +151,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.REDSTONE"
-            },
+            "item": "Items.REDSTONE",
             "weight": 8,
             "minCount": 3,
             "maxCount": 5,
@@ -185,9 +163,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.TOTEM_OF_UNDYING"
-            },
+            "item": "Items.TOTEM_OF_UNDYING",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,

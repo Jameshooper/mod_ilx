@@ -1,51 +1,18 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.item.component.Consumables;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.food.FoodProperties;
 
-import net.minecraft.item.Rarity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.item.Food;
-import net.minecraft.block.BlockState;
-
-import net.mcreator.modilx.itemgroup.IlxItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
-
-@ModIlxModElements.ModElement.Tag
-public class PaistettumurkanutItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:paistettumurkanut")
-	public static final Item block = null;
-
-	public PaistettumurkanutItem(ModIlxModElements instance) {
-		super(instance, 2084);
+public class PaistettumurkanutItem extends Item {
+	public PaistettumurkanutItem(Item.Properties properties) {
+		super(properties.food((new FoodProperties.Builder()).nutrition(4).saturationModifier(0.3f).alwaysEdible().build(), Consumables.defaultFood().consumeSeconds(0.35F).build()));
 	}
 
 	@Override
-	public void initElements() {
-		elements.items.add(() -> new ItemCustom());
-	}
-
-	public static class ItemCustom extends Item {
-		public ItemCustom() {
-			super(new Item.Properties().group(IlxItemGroup.tab).maxStackSize(64).rarity(Rarity.COMMON)
-					.food((new Food.Builder()).hunger(4).saturation(0.3f).setAlwaysEdible().build()));
-			setRegistryName("paistettumurkanut");
-		}
-
-		@Override
-		public int getItemEnchantability() {
-			return 0;
-		}
-
-		@Override
-		public int getUseDuration(ItemStack itemstack) {
-			return 7;
-		}
-
-		@Override
-		public float getDestroySpeed(ItemStack par1ItemStack, BlockState par2Block) {
-			return 0F;
-		}
+	public float getDestroySpeed(ItemStack itemstack, BlockState state) {
+		return 0f;
 	}
 }

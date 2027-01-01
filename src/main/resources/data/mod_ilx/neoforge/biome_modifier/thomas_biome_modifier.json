@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:slapbattles",
+    "mod_ilx:ohiobiome"
+  ],
+  "spawners": {
+    "type": "mod_ilx:thomas",
+    "weight": 9,
+    "count": 1
+  }
+}

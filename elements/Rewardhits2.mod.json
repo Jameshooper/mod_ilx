@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -16,182 +16,211 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 297,
-          "y": 178
+          "y": 178,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_ultra",
           "text": "ultra...",
-          "onClick": {
-            "name": "Onhit8000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit8000",
           "width": 65,
           "height": 20,
-          "name": "ultra...",
           "x": 261,
-          "y": 46
+          "y": 46,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "8000",
+          "name": "label_8000",
+          "text": {
+            "fixedValue": "8000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "8000",
+          "hasShadow": false,
           "x": 329,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_gods_sword",
           "text": "gods sword",
-          "onClick": {
-            "name": "Onhit10000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit10000",
           "width": 75,
           "height": 20,
-          "name": "gods sword",
           "x": 250,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "10000",
+          "name": "label_10000",
+          "text": {
+            "fixedValue": "10000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "10000",
+          "hasShadow": false,
           "x": 325,
-          "y": 76
+          "y": 76,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_antimagnet",
           "text": "antimagnet",
-          "onClick": {
-            "name": "Onhit7000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit7000",
           "width": 75,
           "height": 20,
-          "name": "antimagnet",
           "x": 252,
-          "y": 25
+          "y": 25,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "7000",
+          "name": "label_7000",
+          "text": {
+            "fixedValue": "7000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "7000",
+          "hasShadow": false,
           "x": 330,
-          "y": 31
+          "y": 31,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_confusion",
           "text": "confusion",
-          "onClick": {
-            "name": "Onhit6500"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit6500",
           "width": 70,
           "height": 20,
-          "name": "confusion",
           "x": 153,
-          "y": 95
+          "y": 95,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "6500",
+          "name": "label_6500",
+          "text": {
+            "fixedValue": "6500"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "6500",
+          "hasShadow": false,
           "x": 225,
-          "y": 100
+          "y": 100,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_paine",
           "text": "paine",
-          "onClick": {
-            "name": "Onhit4500"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit4500",
           "width": 50,
           "height": 20,
-          "name": "paine",
           "x": 75,
-          "y": 24
+          "y": 24,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "4500",
+          "name": "label_4500",
+          "text": {
+            "fixedValue": "4500"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "4500",
+          "hasShadow": false,
           "x": 131,
-          "y": 28
+          "y": 28,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_rage",
           "text": "rage",
-          "onClick": {
-            "name": "Onhit5000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit5000",
           "width": 45,
           "height": 20,
-          "name": "rage",
           "x": 78,
-          "y": 48
+          "y": 48,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "5000",
+          "name": "label_5000",
+          "text": {
+            "fixedValue": "5000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "5000",
+          "hasShadow": false,
           "x": 131,
-          "y": 54
+          "y": 54,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

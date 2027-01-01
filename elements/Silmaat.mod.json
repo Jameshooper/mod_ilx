@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "achievement",
   "definition": {
     "achievementName": "Silmaat!",
     "achievementDescription": "enter silm� biome",
-    "achievementIcon": {
-      "value": "CUSTOM:Silmavine"
-    },
+    "achievementIcon": "CUSTOM:Silmavine",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -14,12 +12,9 @@
     "hideIfNotCompleted": false,
     "rewardLoot": [],
     "rewardRecipes": [],
-    "rewardFunction": "No function",
     "rewardXP": 2,
     "achievementType": "task",
-    "parent": {
-      "value": "CUSTOM:Fruitsan"
-    },
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"biome_entered\" x=\"35\" y=\"37\"><field name=\"biome\">CUSTOM:Silmabiome</field><next><block type=\"advancement_trigger\" deletable=\"false\"></block></next></block></xml>"
+    "parent": "CUSTOM:Fruitsan",
+    "triggerxml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"advancement_trigger\" x=\"40\" y=\"80\"><next><block type=\"biome_entered\" x=\"35\" y=\"37\"><field name=\"biome\">CUSTOM:Silmabiome</field></block></next></block></xml>"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "zalla.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 0.4,
     "height": 0.4,
-    "scale": 4.0,
+    "scale": {
+      "fixedValue": 4.0
+    },
+    "fixedScale": false,
     "speedFactor": 0.0,
     "gravity": 0.0,
     "maxAge": 7,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.0,
     "canCollide": true,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "TRANSLUCENT"
   }
 }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "silm",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Silmi"
-      },
-      {
-        "value": "CUSTOM:Silmablock"
-      },
-      {
-        "value": "CUSTOM:Silmi"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:SilmasPlanks",
+      "",
+      "CUSTOM:Silmi",
+      "CUSTOM:Silmablock",
+      "CUSTOM:Silmi",
+      "",
+      "CUSTOM:SilmasPlanks",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Silmavaate"
-    },
+    "recipeReturnStack": "CUSTOM:Silmavaate",
     "name": "silmarecipee",
     "namespace": "mod"
   }

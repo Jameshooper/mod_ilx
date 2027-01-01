@@ -1,14 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Isopuubiom",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "Blocks.DIRT#1"
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "Blocks.DIRT#1",
     "grassColor": {
       "value": -3381760,
       "falpha": 0.0
@@ -25,59 +21,58 @@
       "value": -9540320,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "EXPLOSION_NORMAL"
-    },
+    "particleToSpawn": "EXPLOSION_NORMAL",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
     "rainingPossibility": 0.5,
     "temperature": 0.6,
-    "baseHeight": 0.1,
-    "heightVariation": 0.2,
     "spawnBiome": true,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 19,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 4,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 1,
-    "mushroomsPerChunk": 5,
-    "bigMushroomsChunk": 1,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.31333333333333335,
+      "max": 0.44666666666666666
+    },
+    "genHumidity": {
+      "min": -0.38,
+      "max": 0.38
+    },
+    "genContinentalness": {
+      "min": 0.13,
+      "max": 0.89
+    },
+    "genErosion": {
+      "min": 0.42000000000000004,
+      "max": 1.1800000000000002
+    },
+    "genWeirdness": {
+      "min": -1.1497231352862536,
+      "max": -0.3897231352862537
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 1,
     "vanillaTreeType": "Default",
     "treeType": 0,
     "minHeight": 7,
-    "treeStem": {
-      "value": ""
-    },
-    "treeBranch": {
-      "value": ""
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": ""
-    },
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass",
+      "DefaultFlowers"
+    ],
     "spawnStronghold": false,
     "spawnMineshaft": true,
     "spawnMineshaftMesa": false,
@@ -98,11 +93,6 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
     "spawnEntries": []
   }
 }

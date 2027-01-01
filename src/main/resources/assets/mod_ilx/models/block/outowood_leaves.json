@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/outowood_leaves",
-    "up": "mod_ilx:blocks/outowood_leaves",
-    "north": "mod_ilx:blocks/outowood_leaves",
-    "east": "mod_ilx:blocks/outowood_leaves",
-    "south": "mod_ilx:blocks/outowood_leaves",
-    "west": "mod_ilx:blocks/outowood_leaves",
-    "particle": "mod_ilx:blocks/outowood_leaves"
+    "down": "mod_ilx:block/outowood_leaves",
+    "up": "mod_ilx:block/outowood_leaves",
+    "north": "mod_ilx:block/outowood_leaves",
+    "east": "mod_ilx:block/outowood_leaves",
+    "south": "mod_ilx:block/outowood_leaves",
+    "west": "mod_ilx:block/outowood_leaves",
+    "particle": "mod_ilx:block/outowood_leaves"
   }
 }

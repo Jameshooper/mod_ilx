@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": true,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.COOKIE"
-      },
-      {
-        "value": "CUSTOM:Ananas_woodLog"
-      },
-      {
-        "value": "Items.DIAMOND"
-      },
-      {
-        "value": "CUSTOM:Vymyly"
-      },
-      {
-        "value": "CUSTOM:Hokkaliini"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Murkkkk"
-      }
+      "",
+      "Items.COOKIE",
+      "CUSTOM:Ananas_woodLog",
+      "Items.DIAMOND",
+      "CUSTOM:Vymyly",
+      "CUSTOM:Hokkaliini",
+      "",
+      "CUSTOM:Unium",
+      "CUSTOM:Murkkkk"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Silmooni"
-    },
+    "recipeReturnStack": "CUSTOM:Silmooni",
     "name": "silmmmmm",
     "namespace": "mod"
   }

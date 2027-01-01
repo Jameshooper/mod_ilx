@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      }
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium",
+      "CUSTOM:Beemium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:BeemiumBlock"
-    },
+    "recipeReturnStack": "CUSTOM:BeemiumBlock",
     "name": "beemium_ore_block_recipe",
     "namespace": "mod"
   }

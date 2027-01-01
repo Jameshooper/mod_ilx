@@ -1,9 +1,11 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "painting",
   "definition": {
     "texture": "ovela5pepu.png",
     "width": 80,
-    "height": 64
+    "height": 64,
+    "title": "Ovelus",
+    "author": "Unknown"
   }
 }

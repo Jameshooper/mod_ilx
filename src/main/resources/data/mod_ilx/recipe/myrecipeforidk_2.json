@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "flash",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "bdb"
+  ],
+  "key": {
+    "a": "minecraft:arrow",
+    "b": "minecraft:red_concrete",
+    "c": "mod_ilx:salama",
+    "d": "mod_ilx:blackliquidblock"
+  },
+  "result": {
+    "id": "mod_ilx:flash",
+    "count": 1
+  }
+}

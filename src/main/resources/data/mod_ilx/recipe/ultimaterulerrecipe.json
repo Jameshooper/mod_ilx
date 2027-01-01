@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "veryop",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ded",
+    "fbf"
+  ],
+  "key": {
+    "a": "mod_ilx:glowelektroniikka",
+    "b": "mod_ilx:allnotebooks",
+    "c": "mod_ilx:clonerium",
+    "d": "minecraft:netherite_ingot",
+    "e": "mod_ilx:rulertool",
+    "f": "mod_ilx:unknowncrystalitem"
+  },
+  "result": {
+    "id": "mod_ilx:ultimateruler",
+    "count": 1
+  }
+}

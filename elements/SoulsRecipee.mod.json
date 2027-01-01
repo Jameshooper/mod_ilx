@@ -1,22 +1,19 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Smithing",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "soulss",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "smithingInputStack": {
-      "value": "Blocks.SOUL_SAND"
-    },
-    "smithingInputAdditionStack": {
-      "value": "Items.GOLDEN_APPLE#1"
-    },
-    "smithingReturnStack": {
-      "value": "CUSTOM:WanderingSoulItem"
-    },
+    "smithingInputStack": "Blocks.SOUL_SAND",
+    "smithingInputAdditionStack": "Items.GOLDEN_APPLE#1",
+    "smithingReturnStack": "CUSTOM:WanderingSoulItem",
     "name": "souls_recipee",
     "namespace": "mod"
   }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "overlay",
   "definition": {
     "priority": "NORMAL",
@@ -9,22 +9,21 @@
         "data": {
           "image": "paklyi.png",
           "use1Xscale": false,
-          "name": "paklyi.png",
+          "anchorPoint": "CENTER",
           "x": -123,
-          "y": -76
+          "y": -76,
+          "locked": false
         }
       }
     ],
     "baseTexture": "",
     "overlayTarget": "Ingame",
-    "displayCondition": {
-      "name": "Reaperdisplaypakly"
-    },
+    "displayCondition": "Reaperdisplaypakly",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

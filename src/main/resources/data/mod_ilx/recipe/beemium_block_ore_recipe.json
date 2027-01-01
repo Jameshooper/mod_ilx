@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:beemium_block"
+  ],
+  "result": {
+    "id": "mod_ilx:beemium",
+    "count": 9
+  }
+}

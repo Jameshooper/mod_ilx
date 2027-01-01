@@ -1,15 +1,18 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "item",
   "definition": {
     "renderType": 0,
     "texture": "kirsikka_texture",
     "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "animations": [],
     "name": "Kirsikka",
     "rarity": "COMMON",
-    "creativeTab": {
-      "value": "FOOD"
-    },
+    "creativeTabs": [
+      "FOOD"
+    ],
     "stackSize": 64,
     "enchantability": 0,
     "useDuration": 39,
@@ -17,26 +20,37 @@
     "damageCount": 0,
     "destroyAnyBlock": false,
     "immuneToFire": false,
+    "isPiglinCurrency": false,
+    "repairItems": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
-    "specialInfo": [],
-    "hasGlow": false,
+    "attackSpeed": 1.6,
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "openGUIOnRightClick": {
+      "fixedValue": false
+    },
     "inventorySize": 9,
     "inventoryStackSize": 64,
-    "onFinishUsingItem": {
-      "name": "Kirsikka2FoodEaten"
-    },
-    "hasDispenseBehavior": false,
+    "onFinishUsingItem": "Kirsikka2FoodEaten",
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectileDisableAmmoCheck": false,
     "isFood": true,
     "nutritionalValue": 6,
     "saturation": 0.5,
-    "eatResultItem": {
-      "value": ""
-    },
+    "eatResultItem": "",
     "isMeat": false,
     "isAlwaysEdible": true,
-    "animation": "eat"
+    "animation": "eat",
+    "isMusicDisc": false,
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": [],
+    "attributeModifiers": []
   }
 }

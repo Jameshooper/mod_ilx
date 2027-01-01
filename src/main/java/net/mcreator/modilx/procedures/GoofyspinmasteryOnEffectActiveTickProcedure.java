@@ -1,39 +1,33 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
 public class GoofyspinmasteryOnEffectActiveTickProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure GoofyspinmasteryOnEffectActiveTick!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
+		{
+			Entity _ent = entity;
+			_ent.setYRot(entity.getYRot() + 40);
+			_ent.setXRot(entity.getXRot());
+			_ent.setYBodyRot(_ent.getYRot());
+			_ent.setYHeadRot(_ent.getYRot());
+			_ent.yRotO = _ent.getYRot();
+			_ent.xRotO = _ent.getXRot();
+			if (_ent instanceof LivingEntity _entity) {
+				_entity.yBodyRotO = _entity.getYRot();
+				_entity.yHeadRotO = _entity.getYRot();
+			}
 		}
-		Entity entity = (Entity) dependencies.get("entity");
-		entity.rotationYaw = (float) ((entity.rotationYaw + 40));
-		entity.setRenderYawOffset(entity.rotationYaw);
-		entity.prevRotationYaw = entity.rotationYaw;
-		if (entity instanceof LivingEntity) {
-			((LivingEntity) entity).prevRenderYawOffset = entity.rotationYaw;
-			((LivingEntity) entity).rotationYawHead = entity.rotationYaw;
-			((LivingEntity) entity).prevRotationYawHead = entity.rotationYaw;
-		}
-		entity.rotationPitch = (float) ((entity.rotationPitch));
-		if (entity instanceof net.minecraft.entity.LivingEntity) {
-			net.minecraft.entity.LivingEntity e = (net.minecraft.entity.LivingEntity) entity;
-			e.rotationYaw += 40f;
-			e.rotationYawHead = e.rotationYaw;
-			e.renderYawOffset = e.rotationYaw;
+		if (entity instanceof net.minecraft.world.entity.LivingEntity e) {
+			e.setYRot(e.getYRot() + 40f);
+			e.setYHeadRot(e.getYRot());
+			e.setYBodyRot(e.getYRot());
 			e.fallDistance = 0; // ei putoamisvahinkoa
 			if (Math.random() < 0.15) {
-				e.setMotion((Math.random() - 0.5) * 1.6, 0.4, (Math.random() - 0.5) * 1.6);
-				e.velocityChanged = true;
+				e.setDeltaMovement((Math.random() - 0.5) * 1.6, 0.4, (Math.random() - 0.5) * 1.6);
+				e.syncVelocity = true;
 			}
 		}
 	}

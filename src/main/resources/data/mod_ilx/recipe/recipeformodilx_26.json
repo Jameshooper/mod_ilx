@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": "minecraft:skeleton_skull",
+    "b": "minecraft:bone",
+    "c": "mod_ilx:magicalium"
+  },
+  "result": {
+    "id": "mod_ilx:rattlebones",
+    "count": 1
+  }
+}

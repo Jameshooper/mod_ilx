@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/stop_sign",
   "textures": {
-    "all": "mod_ilx:blocks/stop_sign",
-    "particle": "mod_ilx:blocks/stop_sign",
-    "1": "mod_ilx:blocks/stop_sign"
+    "all": "mod_ilx:block/stop_sign",
+    "particle": "mod_ilx:block/stop_sign",
+    "1": "mod_ilx:block/stop_sign"
   }
 }

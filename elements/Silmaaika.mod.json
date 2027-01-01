@@ -1,44 +1,60 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Silmaaikaaaaa"
-      }
+      "CUSTOM:Silmaaikaaaaa"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Nether like gen",
-    "mainFillerBlock": {
-      "value": "Blocks.AIR"
-    },
-    "fluidBlock": {
-      "value": "CUSTOM:Silmiym"
-    },
+    "mainFillerBlock": "Blocks.AIR",
+    "fluidBlock": "CUSTOM:Silmiym",
+    "seaLevel": 32,
+    "generateOreVeins": false,
+    "generateAquifers": false,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
     "airColor": {
       "value": -16777216,
       "falpha": 0.0
     },
+    "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": false,
-    "isDark": true,
+    "ambientLight": 0.0,
     "doesWaterVaporize": false,
-    "sleepResult": "DENY",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": false,
     "hasSkyLight": false,
     "imitateOverworldBehaviour": false,
-    "portalFrame": {
-      "value": "CUSTOM:Rakaniislikru"
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 11,
+    "maxMonsterSpawnLightLimit": 11,
+    "monsterSpawnBlockLightLimit": 15,
+    "portalFrame": "CUSTOM:Rakaniislikru",
+    "portalParticles": "CUSTOM:Kylmyjaa",
     "portalLuminance": 15,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Silmaaika Portal Igniter",
-    "igniterTab": {
-      "value": "TOOLS"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "texture": "rerererrerrerer",
     "portalTexture": "erg",
     "enablePortal": true

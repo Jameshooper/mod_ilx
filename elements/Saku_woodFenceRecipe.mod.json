@@ -1,45 +1,28 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      }
+      "",
+      "",
+      "",
+      "CUSTOM:Saku_woodPlanks",
+      "Items.STICK",
+      "CUSTOM:Saku_woodPlanks",
+      "CUSTOM:Saku_woodPlanks",
+      "Items.STICK",
+      "CUSTOM:Saku_woodPlanks"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Saku_woodFence"
-    },
+    "recipeReturnStack": "CUSTOM:Saku_woodFence",
     "name": "saku_wood_fence_recipe",
     "namespace": "mod"
   }

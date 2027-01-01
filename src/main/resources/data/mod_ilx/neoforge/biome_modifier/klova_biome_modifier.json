@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:kiemura",
+    "mod_ilx:gd",
+    "mod_ilx:vymmy",
+    "mod_ilx:extre",
+    "mod_ilx:hyhyhy"
+  ],
+  "features": "mod_ilx:klova",
+  "step": "underground_ores"
+}

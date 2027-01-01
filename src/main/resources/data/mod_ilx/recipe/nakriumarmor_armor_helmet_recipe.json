@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": "mod_ilx:nakrium"
+  },
+  "result": {
+    "id": "mod_ilx:nakriumarmor_armor_helmet",
+    "count": 1
+  }
+}

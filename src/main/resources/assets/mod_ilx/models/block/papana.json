@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/papana",
   "textures": {
-    "all": "mod_ilx:blocks/yttj",
-    "particle": "mod_ilx:blocks/yttj",
-    "0": "mod_ilx:blocks/yttj"
+    "all": "mod_ilx:block/yttj",
+    "particle": "mod_ilx:block/yttj",
+    "0": "mod_ilx:block/yttj"
   }
 }

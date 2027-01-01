@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.STICK"
-            },
+            "item": "Items.STICK",
             "weight": 10,
             "minCount": 2,
             "maxCount": 4,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.DEADBUSH"
-            },
+            "item": "Blocks.DEADBUSH",
             "weight": 3,
             "minCount": 1,
             "maxCount": 3,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Box"
-            },
+            "item": "CUSTOM:Box",
             "weight": 7,
             "minCount": 3,
             "maxCount": 4,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Mustikka"
-            },
+            "item": "CUSTOM:Mustikka",
             "weight": 1,
             "minCount": 2,
             "maxCount": 6,
@@ -78,9 +70,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.PLANKS#0"
-            },
+            "item": "Blocks.PLANKS#0",
             "weight": 12,
             "minCount": 2,
             "maxCount": 6,
@@ -92,9 +82,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Paistettumurkanut"
-            },
+            "item": "CUSTOM:Paistettumurkanut",
             "weight": 5,
             "minCount": 12,
             "maxCount": 16,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:DasgreenBalloon"
-            },
+            "item": "CUSTOM:DasgreenBalloon",
             "weight": 5,
             "minCount": 2,
             "maxCount": 3,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Elektrikkiyr"
-            },
+            "item": "CUSTOM:Elektrikkiyr",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Paineonstick"
-            },
+            "item": "CUSTOM:Paineonstick",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -148,9 +130,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Hamaham"
-            },
+            "item": "CUSTOM:Hamaham",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,
@@ -162,9 +142,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Theultimatecnockbackstick"
-            },
+            "item": "CUSTOM:Theultimatecnockbackstick",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -185,9 +163,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.LOG#0"
-            },
+            "item": "Blocks.LOG#0",
             "weight": 14,
             "minCount": 3,
             "maxCount": 5,
@@ -199,9 +175,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Lohkiili"
-            },
+            "item": "CUSTOM:Lohkiili",
             "weight": 7,
             "minCount": 1,
             "maxCount": 3,
@@ -213,9 +187,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Ananas"
-            },
+            "item": "CUSTOM:Ananas",
             "weight": 2,
             "minCount": 1,
             "maxCount": 2,
@@ -227,9 +199,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Adventureportal"
-            },
+            "item": "CUSTOM:Adventureportal",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -241,9 +211,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STRING"
-            },
+            "item": "Items.STRING",
             "weight": 14,
             "minCount": 3,
             "maxCount": 3,
@@ -255,9 +223,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.COAL#0"
-            },
+            "item": "Items.COAL#0",
             "weight": 14,
             "minCount": 2,
             "maxCount": 3,

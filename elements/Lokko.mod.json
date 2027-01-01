@@ -1,15 +1,15 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Lokko",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "CUSTOM:Ratskeelium"
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "CUSTOM:Ratskeelium",
     "airColor": {
+      "value": -15644600,
+      "falpha": 0.0
+    },
+    "fogColor": {
       "value": -15644600,
       "falpha": 0.0
     },
@@ -29,78 +29,79 @@
       "value": -16711883,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": true,
-    "particleToSpawn": {
-      "value": "CUSTOM:Hokkoi"
-    },
+    "particleToSpawn": "CUSTOM:Hokkoi",
     "particlesProbability": 1.7000000000000002,
-    "biomeCategory": "NONE",
-    "parent": {
-      "value": "No parent"
-    },
     "rainingPossibility": 0.7999999999999999,
     "temperature": 0.6,
-    "baseHeight": -1.2000000000000002,
-    "heightVariation": 0.7999999999999999,
-    "biomeType": "WARM",
     "spawnBiome": true,
-    "biomeWeight": 40,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 16,
-    "seagrassPerChunk": 9,
-    "flowersPerChunk": 10,
-    "mushroomsPerChunk": 6,
-    "bigMushroomsChunk": 8,
-    "sandPatchesPerChunk": 6,
-    "gravelPatchesPerChunk": 6,
-    "reedsPerChunk": 6,
-    "cactiPerChunk": 5,
+    "spawnInCaves": false,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.7333333333333334,
+      "max": 0.8666666666666667
+    },
+    "genHumidity": {
+      "min": -0.20000000000000018,
+      "max": 1.4
+    },
+    "genContinentalness": {
+      "min": -0.42000000000000004,
+      "max": 1.1800000000000002
+    },
+    "genErosion": {
+      "min": -0.5999999999999999,
+      "max": 1.0000000000000002
+    },
+    "genWeirdness": {
+      "min": 0.167808932189353,
+      "max": 1.767808932189353
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 30,
     "vanillaTreeType": "Mega pine trees",
     "treeType": 1,
     "minHeight": 25,
-    "maxWaterDepth": 0,
-    "treeStem": {
-      "value": "CUSTOM:TimskuLog"
-    },
-    "treeBranch": {
-      "value": "CUSTOM:Susleaves"
-    },
-    "treeVines": {
-      "value": "CUSTOM:TohkowoodWood"
-    },
-    "treeFruits": {
-      "value": "CUSTOM:Gdpalikka"
-    },
+    "treeStem": "CUSTOM:TimskuLog",
+    "treeBranch": "CUSTOM:Susleaves",
+    "treeVines": "CUSTOM:TohkowoodWood",
+    "treeFruits": "CUSTOM:Gdpalikka",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass",
+      "DefaultFlowers",
+      "DesertFeatures"
+    ],
     "spawnStronghold": true,
     "spawnMineshaft": true,
+    "spawnMineshaftMesa": false,
     "spawnPillagerOutpost": true,
     "villageType": "snowy",
     "spawnWoodlandMansion": true,
     "spawnJungleTemple": true,
     "spawnDesertPyramid": true,
+    "spawnSwampHut": false,
     "spawnIgloo": true,
     "spawnOceanMonument": false,
     "spawnShipwreck": false,
+    "spawnShipwreckBeached": false,
+    "spawnBuriedTreasure": false,
     "oceanRuinType": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "NONE",
     "spawnEntries": []
   }
 }

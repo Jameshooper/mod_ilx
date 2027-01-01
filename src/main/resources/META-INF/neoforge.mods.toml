@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Academic Free License v3.0"
+
+[[mods]]
+modId="mod_ilx"
+version="1.0.0"
+displayName="mod_ilx"
+displayURL="https://mcreator.net"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="trist, MCreator"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[mixins]]
+    config = "mod_ilx.mixins.json"
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.mod_ilx]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0.99,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.mod_ilx]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

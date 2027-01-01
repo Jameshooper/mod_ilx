@@ -1,106 +1,48 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.minecraft.world.item.equipment.EquipmentAssets;
+import net.minecraft.world.item.equipment.ArmorType;
+import net.minecraft.world.item.equipment.ArmorMaterial;
+import net.minecraft.world.item.Item;
+import net.minecraft.tags.TagKey;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
 
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.ItemGroup;
-import net.minecraft.item.Item;
-import net.minecraft.item.IArmorMaterial;
-import net.minecraft.item.ArmorItem;
-import net.minecraft.inventory.EquipmentSlotType;
-import net.minecraft.entity.Entity;
+import java.util.Map;
 
-import net.mcreator.modilx.ModIlxModElements;
+public abstract class ItymarmorItem extends Item {
+	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(52, Map.of(ArmorType.BOOTS, 4, ArmorType.LEGGINGS, 7, ArmorType.CHESTPLATE, 8, ArmorType.HELMET, 4, ArmorType.BODY, 8), 9,
+			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 2.5f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:itymarmor_repair_items")),
+			ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("mod_ilx:itymarmor")));
 
-@ModIlxModElements.ModElement.Tag
-public class ItymarmorItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:itymarmor_helmet")
-	public static final Item helmet = null;
-	@ObjectHolder("mod_ilx:itymarmor_chestplate")
-	public static final Item body = null;
-	@ObjectHolder("mod_ilx:itymarmor_leggings")
-	public static final Item legs = null;
-	@ObjectHolder("mod_ilx:itymarmor_boots")
-	public static final Item boots = null;
-
-	public ItymarmorItem(ModIlxModElements instance) {
-		super(instance, 99);
+	private ItymarmorItem(Item.Properties properties) {
+		super(properties);
 	}
 
-	@Override
-	public void initElements() {
-		IArmorMaterial armormaterial = new IArmorMaterial() {
-			@Override
-			public int getDurability(EquipmentSlotType slot) {
-				return new int[]{13, 15, 16, 11}[slot.getIndex()] * 52;
-			}
-
-			@Override
-			public int getDamageReductionAmount(EquipmentSlotType slot) {
-				return new int[]{4, 7, 8, 4}[slot.getIndex()];
-			}
-
-			@Override
-			public int getEnchantability() {
-				return 9;
-			}
-
-			@Override
-			public net.minecraft.util.SoundEvent getSoundEvent() {
-				return (net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(""));
-			}
-
-			@Override
-			public Ingredient getRepairMaterial() {
-				return Ingredient.fromStacks(new ItemStack(ItymItem.block));
-			}
-
-			@OnlyIn(Dist.CLIENT)
-			@Override
-			public String getName() {
-				return "itymarmor";
-			}
-
-			@Override
-			public float getToughness() {
-				return 2.5f;
-			}
-
-			@Override
-			public float getKnockbackResistance() {
-				return 0f;
-			}
-		};
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.HEAD, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/itymm_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-		}.setRegistryName("itymarmor_helmet"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.CHEST, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/itymm_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-		}.setRegistryName("itymarmor_chestplate"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.LEGS, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/itymm_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-		}.setRegistryName("itymarmor_leggings"));
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.FEET, new Item.Properties().group(ItemGroup.COMBAT)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/itymm_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-		}.setRegistryName("itymarmor_boots"));
+	public static class Helmet extends ItymarmorItem {
+		public Helmet(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.HELMET));
+		}
 	}
 
+	public static class Chestplate extends ItymarmorItem {
+		public Chestplate(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.CHESTPLATE));
+		}
+	}
+
+	public static class Leggings extends ItymarmorItem {
+		public Leggings(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.LEGGINGS));
+		}
+	}
+
+	public static class Boots extends ItymarmorItem {
+		public Boots(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.BOOTS));
+		}
+	}
 }

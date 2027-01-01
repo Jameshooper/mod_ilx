@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:titan_block"
+  ],
+  "result": {
+    "id": "mod_ilx:titan_ingot",
+    "count": 9
+  }
+}

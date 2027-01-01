@@ -1,6 +1,6 @@
 {
   "parent": "item/handheld",
   "textures": {
-    "layer0": "mod_ilx:items/rulertexture"
+    "layer0": "mod_ilx:item/rulertexture"
   }
 }

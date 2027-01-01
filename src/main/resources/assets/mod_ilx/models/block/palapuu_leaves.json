@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/palapuu_leaves",
-    "up": "mod_ilx:blocks/palapuu_leaves",
-    "north": "mod_ilx:blocks/palapuu_leaves",
-    "east": "mod_ilx:blocks/palapuu_leaves",
-    "south": "mod_ilx:blocks/palapuu_leaves",
-    "west": "mod_ilx:blocks/palapuu_leaves",
-    "particle": "mod_ilx:blocks/palapuu_leaves"
+    "down": "mod_ilx:block/palapuu_leaves",
+    "up": "mod_ilx:block/palapuu_leaves",
+    "north": "mod_ilx:block/palapuu_leaves",
+    "east": "mod_ilx:block/palapuu_leaves",
+    "south": "mod_ilx:block/palapuu_leaves",
+    "west": "mod_ilx:block/palapuu_leaves",
+    "particle": "mod_ilx:block/palapuu_leaves"
   }
 }

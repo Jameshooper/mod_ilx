@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "cool",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "bca",
+    "a  "
+  ],
+  "key": {
+    "a": "minecraft:emerald_block",
+    "b": "mod_ilx:elektroniikka",
+    "c": "mod_ilx:sakunium"
+  },
+  "result": {
+    "id": "mod_ilx:boost_1",
+    "count": 1
+  }
+}

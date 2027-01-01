@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:silmablock"
+    },
+    "title": {
+      "translate": "advancements.sihilm.title"
+    },
+    "description": {
+      "translate": "advancements.sihilm.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sihilm_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mod_ilx:silmablock",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:silmaat"
+}

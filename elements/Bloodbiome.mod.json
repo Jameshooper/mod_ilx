@@ -1,15 +1,15 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Bloodbiome",
-    "groundBlock": {
-      "value": "CUSTOM:Rediili"
-    },
-    "undergroundBlock": {
-      "value": "CUSTOM:Rediili"
-    },
+    "groundBlock": "CUSTOM:Rediili",
+    "undergroundBlock": "CUSTOM:Rediili",
     "airColor": {
+      "value": -65536,
+      "falpha": 0.0
+    },
+    "fogColor": {
       "value": -65536,
       "falpha": 0.0
     },
@@ -29,59 +29,56 @@
       "value": -65536,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
     "rainingPossibility": 0.0,
     "temperature": 0.7999999999999999,
-    "baseHeight": 0.7,
-    "heightVariation": 0.6,
     "spawnBiome": false,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 22,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 0,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 0,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 0,
-    "sandPatchesPerChunk": 3,
-    "gravelPatchesPerChunk": 6,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.24000000000000005,
+      "max": 0.6399999999999999
+    },
+    "genHumidity": {
+      "min": -1.44,
+      "max": -0.56
+    },
+    "genContinentalness": {
+      "min": 0.13000000000000006,
+      "max": 1.01
+    },
+    "genErosion": {
+      "min": -0.04000000000000009,
+      "max": 0.8399999999999999
+    },
+    "genWeirdness": {
+      "min": -1.3969086358075709,
+      "max": -0.516908635807571
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 0,
     "vanillaTreeType": "Default",
     "treeType": 0,
     "minHeight": 7,
-    "treeStem": {
-      "value": ""
-    },
-    "treeBranch": {
-      "value": ""
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": ""
-    },
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer"
+    ],
     "spawnStronghold": true,
     "spawnMineshaft": true,
     "spawnMineshaftMesa": false,
@@ -102,16 +99,9 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Haava"
-        },
+        "entity": "CUSTOM:Haava",
         "minGroup": 4,
         "maxGroup": 4,
         "weight": 20,

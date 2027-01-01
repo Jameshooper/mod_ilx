@@ -1,0 +1,21 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:extre",
+    "mod_ilx:somo",
+    "mod_ilx:vymmy",
+    "mod_ilx:saulibiome",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:silmabiome",
+    "mod_ilx:tohkola",
+    "plains",
+    "desert",
+    "windswept_hills",
+    "forest"
+  ],
+  "spawners": {
+    "type": "mod_ilx:katra",
+    "weight": 8,
+    "count": 1
+  }
+}

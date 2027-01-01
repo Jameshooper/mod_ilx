@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woow",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:unium",
+    "b": "mod_ilx:ccblock",
+    "c": "mod_ilx:vymyly"
+  },
+  "result": {
+    "id": "mod_ilx:bollblock",
+    "count": 1
+  }
+}

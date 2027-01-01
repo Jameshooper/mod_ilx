@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:unknowncrystalred",
+    "mod_ilx:unknowncrystal",
+    "mod_ilx:ruutuni_block",
+    "mod_ilx:loopblock",
+    "mod_ilx:elektroniikkapouta",
+    "mod_ilx:ruutuni_ore",
+    "mod_ilx:beemium_block"
+  ]
+}

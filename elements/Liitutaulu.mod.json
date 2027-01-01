@@ -1,9 +1,11 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "painting",
   "definition": {
     "texture": "liitutaulutexture.png",
     "width": 64,
-    "height": 32
+    "height": 32,
+    "title": "Liitutaulu",
+    "author": "Unknown"
   }
 }

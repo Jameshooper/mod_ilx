@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#is_end",
+  "features": "mod_ilx:loopingblock",
+  "step": "underground_ores"
+}

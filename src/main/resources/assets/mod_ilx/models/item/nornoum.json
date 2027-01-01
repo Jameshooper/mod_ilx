@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:blocks/vaarapuska____texture"
+    "layer0": "mod_ilx:block/vaarapuska____texture"
   }
 }

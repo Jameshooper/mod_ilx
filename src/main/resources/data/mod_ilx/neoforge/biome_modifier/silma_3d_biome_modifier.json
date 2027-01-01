@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:silmaaikaaaaa",
+  "spawners": {
+    "type": "mod_ilx:silma_3d",
+    "weight": 10,
+    "count": 1
+  }
+}

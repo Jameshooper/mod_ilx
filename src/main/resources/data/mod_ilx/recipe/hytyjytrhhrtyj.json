@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "#minecraft:planks",
+    "b": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "mod_ilx:box",
+    "count": 9
+  }
+}

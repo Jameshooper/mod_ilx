@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 16,
     "group": "cotton",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.WOOL"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "Blocks.WOOL",
+      "",
+      "Blocks.WOOL",
+      "Blocks.WOOL",
+      "Blocks.WOOL",
+      "",
+      "Blocks.WOOL",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Cottonitem"
-    },
+    "recipeReturnStack": "CUSTOM:Cottonitem",
     "name": "cotton_recipe",
     "namespace": "mod"
   }

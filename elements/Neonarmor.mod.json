@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "armor",
   "definition": {
     "enableHelmet": false,
@@ -10,21 +10,27 @@
     "textureLeggings": "vattt_leggings",
     "enableBoots": false,
     "textureBoots": "",
-    "onLeggingsTick": {
-      "name": "NeonarmorLeggingsTickEvent"
-    },
-    "creativeTab": {
-      "value": "COMBAT"
-    },
+    "onLeggingsTick": "NeonarmorLeggingsTickEvent",
+    "creativeTabs": [
+      "COMBAT"
+    ],
     "armorTextureFile": "vattt",
     "helmetName": "Neonarmor Helmet",
     "bodyName": "Neonarmor Body",
     "leggingsName": "Neonarmor Leggings",
     "bootsName": "Neonarmor Boots",
-    "helmetSpecialInfo": [],
-    "bodySpecialInfo": [],
-    "leggingsSpecialInfo": [],
-    "bootsSpecialInfo": [],
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
     "helmetModelName": "Default",
     "helmetModelPart": "Helmet",
     "helmetModelTexture": "From armor",
@@ -41,6 +47,18 @@
     "bootsModelPartL": "Boots L",
     "bootsModelPartR": "Boots R",
     "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetTranslucency": false,
+    "bodyTranslucency": false,
+    "leggingsTranslucency": false,
+    "bootsTranslucency": false,
     "helmetImmuneToFire": false,
     "bodyImmuneToFire": false,
     "leggingsImmuneToFire": false,
@@ -53,13 +71,11 @@
     "enchantability": 90,
     "toughness": 9.9,
     "knockbackResistance": 5.0,
-    "equipSound": {
-      "value": ""
-    },
+    "equipSound": "",
     "repairItems": [
-      {
-        "value": "CUSTOM:Pruprupikseli"
-      }
-    ]
+      "CUSTOM:Pruprupikseli"
+    ],
+    "rarity": "COMMON",
+    "attributeModifiers": []
   }
 }

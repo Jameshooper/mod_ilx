@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:AncientStuff"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:AncientStuff"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:Vahai"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      }
+      "CUSTOM:AncientStuff",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:AncientStuff",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Clonerium",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Magicalium",
+      "CUSTOM:Vahai",
+      "CUSTOM:Magicalium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Mobcloneritem"
-    },
+    "recipeReturnStack": "CUSTOM:Mobcloneritem",
     "name": "clonemobrecipemodilx_2",
     "namespace": "mod"
   }

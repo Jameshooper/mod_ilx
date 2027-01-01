@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "infblock",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      }
+      "CUSTOM:Unium",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Unium",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Unium",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Unium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Infinityblock"
-    },
+    "recipeReturnStack": "CUSTOM:Infinityblock",
     "name": "infrecipe",
     "namespace": "mod"
   }

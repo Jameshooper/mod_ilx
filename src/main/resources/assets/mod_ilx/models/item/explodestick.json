@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/vcxvbb"
+    "layer0": "mod_ilx:item/vcxvbb"
   },
   "display": {
     "thirdperson_righthand": {

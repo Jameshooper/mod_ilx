@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "sillitikku",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "Items.BLAZE_ROD"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      }
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium",
+      "Items.BLAZE_ROD",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Unobtainium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Sillitikku"
-    },
+    "recipeReturnStack": "CUSTOM:Sillitikku",
     "name": "recipe_for_mod_ilx_3",
     "namespace": "mod"
   }

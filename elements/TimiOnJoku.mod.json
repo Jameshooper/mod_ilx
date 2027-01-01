@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,53 +13,54 @@
       {
         "type": "button",
         "data": {
+          "name": "button_ok",
           "text": "     ok     ",
-          "onClick": {
-            "name": "TimibuttonPressedLOLOLOLOLOLOL"
-          },
+          "isUndecorated": false,
+          "onClick": "TimibuttonPressedLOLOLOLOLOLOL",
           "width": 85,
           "height": 20,
-          "name": "     ok     ",
           "x": 168,
-          "y": 179
+          "y": 179,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:TimiOn>",
+          "name": "label_vartimion",
+          "text": {
+            "fixedValue": "<VAR:TimiOn>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<VAR:TimiOn>",
+          "hasShadow": false,
           "x": 177,
-          "y": 107
+          "y": 107,
+          "locked": false
         }
       },
       {
         "type": "textfield",
         "data": {
           "placeholder": "reply",
+          "name": "reply_here",
           "width": 120,
           "height": 20,
-          "name": "reply_here",
           "x": 150,
-          "y": 116
+          "y": 116,
+          "locked": false
         }
       }
     ],
-    "onOpen": {
-      "name": "TimiOnJokuThisGUIIsOpened"
-    },
-    "onClosed": {
-      "name": "TimiOnJokuThisGUIIsClosed"
-    },
+    "onOpen": "TimiOnJokuThisGUIIsOpened",
+    "onClosed": "TimiOnJokuThisGUIIsClosed",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

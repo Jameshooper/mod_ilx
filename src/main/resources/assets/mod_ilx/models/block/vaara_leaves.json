@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/vaara_leaves",
-    "up": "mod_ilx:blocks/vaara_leaves",
-    "north": "mod_ilx:blocks/vaara_leaves",
-    "east": "mod_ilx:blocks/vaara_leaves",
-    "south": "mod_ilx:blocks/vaara_leaves",
-    "west": "mod_ilx:blocks/vaara_leaves",
-    "particle": "mod_ilx:blocks/vaara_leaves"
+    "down": "mod_ilx:block/vaara_leaves",
+    "up": "mod_ilx:block/vaara_leaves",
+    "north": "mod_ilx:block/vaara_leaves",
+    "east": "mod_ilx:block/vaara_leaves",
+    "south": "mod_ilx:block/vaara_leaves",
+    "west": "mod_ilx:block/vaara_leaves",
+    "particle": "mod_ilx:block/vaara_leaves"
   }
 }

@@ -1,39 +1,36 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Pickaxe",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "wwwwwwwww",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Ultimatepik",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Pickaxe",
-    "harvestLevel": 11,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 8.5,
     "attackSpeed": 2.8000000000000003,
     "enchantability": 2,
     "damageVsEntity": 5.8,
     "usageCount": 950,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [],
     "immuneToFire": false,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "UltimatepikRightClickedInAir"
-    },
-    "onRightClickedOnBlock": {
-      "name": "UltimatepikRightClickedOnBlock"
-    },
-    "onItemInUseTick": {
-      "name": "UltimatepikToolInHandTick"
-    },
-    "onBlockDestroyedWithTool": {
-      "name": "Juuuuh"
-    }
+    "onRightClickedInAir": "UltimatepikRightClickedInAir",
+    "onRightClickedOnBlock": "UltimatepikRightClickedOnBlock",
+    "onItemInUseTick": "UltimatepikToolInHandTick",
+    "onBlockDestroyedWithTool": "Juuuuh"
   }
 }

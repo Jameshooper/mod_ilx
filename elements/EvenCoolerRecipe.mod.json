@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "flex",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Raha1000000"
-      },
-      {
-        "value": "Blocks.GOLD_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Raha1000000"
-      },
-      {
-        "value": "Blocks.GOLD_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Goldentool"
-      },
-      {
-        "value": "Blocks.GOLD_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Raha1000000"
-      },
-      {
-        "value": "Blocks.GOLD_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Raha1000000"
-      }
+      "CUSTOM:Raha1000000",
+      "Blocks.GOLD_BLOCK",
+      "CUSTOM:Raha1000000",
+      "Blocks.GOLD_BLOCK",
+      "CUSTOM:Goldentool",
+      "Blocks.GOLD_BLOCK",
+      "CUSTOM:Raha1000000",
+      "Blocks.GOLD_BLOCK",
+      "CUSTOM:Raha1000000"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Theflex"
-    },
+    "recipeReturnStack": "CUSTOM:Theflex",
     "name": "even_cooler_recipe",
     "namespace": "mod"
   }

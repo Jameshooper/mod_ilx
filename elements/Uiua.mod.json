@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "achievement",
   "definition": {
     "achievementName": "blood?",
     "achievementDescription": "s",
-    "achievementIcon": {
-      "value": "CUSTOM:Redailii"
-    },
+    "achievementIcon": "CUSTOM:Redailii",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -16,12 +14,9 @@
     "rewardRecipes": [
       "Narkumrekipe"
     ],
-    "rewardFunction": "No function",
     "rewardXP": 1,
     "achievementType": "task",
-    "parent": {
-      "value": "CUSTOM:Infinityy"
-    },
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"dimension_entered\" x=\"52\" y=\"54\"><field name=\"dimension\">CUSTOM:Infinity</field><next><block type=\"advancement_trigger\" deletable=\"false\"></block></next></block></xml>"
+    "parent": "CUSTOM:Infinityy",
+    "triggerxml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"advancement_trigger\" x=\"40\" y=\"80\"><next><block type=\"dimension_entered\" x=\"52\" y=\"54\"><field name=\"dimension\">CUSTOM:Infinity</field></block></next></block></xml>"
   }
 }

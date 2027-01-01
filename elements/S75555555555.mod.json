@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "aaaaaaaargh.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 1.6,
     "height": 1.5999999999999999,
-    "scale": 5.199999999999999,
+    "scale": {
+      "fixedValue": 5.199999999999999
+    },
+    "fixedScale": false,
     "speedFactor": 0.2,
     "gravity": 0.0,
     "maxAge": 42,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.01,
     "canCollide": true,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "TRANSLUCENT"
   }
 }

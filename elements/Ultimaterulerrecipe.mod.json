@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "veryop",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Glowelektroniikka"
-      },
-      {
-        "value": "CUSTOM:Allnotebooks"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "Items.NETHERITE_INGOT"
-      },
-      {
-        "value": "CUSTOM:Rulertool"
-      },
-      {
-        "value": "Items.NETHERITE_INGOT"
-      },
-      {
-        "value": "CUSTOM:Unknowncrystalitem"
-      },
-      {
-        "value": "CUSTOM:Allnotebooks"
-      },
-      {
-        "value": "CUSTOM:Unknowncrystalitem"
-      }
+      "CUSTOM:Glowelektroniikka",
+      "CUSTOM:Allnotebooks",
+      "CUSTOM:Clonerium",
+      "Items.NETHERITE_INGOT",
+      "CUSTOM:Rulertool",
+      "Items.NETHERITE_INGOT",
+      "CUSTOM:Unknowncrystalitem",
+      "CUSTOM:Allnotebooks",
+      "CUSTOM:Unknowncrystalitem"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ultimateruler"
-    },
+    "recipeReturnStack": "CUSTOM:Ultimateruler",
     "name": "ultimaterulerrecipe",
     "namespace": "mod"
   }

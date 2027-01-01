@@ -1,166 +1,67 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.RayTraceContext;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.DamageSource;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.MobEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.function.Function;
-import java.util.Map;
 import java.util.Comparator;
-import java.util.Collections;
 
 public class GetOutRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure GetOutRightClickedInAir!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure GetOutRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure GetOutRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure GetOutRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure GetOutRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure GetOutRightClickedInAir!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
 		double POS_X = 0;
 		double POS_Y = 0;
 		double POS_Z = 0;
-		if (entity instanceof PlayerEntity && !((PlayerEntity) entity).getCooldownTracker().hasCooldown(itemstack.getItem())) {
-			POS_X = (entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-					entity.getEyePosition(1f).add(entity.getLook(1f).x * 3, entity.getLook(1f).y * 3, entity.getLook(1f).z * 3),
-					RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getX());
-			POS_Y = (entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-					entity.getEyePosition(1f).add(entity.getLook(1f).x * 3, entity.getLook(1f).y * 3, entity.getLook(1f).z * 3),
-					RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getY());
-			POS_Z = (entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-					entity.getEyePosition(1f).add(entity.getLook(1f).x * 3, entity.getLook(1f).y * 3, entity.getLook(1f).z * 3),
-					RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getZ());
-			if (((Entity) world.getEntitiesWithinAABB(MobEntity.class,
-					new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d), POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)),
-					null).stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)) != null) {
-				if (entity instanceof PlayerEntity)
-					((PlayerEntity) entity).getCooldownTracker().setCooldown(itemstack.getItem(), (int) 200);
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(x, y, z),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:get_out")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 1);
-				} else {
-					((World) world).playSound(x, y, z,
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:get_out")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
+		if (entity instanceof net.minecraft.world.entity.player.Player _p && !_p.getCooldowns().isOnCooldown(itemstack)) {
+			POS_X = entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(3)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX();
+			POS_Y = entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(3)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getY();
+			POS_Z = entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(3)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getZ();
+			if (!world.getEntitiesOfClass(Mob.class, new AABB(Vec3.ZERO, Vec3.ZERO).move(new Vec3(POS_X, POS_Y, POS_Z)).inflate(5 / 2d), e -> true).isEmpty()) {
+				if (entity instanceof Player _player)
+					_player.getCooldowns().addCooldown(itemstack, 200);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:get_out")), SoundSource.NEUTRAL, 1, 1);
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:get_out")), SoundSource.NEUTRAL, 1, 1, false);
+					}
 				}
 				{
 					Entity _ent = entity;
-					_ent.setPositionAndUpdate(
-							(((Entity) world.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-									POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null).stream().sorted(new Object() {
-										Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-											return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-										}
-									}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosX()),
-							(((Entity) world.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-									POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null).stream().sorted(new Object() {
-										Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-											return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-										}
-									}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosY()),
-							(((Entity) world.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-									POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null).stream().sorted(new Object() {
-										Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-											return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-										}
-									}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosZ()));
-					if (_ent instanceof ServerPlayerEntity) {
-						((ServerPlayerEntity) _ent).connection
-								.setPlayerLocation((((Entity) world
-										.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-												POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null)
-										.stream().sorted(new Object() {
-											Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-												return Comparator
-														.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-											}
-										}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosX()),
-										(((Entity) world
-												.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-														POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null)
-												.stream().sorted(new Object() {
-													Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-														return Comparator
-																.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-													}
-												}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosY()),
-										(((Entity) world
-												.getEntitiesWithinAABB(MobEntity.class, new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d),
-														POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)), null)
-												.stream().sorted(new Object() {
-													Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-														return Comparator
-																.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-													}
-												}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).getPosZ()),
-										_ent.rotationYaw, _ent.rotationPitch, Collections.emptySet());
+					double _tx = ((findEntityInWorldRange(world, Mob.class, POS_X, POS_Y, POS_Z, 5)).getX());
+					double _ty = ((findEntityInWorldRange(world, Mob.class, POS_X, POS_Y, POS_Z, 5)).getY());
+					double _tz = ((findEntityInWorldRange(world, Mob.class, POS_X, POS_Y, POS_Z, 5)).getZ());
+					_ent.teleportTo(_tx, _ty, _tz);
+					if (_ent instanceof ServerPlayer _serverPlayer)
+						_serverPlayer.connection.teleport(_tx, _ty, _tz, _ent.getYRot(), _ent.getXRot());
+				}
+				(findEntityInWorldRange(world, Mob.class, POS_X, POS_Y, POS_Z, 5)).setDeltaMovement(new Vec3(0, 1, 0));
+				{
+					Entity _ent = (findEntityInWorldRange(world, Mob.class, POS_X, POS_Y, POS_Z, 5));
+					if (_ent.level() instanceof ServerLevel _serverLevel) {
+						_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.FALLING_ANVIL)), 20);
 					}
 				}
-				((Entity) world.getEntitiesWithinAABB(MobEntity.class,
-						new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d), POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)),
-						null).stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).setMotion(0, 1, 0);
-				((Entity) world.getEntitiesWithinAABB(MobEntity.class,
-						new AxisAlignedBB(POS_X - (5 / 2d), POS_Y - (5 / 2d), POS_Z - (5 / 2d), POS_X + (5 / 2d), POS_Y + (5 / 2d), POS_Z + (5 / 2d)),
-						null).stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(POS_X, POS_Y, POS_Z)).findFirst().orElse(null)).attackEntityFrom(DamageSource.ANVIL, (float) 20);
 			}
 		}
+	}
+
+	private static Entity findEntityInWorldRange(LevelAccessor world, Class<? extends Entity> clazz, double x, double y, double z, double range) {
+		return (Entity) world.getEntitiesOfClass(clazz, AABB.ofSize(new Vec3(x, y, z), range, range, range), e -> true).stream().sorted(Comparator.comparingDouble(e -> e.distanceToSqr(x, y, z))).findFirst().orElse(null);
 	}
 }

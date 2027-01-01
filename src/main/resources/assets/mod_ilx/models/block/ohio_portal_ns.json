@@ -1,7 +1,7 @@
 {
   "textures": {
-    "particle": "mod_ilx:blocks/the_most_cursed_steve",
-    "portal": "mod_ilx:blocks/the_most_cursed_steve"
+    "particle": "mod_ilx:block/the_most_cursed_steve",
+    "portal": "mod_ilx:block/the_most_cursed_steve"
   },
   "elements": [
     {

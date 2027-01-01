@@ -1,0 +1,23 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "CUSTOM:Zauspanos",
+    "showParticles": false,
+    "actionSound": "CUSTOM:piu",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 3.9999999999999996,
+    "damage": 10.0,
+    "knockback": 3,
+    "entityModel": "Default",
+    "customModelTexture": "popiiiyy.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": "ZausBulletHitsBlock",
+    "onHitsPlayer": "ZausBulletHitsPlayer",
+    "onHitsEntity": "ZausBulletHitsBlock",
+    "onFlyingTick": "ZausWhileBulletFlyingTick"
+  }
+}

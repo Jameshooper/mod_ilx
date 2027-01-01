@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:lally_planks"
+  },
+  "result": {
+    "id": "mod_ilx:lally_slab",
+    "count": 6
+  }
+}

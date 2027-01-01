@@ -1,54 +1,16 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
+import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.Item;
+import net.minecraft.tags.TagKey;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
 
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.SwordItem;
-import net.minecraft.item.Items;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.ItemGroup;
-import net.minecraft.item.Item;
-import net.minecraft.item.IItemTier;
+public class SurgeryKnifeItem extends Item {
+	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_STONE_TOOL, 100, 4f, 0, 2, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:surgery_knife_repair_items")));
 
-import net.mcreator.modilx.ModIlxModElements;
-
-@ModIlxModElements.ModElement.Tag
-public class SurgeryKnifeItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:surgery_knife")
-	public static final Item block = null;
-
-	public SurgeryKnifeItem(ModIlxModElements instance) {
-		super(instance, 1807);
-	}
-
-	@Override
-	public void initElements() {
-		elements.items.add(() -> new SwordItem(new IItemTier() {
-			public int getMaxUses() {
-				return 100;
-			}
-
-			public float getEfficiency() {
-				return 4f;
-			}
-
-			public float getAttackDamage() {
-				return 13f;
-			}
-
-			public int getHarvestLevel() {
-				return 1;
-			}
-
-			public int getEnchantability() {
-				return 2;
-			}
-
-			public Ingredient getRepairMaterial() {
-				return Ingredient.fromStacks(new ItemStack(Items.IRON_INGOT));
-			}
-		}, 3, -2f, new Item.Properties().group(ItemGroup.TOOLS)) {
-		}.setRegistryName("surgery_knife"));
+	public SurgeryKnifeItem(Item.Properties properties) {
+		super(properties.sword(TOOL_MATERIAL, 14f, -2f));
 	}
 }

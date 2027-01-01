@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "directiontool",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": "CUSTOM:TitanIngot"
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "Blocks.PLANKS",
+      "",
+      "Blocks.PLANKS",
+      "CUSTOM:TitanIngot",
+      "Blocks.PLANKS",
+      "",
+      "Blocks.PLANKS",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Directiontool"
-    },
+    "recipeReturnStack": "CUSTOM:Directiontool",
     "name": "recipe_for_mod_ilx_24",
     "namespace": "mod"
   }

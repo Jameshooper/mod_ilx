@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:sugar",
+    "b": "mod_ilx:krasa"
+  },
+  "result": {
+    "id": "mod_ilx:ultrasugar",
+    "count": 1
+  }
+}

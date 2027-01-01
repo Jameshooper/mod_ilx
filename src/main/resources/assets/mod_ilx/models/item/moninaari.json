@@ -1,7 +1,7 @@
 {
   "parent": "mod_ilx:custom/moniiiiiiiiiiiiiiiiiiiiiiiiiii",
   "textures": {
-    "0": "mod_ilx:blocks/ampuuu",
-    "particle": "mod_ilx:items/ampuuu"
+    "0": "mod_ilx:block/ampuuu",
+    "particle": "mod_ilx:item/ampuuu"
   }
 }

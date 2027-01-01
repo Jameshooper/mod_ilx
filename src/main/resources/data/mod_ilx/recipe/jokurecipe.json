@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:glovadust",
+    "b": "mod_ilx:beemium",
+    "c": "mod_ilx:ruutuni_ingot"
+  },
+  "result": {
+    "id": "mod_ilx:joku",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/vaareum",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mod_ilx:vaareum",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mod_ilx:vaareum",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

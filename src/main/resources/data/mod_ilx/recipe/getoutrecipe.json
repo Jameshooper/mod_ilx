@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": "mod_ilx:raheli_3",
+    "b": "mod_ilx:wandering_soul_item",
+    "c": "mod_ilx:magicalium",
+    "d": "mod_ilx:haavaitem",
+    "e": "mod_ilx:allnotebooks"
+  },
+  "result": {
+    "id": "mod_ilx:get_out",
+    "count": 1
+  }
+}

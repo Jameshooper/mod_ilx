@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 2,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Laska"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Laska"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Laska"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Laska",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Laska",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Laska",
+      "CUSTOM:RUUTUNIIngot",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Hyhyliini"
-    },
+    "recipeReturnStack": "CUSTOM:Hyhyliini",
     "name": "hyyhy",
     "namespace": "mod"
   }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 2,
     "group": "salama",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "Items.BLAZE_POWDER"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Elektrikkiyr"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.BLAZE_POWDER"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Blagaimnumingot",
+      "Items.BLAZE_POWDER",
+      "",
+      "CUSTOM:Elektrikkiyr",
+      "",
+      "Items.BLAZE_POWDER",
+      "CUSTOM:Blagaimnumingot",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Salama"
-    },
+    "recipeReturnStack": "CUSTOM:Salama",
     "name": "re_for_mod_ilx_6",
     "namespace": "mod"
   }

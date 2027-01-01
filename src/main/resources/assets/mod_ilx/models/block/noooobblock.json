@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/yak",
-    "up": "mod_ilx:blocks/yak",
-    "north": "mod_ilx:blocks/yak",
-    "east": "mod_ilx:blocks/yak",
-    "south": "mod_ilx:blocks/yak",
-    "west": "mod_ilx:blocks/yak",
-    "particle": "mod_ilx:blocks/yak"
+    "down": "mod_ilx:block/yak",
+    "up": "mod_ilx:block/yak",
+    "north": "mod_ilx:block/yak",
+    "east": "mod_ilx:block/yak",
+    "south": "mod_ilx:block/yak",
+    "west": "mod_ilx:block/yak",
+    "particle": "mod_ilx:block/yak"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -16,173 +16,182 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 297,
-          "y": 178
+          "y": 178,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_ohnooo",
           "text": "ohnooo",
-          "onClick": {
-            "name": "Badge1"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge1",
           "width": 55,
           "height": 20,
-          "name": "ohnooo",
           "x": 92,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "achiement rewards",
+          "name": "label_achiement_rewards",
+          "text": {
+            "fixedValue": "achiement rewards"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "achiement rewards",
+          "hasShadow": false,
           "x": 170,
-          "y": 41
+          "y": 41,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_ultra_gold",
           "text": "ultra_gold",
-          "onClick": {
-            "name": "Badge2"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge2",
           "width": 75,
           "height": 20,
-          "name": "ultra_gold",
           "x": 92,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_sus",
           "text": "sus",
-          "onClick": {
-            "name": "Badge3"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge3",
           "width": 40,
           "height": 20,
-          "name": "sus",
           "x": 92,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_gasgas",
           "text": "GASGAS",
-          "onClick": {
-            "name": "Badge4"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge4",
           "width": 55,
           "height": 20,
-          "name": "GASGAS",
           "x": 173,
-          "y": 52
+          "y": 52,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_lolnoob",
           "text": "lolnoob",
-          "onClick": {
-            "name": "Badge5"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge5",
           "width": 60,
           "height": 20,
-          "name": "lolnoob",
           "x": 173,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_streaker",
           "text": "streaker",
-          "onClick": {
-            "name": "Badge6"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge6",
           "width": 65,
           "height": 20,
-          "name": "streaker",
           "x": 173,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_kills_50",
           "text": "kills 50",
-          "onClick": {
-            "name": "Badge7"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge7",
           "width": 65,
           "height": 20,
-          "name": "kills 50",
           "x": 245,
-          "y": 53
+          "y": 53,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_kills_100",
           "text": "kills 100",
-          "onClick": {
-            "name": "Badge8"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge8",
           "width": 70,
           "height": 20,
-          "name": "kills 100",
           "x": 245,
-          "y": 76
+          "y": 76,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_silmaaiqaaa",
           "text": "silmaaiqaaa...",
-          "onClick": {
-            "name": "Badge9"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge9",
           "width": 95,
           "height": 20,
-          "name": "silmaaiqaaa...",
           "x": 245,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_empty",
           "text": ">",
-          "onClick": {
-            "name": "Nextqui"
-          },
+          "isUndecorated": false,
+          "onClick": "Nextqui",
           "width": 30,
           "height": 20,
-          "name": ">",
           "x": 357,
-          "y": 102
+          "y": 102,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

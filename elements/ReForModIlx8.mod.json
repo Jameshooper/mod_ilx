@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 2,
     "group": "uiii",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Sakunium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Healingblock"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Sakunium"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Sakunium",
+      "",
+      "",
+      "CUSTOM:Healingblock",
+      "",
+      "",
+      "CUSTOM:Sakunium",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Uiiiiinium"
-    },
+    "recipeReturnStack": "CUSTOM:Uiiiiinium",
     "name": "re_for_mod_ilx_8",
     "namespace": "mod"
   }

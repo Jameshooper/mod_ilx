@@ -1,15 +1,18 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "item",
   "definition": {
     "renderType": 0,
     "texture": "rgtfrh",
     "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "animations": [],
     "name": "Mandariini",
     "rarity": "COMMON",
-    "creativeTab": {
-      "value": "CUSTOM:Ilx"
-    },
+    "creativeTabs": [
+      "CUSTOM:Ilx"
+    ],
     "stackSize": 64,
     "enchantability": 0,
     "useDuration": 32,
@@ -17,28 +20,39 @@
     "damageCount": 0,
     "destroyAnyBlock": false,
     "immuneToFire": false,
+    "isPiglinCurrency": false,
+    "repairItems": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
-    "specialInfo": [
-      "ala syo!!!!!"
-    ],
-    "hasGlow": false,
+    "attackSpeed": 1.6,
+    "specialInformation": {
+      "fixedValue": [
+        "ala syo!!!!!"
+      ]
+    },
+    "openGUIOnRightClick": {
+      "fixedValue": false
+    },
     "inventorySize": 9,
     "inventoryStackSize": 64,
-    "onFinishUsingItem": {
-      "name": "MandariiniFoodEaten"
-    },
-    "hasDispenseBehavior": false,
+    "onFinishUsingItem": "MandariiniFoodEaten",
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectileDisableAmmoCheck": false,
     "isFood": true,
     "nutritionalValue": 1,
     "saturation": 0.3,
-    "eatResultItem": {
-      "value": ""
-    },
+    "eatResultItem": "",
     "isMeat": false,
     "isAlwaysEdible": false,
-    "animation": "eat"
+    "animation": "eat",
+    "isMusicDisc": false,
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": [],
+    "attributeModifiers": []
   }
 }

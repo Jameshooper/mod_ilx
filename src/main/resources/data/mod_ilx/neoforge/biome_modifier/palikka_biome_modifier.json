@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:gd",
+  "spawners": {
+    "type": "mod_ilx:palikka",
+    "weight": 15,
+    "count": 2
+  }
+}

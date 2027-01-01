@@ -1,35 +1,15 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.Item;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
 
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.item.Rarity;
-import net.minecraft.item.MusicDiscItem;
-import net.minecraft.item.ItemGroup;
-import net.minecraft.item.Item;
+import net.mcreator.modilx.ModIlxMod;
 
-import net.mcreator.modilx.ModIlxModElements;
-
-@ModIlxModElements.ModElement.Tag
-public class ShreckdiscItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:shreckdisc")
-	public static final Item block = null;
-
-	public ShreckdiscItem(ModIlxModElements instance) {
-		super(instance, 1630);
-	}
-
-	@Override
-	public void initElements() {
-		elements.items.add(() -> new MusicDiscItemCustom());
-	}
-
-	public static class MusicDiscItemCustom extends MusicDiscItem {
-		public MusicDiscItemCustom() {
-			super(0, ModIlxModElements.sounds.get(new ResourceLocation("mod_ilx:shrek_music")),
-					new Item.Properties().group(ItemGroup.MISC).maxStackSize(1).rarity(Rarity.RARE));
-			setRegistryName("shreckdisc");
-		}
+public class ShreckdiscItem extends Item {
+	public ShreckdiscItem(Item.Properties properties) {
+		super(properties.rarity(Rarity.RARE).stacksTo(1).jukeboxPlayable(ResourceKey.create(Registries.JUKEBOX_SONG, Identifier.fromNamespaceAndPath(ModIlxMod.MODID, "shreckdisc"))));
 	}
 }

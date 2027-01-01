@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.IRON_INGOT"
-            },
+            "item": "Items.IRON_INGOT",
             "weight": 20,
             "minCount": 1,
             "maxCount": 3,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Beemium"
-            },
+            "item": "CUSTOM:Beemium",
             "weight": 10,
             "minCount": 1,
             "maxCount": 2,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.COAL#0"
-            },
+            "item": "Items.COAL#0",
             "weight": 5,
             "minCount": 4,
             "maxCount": 6,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STICK"
-            },
+            "item": "Items.STICK",
             "weight": 6,
             "minCount": 4,
             "maxCount": 6,
@@ -78,9 +70,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.STONE_PICKAXE"
-            },
+            "item": "Items.STONE_PICKAXE",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -92,9 +82,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STONE_SWORD"
-            },
+            "item": "Items.STONE_SWORD",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STONE_SHOVEL"
-            },
+            "item": "Items.STONE_SHOVEL",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STONE_AXE"
-            },
+            "item": "Items.STONE_AXE",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -143,9 +127,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Poop"
-            },
+            "item": "CUSTOM:Poop",
             "weight": 15,
             "minCount": 2,
             "maxCount": 6,
@@ -157,9 +139,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Lotteryticked"
-            },
+            "item": "CUSTOM:Lotteryticked",
             "weight": 1,
             "minCount": 1,
             "maxCount": 3,
@@ -171,9 +151,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Sakkaarkka"
-            },
+            "item": "CUSTOM:Sakkaarkka",
             "weight": 2,
             "minCount": 1,
             "maxCount": 2,
@@ -185,9 +163,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.PLANKS#0"
-            },
+            "item": "Blocks.PLANKS#0",
             "weight": 10,
             "minCount": 6,
             "maxCount": 7,
@@ -199,9 +175,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.DYE#15"
-            },
+            "item": "Items.DYE#15",
             "weight": 8,
             "minCount": 1,
             "maxCount": 4,

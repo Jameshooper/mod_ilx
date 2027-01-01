@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:vaarametsa",
+    "mod_ilx:inf"
+  ],
+  "spawners": {
+    "type": "mod_ilx:creepyhamahakki",
+    "weight": 18,
+    "count": 1
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "plant",
   "definition": {
     "renderType": 2,
@@ -11,12 +11,23 @@
     "tintType": "No tint",
     "isItemTinted": false,
     "plantType": "normal",
-    "staticPlantGenerationType": "Flower",
     "suspiciousStewEffect": "SATURATION",
     "suspiciousStewDuration": 0,
+    "secondaryTreeChance": 0.1,
+    "trees": [
+      null,
+      null
+    ],
+    "flowerTrees": [
+      null,
+      null
+    ],
+    "megaTrees": [
+      null,
+      null
+    ],
     "growapableSpawnType": "Crop",
     "growapableMaxHeight": 3,
-    "doublePlantGenerationType": "Flower",
     "customBoundingBox": true,
     "disableOffset": false,
     "boundingBoxes": [
@@ -31,106 +42,71 @@
       }
     ],
     "name": "Jumppad",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilx"
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "CUSTOM:Ilx"
+    ],
     "hardness": 0.0,
     "resistance": 0.0,
     "luminance": 0,
     "unbreakable": false,
+    "isSolid": false,
+    "isWaterloggable": false,
+    "hasBlockItem": true,
+    "maxStackSize": 64,
+    "rarity": "COMMON",
+    "immuneToFire": false,
+    "soundOnStep": "SAND",
     "isCustomSoundType": false,
-    "soundOnStep": {
-      "value": "SAND"
-    },
     "useLootTableForDrops": false,
-    "customDrop": {
-      "value": "CUSTOM:Pompppuu"
-    },
+    "customDrop": "CUSTOM:Pompppuu",
     "dropAmount": 1,
+    "xpAmountMin": 0,
+    "xpAmountMax": 0,
     "forceTicking": false,
     "emissiveRendering": false,
     "hasTileEntity": false,
     "isReplaceable": false,
     "colorOnMap": "DEFAULT",
-    "creativePickItem": {
-      "value": ""
-    },
+    "creativePickItem": "",
     "offsetType": "NONE",
     "aiPathNodeType": "WALKABLE",
+    "ignitedByLava": false,
     "flammability": 0,
     "fireSpreadSpeed": 0,
     "jumpFactor": 2.1999999999999997,
     "speedFactor": 1.0,
     "canBePlacedOn": [
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lolastairs"
-      },
-      {
-        "value": "Blocks.STONE#0"
-      },
-      {
-        "value": "CUSTOM:Gdpalikka"
-      },
-      {
-        "value": "Blocks.STONE#1"
-      },
-      {
-        "value": "CUSTOM:LakalaOre"
-      },
-      {
-        "value": "CUSTOM:TitanBlock"
-      },
-      {
-        "value": "CUSTOM:KylmaPlanks"
-      },
-      {
-        "value": "CUSTOM:KylmaLog"
-      },
-      {
-        "value": "Blocks.GRASS"
-      },
-      {
-        "value": "Blocks.DIRT#1"
-      },
-      {
-        "value": "Blocks.DIRT#0"
-      },
-      {
-        "value": "Blocks.PLANKS#0"
-      },
-      {
-        "value": "CUSTOM:Commonblock"
-      },
-      {
-        "value": "CUSTOM:Laaladimsibloka"
-      },
-      {
-        "value": "Blocks.WOOL#15"
-      },
-      {
-        "value": "CUSTOM:Hyhhy"
-      }
+      "CUSTOM:Lola",
+      "CUSTOM:Lolastairs",
+      "Blocks.STONE#0",
+      "CUSTOM:Gdpalikka",
+      "Blocks.STONE#1",
+      "CUSTOM:LakalaOre",
+      "CUSTOM:TitanBlock",
+      "CUSTOM:KylmaPlanks",
+      "CUSTOM:KylmaLog",
+      "Blocks.GRASS",
+      "Blocks.DIRT#1",
+      "Blocks.DIRT#0",
+      "Blocks.PLANKS#0",
+      "CUSTOM:Commonblock",
+      "CUSTOM:Laaladimsibloka",
+      "Blocks.WOOL#15",
+      "CUSTOM:Hyhhy"
     ],
+    "isBonemealable": false,
     "frequencyOnChunks": 4,
-    "spawnWorldTypes": [
-      "Surface"
-    ],
+    "generateFeature": true,
     "restrictionBiomes": [
-      {
-        "value": "CUSTOM:Gd"
-      }
+      "CUSTOM:Gd"
     ],
+    "generationType": "Flower",
     "patchSize": 64,
     "generateAtAnyHeight": false,
-    "onTickUpdate": {
-      "name": "JumppadUpdateTick"
-    },
-    "onEntityCollides": {
-      "name": "JumppadMobplayerCollidesWithPlant"
-    }
+    "onTickUpdate": "JumppadUpdateTick",
+    "onEntityCollides": "JumppadMobplayerCollidesWithPlant"
   }
 }

@@ -1,199 +1,67 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.LightningBolt;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.vector.Vector3d;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.effect.LightningBoltEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.Entity;
-import net.minecraft.enchantment.Enchantments;
-import net.minecraft.enchantment.EnchantmentHelper;
-import net.minecraft.enchantment.Enchantment;
-
-import net.mcreator.modilx.potion.KillsPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class KillstreakLivingEntityIsHitWithToolnewProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure KillstreakLivingEntityIsHitWithToolnew!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity, ItemStack itemstack) {
+		if (entity == null || sourceentity == null)
 			return;
+		if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 2
+				&& (itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SHARPNESS)) != 0
+						|| itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SMITE)) != 0
+						|| itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.BANE_OF_ARTHROPODS)) != 0
+						|| itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK)) != 0
+						|| itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FIRE_ASPECT)) != 0)) {
+			EnchantmentHelper.updateEnchantments(itemstack, mutableEnchantments -> mutableEnchantments.removeIf(enchantment -> enchantment.is(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FIRE_ASPECT))));
+			EnchantmentHelper.updateEnchantments(itemstack, mutableEnchantments -> mutableEnchantments.removeIf(enchantment -> enchantment.is(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK))));
+			EnchantmentHelper.updateEnchantments(itemstack, mutableEnchantments -> mutableEnchantments.removeIf(enchantment -> enchantment.is(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.BANE_OF_ARTHROPODS))));
+			EnchantmentHelper.updateEnchantments(itemstack, mutableEnchantments -> mutableEnchantments.removeIf(enchantment -> enchantment.is(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SHARPNESS))));
+			EnchantmentHelper.updateEnchantments(itemstack, mutableEnchantments -> mutableEnchantments.removeIf(enchantment -> enchantment.is(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SMITE))));
 		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure KillstreakLivingEntityIsHitWithToolnew!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
+		if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) > 49
+				&& (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 75) {
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
 			}
-		}.check(sourceentity) < 2 && ((EnchantmentHelper.getEnchantmentLevel(Enchantments.SHARPNESS, itemstack) != 0)
-				|| (EnchantmentHelper.getEnchantmentLevel(Enchantments.SMITE, itemstack) != 0)
-				|| (EnchantmentHelper.getEnchantmentLevel(Enchantments.BANE_OF_ARTHROPODS, itemstack) != 0)
-				|| (EnchantmentHelper.getEnchantmentLevel(Enchantments.KNOCKBACK, itemstack) != 0)
-				|| (EnchantmentHelper.getEnchantmentLevel(Enchantments.FIRE_ASPECT, itemstack) != 0))) {
-			{
-				Map<Enchantment, Integer> _enchantments = EnchantmentHelper.getEnchantments(itemstack);
-				if (_enchantments.containsKey(Enchantments.FIRE_ASPECT)) {
-					_enchantments.remove(Enchantments.FIRE_ASPECT);
-					EnchantmentHelper.setEnchantments(_enchantments, itemstack);
-				}
-			}
-			{
-				Map<Enchantment, Integer> _enchantments = EnchantmentHelper.getEnchantments(itemstack);
-				if (_enchantments.containsKey(Enchantments.KNOCKBACK)) {
-					_enchantments.remove(Enchantments.KNOCKBACK);
-					EnchantmentHelper.setEnchantments(_enchantments, itemstack);
-				}
-			}
-			{
-				Map<Enchantment, Integer> _enchantments = EnchantmentHelper.getEnchantments(itemstack);
-				if (_enchantments.containsKey(Enchantments.BANE_OF_ARTHROPODS)) {
-					_enchantments.remove(Enchantments.BANE_OF_ARTHROPODS);
-					EnchantmentHelper.setEnchantments(_enchantments, itemstack);
-				}
-			}
-			{
-				Map<Enchantment, Integer> _enchantments = EnchantmentHelper.getEnchantments(itemstack);
-				if (_enchantments.containsKey(Enchantments.SHARPNESS)) {
-					_enchantments.remove(Enchantments.SHARPNESS);
-					EnchantmentHelper.setEnchantments(_enchantments, itemstack);
-				}
-			}
-			{
-				Map<Enchantment, Integer> _enchantments = EnchantmentHelper.getEnchantments(itemstack);
-				if (_enchantments.containsKey(Enchantments.SMITE)) {
-					_enchantments.remove(Enchantments.SMITE);
-					EnchantmentHelper.setEnchantments(_enchantments, itemstack);
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:baaaaaam")), SoundSource.NEUTRAL, 12, (float) 0.75);
+				} else {
+					_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:baaaaaam")), SoundSource.NEUTRAL, 12, (float) 0.75, false);
 				}
 			}
 		}
-		if (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
+		if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) > 99
+				&& (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 250) {
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:baaaaaam")), SoundSource.NEUTRAL, 12, (float) 0.75);
+				} else {
+					_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:baaaaaam")), SoundSource.NEUTRAL, 12, (float) 0.75, false);
 				}
-				return 0;
 			}
-		}.check(sourceentity) > 49 && new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(sourceentity) < 75) {
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:baaaaaam")),
-						SoundCategory.NEUTRAL, (float) 12, (float) 0.75);
-			} else {
-				((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:baaaaaam")),
-						SoundCategory.NEUTRAL, (float) 12, (float) 0.75, false);
-			}
-		}
-		if (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(sourceentity) > 99 && new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == KillsPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(sourceentity) < 250) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:baaaaaam")),
-						SoundCategory.NEUTRAL, (float) 12, (float) 0.75);
-			} else {
-				((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:baaaaaam")),
-						SoundCategory.NEUTRAL, (float) 12, (float) 0.75, false);
-			}
-			entity.setMotion(0, 1.5, 0);
+			entity.setDeltaMovement(new Vec3(0, 1.5, 0));
 		}
 	}
 }

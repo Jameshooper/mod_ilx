@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "electriccccop.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 0.2,
     "height": 0.2,
-    "scale": 1.2,
+    "scale": {
+      "fixedValue": 1.2
+    },
+    "fixedScale": false,
     "speedFactor": 1.0,
     "gravity": 0.0,
     "maxAge": 7,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.72,
     "canCollide": true,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "OPAQUE"
   }
 }

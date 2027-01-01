@@ -1,6 +1,7 @@
 {
   "parent": "block/template_fence_gate_wall_open",
   "textures": {
-    "texture": "mod_ilx:blocks/ddeeerooo"
+    "texture": "mod_ilx:block/ddeeerooo",
+    "particle": "mod_ilx:block/ddeeerooo"
   }
 }

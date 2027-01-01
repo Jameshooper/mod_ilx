@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:isopuubiom",
+    "mod_ilx:saulibiome",
+    "mod_ilx:somo",
+    "plains",
+    "mod_ilx:tohkola"
+  ],
+  "features": "mod_ilx:tohko",
+  "step": "vegetal_decoration"
+}

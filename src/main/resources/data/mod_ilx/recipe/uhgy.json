@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": "mod_ilx:hyhyliini",
+    "b": "minecraft:diamond"
+  },
+  "result": {
+    "id": "mod_ilx:hyhyliiniarmor_leggings",
+    "count": 1
+  }
+}

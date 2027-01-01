@@ -1,233 +1,98 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.ClipContext;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.RayTraceContext;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.DamageSource;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.AntitimieffectPotionEffect;
-import net.mcreator.modilx.item.AntitimiShieldItem;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.stream.Collectors;
-import java.util.function.Function;
-import java.util.Random;
-import java.util.Map;
-import java.util.List;
 import java.util.Comparator;
-import java.util.Collection;
 
 public class Overkill2Procedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Overkill2!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Overkill2!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Overkill2!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Overkill2!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Overkill2!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		new Object() {
-			private int ticks = 0;
-			private float waitTicks;
-			private IWorld world;
-
-			public void start(IWorld world, int waitTicks) {
-				this.waitTicks = waitTicks;
-				MinecraftForge.EVENT_BUS.register(this);
-				this.world = world;
-			}
-
-			@SubscribeEvent
-			public void tick(TickEvent.ServerTickEvent event) {
-				if (event.phase == TickEvent.Phase.END) {
-					this.ticks += 1;
-					if (this.ticks >= this.waitTicks)
-						run();
-				}
-			}
-
-			private void run() {
-				{
-					List<Entity> _entfound = world
-							.getEntitiesWithinAABB(Entity.class, new AxisAlignedBB(
-									(entity.world.rayTraceBlocks(new RayTraceContext(
-											entity.getEyePosition(1f),
-											entity.getEyePosition(1f)
-													.add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1, entity.getLook(1f).z * 1),
-											RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getX()) - (1.5 / 2d),
-									y - (1.5 / 2d),
-									(entity.world
-											.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-													entity.getEyePosition(1f).add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1,
-															entity.getLook(1f).z * 1),
-													RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity))
-											.getPos().getZ()) - (1.5 / 2d),
-									(entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-											entity.getEyePosition(1f)
-													.add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1, entity.getLook(1f).z * 1),
-											RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getX()) + (1.5 / 2d),
-									y + (1.5 / 2d),
-									(entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-											entity.getEyePosition(1f).add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1,
-													entity.getLook(1f).z * 1),
-											RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getZ())
-											+ (1.5 / 2d)),
-									null)
-							.stream().sorted(new Object() {
-								Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-									return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
+		ModIlxMod.queueServerWork(2, () -> {
+			{
+				final Vec3 _center = new Vec3(
+						(entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(1)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getX()), y,
+						(entity.level().clip(new ClipContext(entity.getEyePosition(1f), entity.getEyePosition(1f).add(entity.getViewVector(1f).scale(1)), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, entity)).getBlockPos().getZ()));
+				for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(1.5 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+					if (!(entityiterator == entity) && entity.isAlive() && entityiterator.isAlive()) {
+						if (entityiterator instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(ModIlxModMobEffects.ANTITIMIEFFECT)) {
+							if ((entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.ANTITIMI_SHIELD.get()) {
+								if (world instanceof Level _level) {
+									if (!_level.isClientSide()) {
+										_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, (float) 1.4);
+									} else {
+										_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, (float) 1.4, false);
+									}
 								}
-							}.compareDistOf(
-									(entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-											entity.getEyePosition(1f).add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1,
-													entity.getLook(1f).z * 1),
-											RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getX()),
-									y,
-									(entity.world.rayTraceBlocks(new RayTraceContext(entity.getEyePosition(1f),
-											entity.getEyePosition(1f).add(entity.getLook(1f).x * 1, entity.getLook(1f).y * 1,
-													entity.getLook(1f).z * 1),
-											RayTraceContext.BlockMode.OUTLINE, RayTraceContext.FluidMode.NONE, entity)).getPos().getZ())))
-							.collect(Collectors.toList());
-					for (Entity entityiterator : _entfound) {
-						if (!(entityiterator == entity) && entity.isAlive() && entityiterator.isAlive()) {
-							if (new Object() {
-								boolean check(Entity _entity) {
-									if (_entity instanceof LivingEntity) {
-										Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-										for (EffectInstance effect : effects) {
-											if (effect.getPotion() == AntitimieffectPotionEffect.potion)
-												return true;
-										}
-									}
-									return false;
+								if (world instanceof ServerLevel _level) {
+									(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).hurtAndBreak(1, _level, null, _stkprov -> {
+									});
 								}
-							}.check(entityiterator)) {
-								if (((entityiterator instanceof LivingEntity)
-										? ((LivingEntity) entityiterator).getHeldItemMainhand()
-										: ItemStack.EMPTY).getItem() == AntitimiShieldItem.block) {
-									if (world instanceof World && !world.isRemote()) {
-										((World) world).playSound(null, new BlockPos(x, y, z),
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("block.anvil.land")),
-												SoundCategory.NEUTRAL, (float) 1, (float) 1.4);
+							} else if ((entityiterator instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.ANTITIMI_SHIELD.get()) {
+								if (world instanceof Level _level) {
+									if (!_level.isClientSide()) {
+										_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, (float) 1.4);
 									} else {
-										((World) world).playSound(x, y, z,
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("block.anvil.land")),
-												SoundCategory.NEUTRAL, (float) 1, (float) 1.4, false);
+										_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.anvil.land")), SoundSource.NEUTRAL, 1, (float) 1.4, false);
 									}
-									{
-										ItemStack _ist = ((entityiterator instanceof LivingEntity)
-												? ((LivingEntity) entityiterator).getHeldItemMainhand()
-												: ItemStack.EMPTY);
-										if (_ist.attemptDamageItem((int) 1, new Random(), null)) {
-											_ist.shrink(1);
-											_ist.setDamage(0);
-										}
-									}
-								} else if (((entityiterator instanceof LivingEntity)
-										? ((LivingEntity) entityiterator).getHeldItemOffhand()
-										: ItemStack.EMPTY).getItem() == AntitimiShieldItem.block) {
-									if (world instanceof World && !world.isRemote()) {
-										((World) world).playSound(null, new BlockPos(x, y, z),
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("block.anvil.land")),
-												SoundCategory.NEUTRAL, (float) 1, (float) 1.4);
-									} else {
-										((World) world).playSound(x, y, z,
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("block.anvil.land")),
-												SoundCategory.NEUTRAL, (float) 1, (float) 1.4, false);
-									}
-									{
-										ItemStack _ist = ((entityiterator instanceof LivingEntity)
-												? ((LivingEntity) entityiterator).getHeldItemOffhand()
-												: ItemStack.EMPTY);
-										if (_ist.attemptDamageItem((int) 1, new Random(), null)) {
-											_ist.shrink(1);
-											_ist.setDamage(0);
-										}
-									}
-								} else {
-									if (entityiterator instanceof LivingEntity) {
-										((LivingEntity) entityiterator).attackEntityFrom(new DamageSource("overkilled").setDamageBypassesArmor(),
-												(float) 9999);
-									}
-									if (world instanceof World && !world.isRemote()) {
-										((World) world).playSound(null, new BlockPos(x, y, z),
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("mod_ilx:overkill")),
-												SoundCategory.NEUTRAL, (float) 10, (float) 1);
-									} else {
-										((World) world).playSound(x, y, z,
-												(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-														.getValue(new ResourceLocation("mod_ilx:overkill")),
-												SoundCategory.NEUTRAL, (float) 10, (float) 1, false);
-									}
-									entityiterator.setMotion((Math.random() * 10 - Math.random() * 10), (Math.random() * 20 + 10),
-											(Math.random() * 10 - Math.random() * 10));
+								}
+								if (world instanceof ServerLevel _level) {
+									(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).hurtAndBreak(1, _level, null, _stkprov -> {
+									});
 								}
 							} else {
-								if (entityiterator instanceof LivingEntity) {
-									((LivingEntity) entityiterator).attackEntityFrom(new DamageSource("overkilled").setDamageBypassesArmor(),
-											(float) 9999);
+								{
+									Entity _ent = entityiterator;
+									if (_ent.level() instanceof ServerLevel _serverLevel) {
+										_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.GENERIC)), 9999);
+									}
 								}
-								if (world instanceof World && !world.isRemote()) {
-									((World) world).playSound(null, new BlockPos(x, y, z),
-											(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-													.getValue(new ResourceLocation("mod_ilx:overkill")),
-											SoundCategory.NEUTRAL, (float) 10, (float) 1);
-								} else {
-									((World) world).playSound(x, y, z,
-											(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-													.getValue(new ResourceLocation("mod_ilx:overkill")),
-											SoundCategory.NEUTRAL, (float) 10, (float) 1, false);
+								if (world instanceof Level _level) {
+									if (!_level.isClientSide()) {
+										_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:overkill")), SoundSource.NEUTRAL, 10, 1);
+									} else {
+										_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:overkill")), SoundSource.NEUTRAL, 10, 1, false);
+									}
 								}
-								entityiterator.setMotion((Math.random() * 10 - Math.random() * 10), (Math.random() * 20 + 10),
-										(Math.random() * 10 - Math.random() * 10));
+								entityiterator.setDeltaMovement(new Vec3((Math.random() * 10 - Math.random() * 10), (Math.random() * 20 + 10), (Math.random() * 10 - Math.random() * 10)));
 							}
+						} else {
+							{
+								Entity _ent = entityiterator;
+								if (_ent.level() instanceof ServerLevel _serverLevel) {
+									_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.GENERIC)), 9999);
+								}
+							}
+							if (world instanceof Level _level) {
+								if (!_level.isClientSide()) {
+									_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:overkill")), SoundSource.NEUTRAL, 10, 1);
+								} else {
+									_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:overkill")), SoundSource.NEUTRAL, 10, 1, false);
+								}
+							}
+							entityiterator.setDeltaMovement(new Vec3((Math.random() * 10 - Math.random() * 10), (Math.random() * 20 + 10), (Math.random() * 10 - Math.random() * 10)));
 						}
 					}
 				}
-				MinecraftForge.EVENT_BUS.unregister(this);
 			}
-		}.start(world, (int) 2);
+		});
 	}
 }

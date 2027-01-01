@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "lollll",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.CAKE"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:TitanIngot"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "CUSTOM:Sakunaama"
-      },
-      {
-        "value": "CUSTOM:TitanIngot"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "",
+      "Items.CAKE",
+      "",
+      "CUSTOM:TitanIngot",
+      "CUSTOM:Unobtainium",
+      "CUSTOM:Sakunaama",
+      "CUSTOM:TitanIngot",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:MAKEITCAKE"
-    },
+    "recipeReturnStack": "CUSTOM:MAKEITCAKE",
     "name": "makeitcakerecipe",
     "namespace": "mod"
   }

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "cotton",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aaa",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:string"
+  },
+  "result": {
+    "id": "mod_ilx:cottonitem",
+    "count": 1
+  }
+}

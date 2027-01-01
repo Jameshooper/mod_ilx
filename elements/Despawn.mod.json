@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Despawn",
@@ -9,12 +9,11 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": true,
-    "isBenefitical": false,
+    "mobEffectCategory": "HARMFUL",
     "renderStatusInInventory": true,
     "renderStatusInHUD": true,
-    "onExpired": {
-      "name": "DespawnPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onExpired": "DespawnPotionExpires"
   }
 }

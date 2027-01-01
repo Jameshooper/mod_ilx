@@ -1,8 +1,9 @@
 {
   "parent": "block/stairs",
   "textures": {
-    "bottom": "mod_ilx:blocks/ddeeerooo",
-    "top": "mod_ilx:blocks/ddeeerooo",
-    "side": "mod_ilx:blocks/ddeeerooo"
+    "particle": "mod_ilx:block/ddeeerooo",
+    "bottom": "mod_ilx:block/ddeeerooo",
+    "top": "mod_ilx:block/ddeeerooo",
+    "side": "mod_ilx:block/ddeeerooo"
   }
 }

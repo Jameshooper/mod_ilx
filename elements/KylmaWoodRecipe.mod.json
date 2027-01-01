@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:KylmaLog"
-      },
-      {
-        "value": "CUSTOM:KylmaLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:KylmaLog"
-      },
-      {
-        "value": "CUSTOM:KylmaLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:KylmaLog",
+      "CUSTOM:KylmaLog",
+      "",
+      "CUSTOM:KylmaLog",
+      "CUSTOM:KylmaLog",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:KylmaWood"
-    },
+    "recipeReturnStack": "CUSTOM:KylmaWood",
     "name": "kylma_wood_recipe",
     "namespace": "mod"
   }

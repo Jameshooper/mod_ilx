@@ -1,37 +1,36 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "sddold",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Goldentool",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Sword",
-    "harvestLevel": 1,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 4.7,
     "usageCount": 24000,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
-      {
-        "value": "Blocks.GOLD_BLOCK"
-      }
+      "Blocks.GOLD_BLOCK"
     ],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "GoldentoolRightClickedInAir"
-    },
-    "onEntityHitWith": {
-      "name": "GoldentoolLivingEntityIsHitWithTool"
-    }
+    "onRightClickedInAir": "GoldentoolRightClickedInAir",
+    "onEntityHitWith": "GoldentoolLivingEntityIsHitWithTool"
   }
 }

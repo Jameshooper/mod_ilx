@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "almont",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "mod_ilx:magicalium_block",
+    "b": "minecraft:potion",
+    "c": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "mod_ilx:almont_water_drink",
+    "count": 1
+  }
+}

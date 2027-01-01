@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:cookie",
+    "b": "mod_ilx:murkkkk"
+  },
+  "result": {
+    "id": "mod_ilx:mega_nut",
+    "count": 1
+  }
+}

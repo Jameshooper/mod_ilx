@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:sugar",
+    "b": "minecraft:enchanted_book"
+  },
+  "result": {
+    "id": "mod_ilx:ultrasugar",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/poukko",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mod_ilx:poukko",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mod_ilx:poukko",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

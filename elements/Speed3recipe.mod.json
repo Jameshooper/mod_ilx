@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "cool",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Glowelektroniikka"
-      },
-      {
-        "value": "CUSTOM:Boost2"
-      },
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Nakrium",
+      "",
+      "",
+      "CUSTOM:Glowelektroniikka",
+      "CUSTOM:Boost2",
+      "CUSTOM:Nakrium",
+      "CUSTOM:Nakrium",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Boost3"
-    },
+    "recipeReturnStack": "CUSTOM:Boost3",
     "name": "speed_3recipe",
     "namespace": "mod"
   }

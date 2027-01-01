@@ -1,8 +1,9 @@
 {
   "parent": "block/outer_stairs",
   "textures": {
-    "bottom": "mod_ilx:blocks/silmas_planks",
-    "top": "mod_ilx:blocks/silmas_planks",
-    "side": "mod_ilx:blocks/silmas_planks"
+    "particle": "mod_ilx:block/silmas_planks",
+    "bottom": "mod_ilx:block/silmas_planks",
+    "top": "mod_ilx:block/silmas_planks",
+    "side": "mod_ilx:block/silmas_planks"
   }
 }

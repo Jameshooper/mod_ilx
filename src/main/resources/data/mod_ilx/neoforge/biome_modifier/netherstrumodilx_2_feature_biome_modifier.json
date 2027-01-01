@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#is_nether",
+  "features": "mod_ilx:netherstrumodilx_2_feature",
+  "step": "underground_structures"
+}

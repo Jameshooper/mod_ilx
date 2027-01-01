@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "luul",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Ujjaluul"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Petoniluul"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Vymmyyluul"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Llavvaluul"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      }
+      "CUSTOM:Glovadust",
+      "CUSTOM:Ujjaluul",
+      "CUSTOM:Glovadust",
+      "CUSTOM:Petoniluul",
+      "CUSTOM:Glovadust",
+      "CUSTOM:Vymmyyluul",
+      "CUSTOM:Glovadust",
+      "CUSTOM:Llavvaluul",
+      "CUSTOM:Glovadust"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Allaluul"
-    },
+    "recipeReturnStack": "CUSTOM:Allaluul",
     "name": "luuls",
     "namespace": "mod"
   }

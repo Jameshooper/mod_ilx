@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potion",
   "definition": {
     "potionName": "Newkill 6",
@@ -8,10 +8,9 @@
     "arrowName": "Arrow of Newkill 6",
     "effects": [
       {
-        "effect": {
-          "value": "CUSTOM:Newkill6"
-        },
+        "effect": "CUSTOM:Newkill6",
         "duration": 3600,
+        "infinite": false,
         "amplifier": 0,
         "ambient": false,
         "showParticles": true

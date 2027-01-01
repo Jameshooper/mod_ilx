@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "plains",
+    "river",
+    "taiga",
+    "swamp",
+    "mod_ilx:saulibiome",
+    "jungle",
+    "forest"
+  ],
+  "spawners": {
+    "type": "mod_ilx:heta",
+    "weight": 1,
+    "count": 1
+  }
+}

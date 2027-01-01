@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/koilli_leggings"
+    "layer0": "mod_ilx:item/koilli_leggings"
   }
 }

@@ -1,34 +1,35 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "fffffd",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Icesword",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Sword",
-    "harvestLevel": 1,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 7.0,
     "usageCount": 130,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
-      {
-        "value": "Blocks.PACKED_ICE"
-      }
+      "Blocks.PACKED_ICE"
     ],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onEntityHitWith": {
-      "name": "IceswordLivingEntityIsHitWithTool"
-    }
+    "onEntityHitWith": "IceswordLivingEntityIsHitWithTool"
   }
 }

@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:silmaaikaaaaa",
+  "spawners": {
+    "type": "mod_ilx:silmapetti",
+    "weight": 20,
+    "count": 4
+  }
+}

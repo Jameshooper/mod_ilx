@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:lavao_ore",
+    "mod_ilx:titan_ore",
+    "mod_ilx:itymore",
+    "mod_ilx:bananaore",
+    "mod_ilx:ujjahedelm",
+    "mod_ilx:lavao_block",
+    "mod_ilx:lakala_block",
+    "mod_ilx:titan_block"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:silmabiome",
+    "mod_ilx:kiemura",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:gypryt",
+    "mod_ilx:magical_woods",
+    "mod_ilx:tohkola",
+    "mod_ilx:volcano_biome",
+    "mod_ilx:fruitbiome"
+  ]
+}

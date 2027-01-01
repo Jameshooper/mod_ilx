@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:ohiobiome",
+    "mod_ilx:vymmy",
+    "forest",
+    "desert",
+    "taiga",
+    "mod_ilx:slapbattles"
+  ],
+  "spawners": {
+    "type": "mod_ilx:gerbiili",
+    "weight": 2,
+    "count": 4
+  }
+}

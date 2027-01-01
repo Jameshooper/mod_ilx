@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "overlay",
   "definition": {
     "priority": "NORMAL",
@@ -9,35 +9,39 @@
         "data": {
           "image": "lllllleeego.png",
           "use1Xscale": false,
-          "name": "lllllleeego.png",
+          "anchorPoint": "CENTER",
           "x": 198,
-          "y": 7
+          "y": 7,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:legoes>",
+          "name": "label_varintegerlegoes",
+          "text": {
+            "fixedValue": "<VAR:integer:legoes>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:legoes>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 197,
-          "y": 24
+          "y": 24,
+          "locked": false
         }
       }
     ],
     "baseTexture": "",
     "overlayTarget": "Ingame",
-    "displayCondition": {
-      "name": "Legoif"
-    },
+    "displayCondition": "Legoif",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

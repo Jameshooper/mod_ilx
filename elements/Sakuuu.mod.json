@@ -1,45 +1,28 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Saku_woodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Saku_woodPlanks",
+      "CUSTOM:Saku_woodPlanks",
+      "CUSTOM:Saku_woodPlanks",
+      "",
+      "Items.STICK",
+      "",
+      "",
+      "Items.STICK",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "Items.WOODEN_PICKAXE"
-    },
+    "recipeReturnStack": "Items.WOODEN_PICKAXE",
     "name": "sakuuu",
     "namespace": "mod"
   }

@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:slapbattles",
+  "spawners": {
+    "type": "mod_ilx:njuub",
+    "weight": 29,
+    "count": 1
+  }
+}

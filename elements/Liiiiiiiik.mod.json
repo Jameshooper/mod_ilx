@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Blocks.STAINED_GLASS#5"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Items.REDSTONE"
-      },
-      {
-        "value": "Blocks.STAINED_GLASS#4"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Blocks.STAINED_GLASS#14"
-      }
+      "Items.IRON_INGOT",
+      "Items.IRON_INGOT",
+      "Blocks.STAINED_GLASS#5",
+      "Items.IRON_INGOT",
+      "Items.REDSTONE",
+      "Blocks.STAINED_GLASS#4",
+      "Items.IRON_INGOT",
+      "Items.IRON_INGOT",
+      "Blocks.STAINED_GLASS#14"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Vihria"
-    },
+    "recipeReturnStack": "CUSTOM:Vihria",
     "name": "liiiiiiiik",
     "namespace": "mod"
   }

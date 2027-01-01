@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "mod_ilx:blocks/chuihydgtrityhrithrtih_4irgre_8tgrete_8i_7gwt_87ertgergytger_8t_7eit_87etu_8e_7ge_87gtrfgtiref_7",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:command_block"
+        }
+      ]
+    }
+  ]
+}

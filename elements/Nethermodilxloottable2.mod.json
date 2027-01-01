@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Generic",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Silver"
-            },
+            "item": "CUSTOM:Silver",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Palanutpapana"
-            },
+            "item": "CUSTOM:Palanutpapana",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STRING"
-            },
+            "item": "Items.STRING",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.LAVA_BUCKET"
-            },
+            "item": "Items.LAVA_BUCKET",
             "weight": 10,
             "minCount": 1,
             "maxCount": 1,
@@ -69,9 +61,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Cursedwcpontto"
-            },
+            "item": "CUSTOM:Cursedwcpontto",
             "weight": 7,
             "minCount": 2,
             "maxCount": 3,
@@ -83,9 +73,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.GOLD_INGOT"
-            },
+            "item": "Items.GOLD_INGOT",
             "weight": 17,
             "minCount": 2,
             "maxCount": 5,
@@ -106,9 +94,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.NETHERRACK"
-            },
+            "item": "Blocks.NETHERRACK",
             "weight": 7,
             "minCount": 4,
             "maxCount": 5,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.QUARTZ"
-            },
+            "item": "Items.QUARTZ",
             "weight": 7,
             "minCount": 6,
             "maxCount": 8,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.BLACKSTONE"
-            },
+            "item": "Blocks.BLACKSTONE",
             "weight": 5,
             "minCount": 3,
             "maxCount": 6,
@@ -157,9 +139,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.GOLDEN_SWORD"
-            },
+            "item": "Items.GOLDEN_SWORD",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -171,9 +151,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.GOLDEN_PICKAXE"
-            },
+            "item": "Items.GOLDEN_PICKAXE",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -185,9 +163,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.GOLDEN_AXE"
-            },
+            "item": "Items.GOLDEN_AXE",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -199,9 +175,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Slow"
-            },
+            "item": "CUSTOM:Slow",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,

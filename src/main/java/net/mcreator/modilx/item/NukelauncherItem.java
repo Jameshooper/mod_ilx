@@ -1,55 +1,16 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
+import net.minecraft.world.item.ItemUseAnimation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
 
-import net.minecraft.item.UseAction;
-import net.minecraft.item.Rarity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.block.BlockState;
-
-import net.mcreator.modilx.itemgroup.IlxtuulsItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
-
-@ModIlxModElements.ModElement.Tag
-public class NukelauncherItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:nukelauncher")
-	public static final Item block = null;
-
-	public NukelauncherItem(ModIlxModElements instance) {
-		super(instance, 1930);
+public class NukelauncherItem extends Item {
+	public NukelauncherItem(Item.Properties properties) {
+		super(properties.stacksTo(1));
 	}
 
 	@Override
-	public void initElements() {
-		elements.items.add(() -> new ItemCustom());
-	}
-
-	public static class ItemCustom extends Item {
-		public ItemCustom() {
-			super(new Item.Properties().group(IlxtuulsItemGroup.tab).maxStackSize(1).rarity(Rarity.COMMON));
-			setRegistryName("nukelauncher");
-		}
-
-		@Override
-		public UseAction getUseAction(ItemStack itemstack) {
-			return UseAction.EAT;
-		}
-
-		@Override
-		public int getItemEnchantability() {
-			return 0;
-		}
-
-		@Override
-		public int getUseDuration(ItemStack itemstack) {
-			return 0;
-		}
-
-		@Override
-		public float getDestroySpeed(ItemStack par1ItemStack, BlockState par2Block) {
-			return 1F;
-		}
+	public ItemUseAnimation getUseAnimation(ItemStack itemstack) {
+		return ItemUseAnimation.EAT;
 	}
 }

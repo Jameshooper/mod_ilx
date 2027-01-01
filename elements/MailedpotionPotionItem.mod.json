@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potion",
   "definition": {
     "potionName": "Mailedpotion",
@@ -8,10 +8,9 @@
     "arrowName": "Arrow of Mailedpotion",
     "effects": [
       {
-        "effect": {
-          "value": "CUSTOM:Mailedpotion"
-        },
+        "effect": "CUSTOM:Mailedpotion",
         "duration": 3600,
+        "infinite": false,
         "amplifier": 0,
         "ambient": false,
         "showParticles": true

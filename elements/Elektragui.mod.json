@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -14,38 +14,44 @@
         "type": "outputslot",
         "data": {
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 135,
-          "y": 48
+          "y": 48,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_100000",
           "text": "100000$",
-          "onClick": {
-            "name": "Elektraproko"
-          },
+          "isUndecorated": false,
+          "onClick": "Elektraproko",
           "width": 55,
           "height": 20,
-          "name": "100000$",
           "x": 174,
-          "y": 46
+          "y": 46,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<fluidlevel>",
+          "name": "label_fluidlevel",
+          "text": {
+            "fixedValue": "<fluidlevel>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<fluidlevel>",
+          "hasShadow": false,
           "x": 235,
-          "y": 42
+          "y": 42,
+          "locked": false
         }
       },
       {
@@ -53,23 +59,23 @@
         "data": {
           "image": "aaaaaaaaaaaaaaaq.png",
           "use1Xscale": false,
-          "name": "aaaaaaaaaaaaaaaq.png",
           "x": 155,
-          "y": 49
+          "y": 49,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_500",
           "text": "500$",
-          "onClick": {
-            "name": "Elektroproko2"
-          },
+          "isUndecorated": false,
+          "onClick": "Elektroproko2",
           "width": 45,
           "height": 20,
-          "name": "500$",
           "x": 175,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
@@ -77,9 +83,9 @@
         "data": {
           "image": "aafffaaaaaaaaaaaa.png",
           "use1Xscale": false,
-          "name": "aafffaaaaaaaaaaaa.png",
           "x": 156,
-          "y": 72
+          "y": 72,
+          "locked": false
         }
       },
       {
@@ -87,13 +93,18 @@
         "data": {
           "inputLimit": {
             "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
           },
           "id": 1,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #1",
           "x": 135,
-          "y": 71
+          "y": 71,
+          "locked": false
         }
       },
       {
@@ -102,26 +113,31 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 2,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #2",
           "x": 135,
-          "y": 93
+          "y": 93,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_10000",
           "text": "10000$",
-          "onClick": {
-            "name": "Elektroproko3"
-          },
+          "isUndecorated": false,
+          "onClick": "Elektroproko3",
           "width": 50,
           "height": 20,
-          "name": "10000$",
           "x": 174,
-          "y": 94
+          "y": 94,
+          "locked": false
         }
       },
       {
@@ -129,17 +145,17 @@
         "data": {
           "image": "aaaaaaaaaaaaaaaaaaaaaaaaaal.png",
           "use1Xscale": false,
-          "name": "aaaaaaaaaaaaaaaaaaaaaaaaaal.png",
           "x": 155,
-          "y": 94
+          "y": 94,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

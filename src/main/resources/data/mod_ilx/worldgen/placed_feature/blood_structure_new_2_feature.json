@@ -1,0 +1,27 @@
+{
+  "feature": "mod_ilx:blood_structure_new_2_feature",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 67
+    },
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

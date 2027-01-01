@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "overlay",
   "definition": {
     "priority": "NORMAL",
@@ -7,131 +7,181 @@
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:gem_maara>",
+          "name": "label_varintegergem_maara",
+          "text": {
+            "fixedValue": "<VAR:integer:gem_maara>"
+          },
           "color": {
             "value": -16777216,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:gem_maara>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 362,
-          "y": 195
+          "y": 195,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "gems:",
+          "name": "label_gems",
+          "text": {
+            "fixedValue": "gems:"
+          },
           "color": {
             "value": -16777216,
             "falpha": 0.0
           },
-          "name": "gems:",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 337,
-          "y": 194
+          "y": 194,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:hits>",
+          "name": "label_varintegerhits",
+          "text": {
+            "fixedValue": "<VAR:integer:hits>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:hits>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 20,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:kills>",
+          "name": "label_varintegerkills",
+          "text": {
+            "fixedValue": "<VAR:integer:kills>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:kills>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 143,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "kills:",
+          "name": "label_kills",
+          "text": {
+            "fixedValue": "kills:"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "kills:",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 114,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "hits",
+          "name": "label_hits",
+          "text": {
+            "fixedValue": "hits"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "hits",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 0,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<ENBT:number:hits>",
+          "name": "label_enbtnumberhits",
+          "text": {
+            "fixedValue": "<ENBT:number:hits>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<ENBT:number:hits>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 20,
-          "y": 15
+          "y": 15,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<ENBT:number:allkills>",
+          "name": "label_enbtnumberallkills",
+          "text": {
+            "fixedValue": "<ENBT:number:allkills>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<ENBT:number:allkills>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 143,
-          "y": 15
+          "y": 15,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "deaths:",
+          "name": "label_deaths",
+          "text": {
+            "fixedValue": "deaths:"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "deaths:",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 267,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:deaths>",
+          "name": "label_varintegerdeaths",
+          "text": {
+            "fixedValue": "<VAR:integer:deaths>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:deaths>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 304,
-          "y": 5
+          "y": 5,
+          "locked": false
         }
       },
       {
@@ -139,35 +189,39 @@
         "data": {
           "image": "gemdisplay.png",
           "use1Xscale": false,
-          "name": "gemdisplay.png",
+          "anchorPoint": "CENTER",
           "x": 297,
-          "y": 182
+          "y": 182,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:gem_maara>",
+          "name": "label_varintegergem_maara1",
+          "text": {
+            "fixedValue": "<VAR:integer:gem_maara>"
+          },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:gem_maara>",
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
           "x": 309,
-          "y": 222
+          "y": 222,
+          "locked": false
         }
       }
     ],
     "baseTexture": "",
     "overlayTarget": "Ingame",
-    "displayCondition": {
-      "name": "Slappaydisplayayr"
-    },
+    "displayCondition": "Slappaydisplayayr",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

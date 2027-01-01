@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "mod_ilx:blocks/wppoo",
-    "particle": "mod_ilx:blocks/wppoo"
+    "all": "mod_ilx:block/wppoo",
+    "particle": "mod_ilx:block/wppoo"
   }
 }

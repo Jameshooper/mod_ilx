@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "possu",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:AncientStuff"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Haavaitem"
-      },
-      {
-        "value": "CUSTOM:Clonerium"
-      },
-      {
-        "value": "Items.PORKCHOP"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:Unium"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      }
+      "",
+      "CUSTOM:AncientStuff",
+      "",
+      "CUSTOM:Haavaitem",
+      "CUSTOM:Clonerium",
+      "Items.PORKCHOP",
+      "CUSTOM:Magicalium",
+      "CUSTOM:Unium",
+      "CUSTOM:Magicalium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Animalcloneritem"
-    },
+    "recipeReturnStack": "CUSTOM:Animalcloneritem",
     "name": "clonerrecipemodilx_1",
     "namespace": "mod"
   }

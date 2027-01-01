@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:raha",
+    "mod_ilx:raha"
+  ],
+  "result": {
+    "id": "mod_ilx:raha_010",
+    "count": 1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:silmavine"
+    },
+    "title": {
+      "translate": "advancements.silmaat.title"
+    },
+    "description": {
+      "translate": "advancements.silmaat.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "silmaat_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "mod_ilx:silmabiome"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2
+  },
+  "parent": "mod_ilx:fruitsan"
+}

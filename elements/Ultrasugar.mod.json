@@ -1,15 +1,18 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "item",
   "definition": {
     "renderType": 0,
     "texture": "suuuuuuuuuugar",
     "customModelName": "Normal",
+    "customProperties": {},
+    "states": [],
+    "animations": [],
     "name": "Ultrasugar",
     "rarity": "UNCOMMON",
-    "creativeTab": {
-      "value": "CUSTOM:Ilx"
-    },
+    "creativeTabs": [
+      "CUSTOM:Ilx"
+    ],
     "stackSize": 64,
     "enchantability": 0,
     "useDuration": 10,
@@ -17,26 +20,40 @@
     "damageCount": 0,
     "destroyAnyBlock": false,
     "immuneToFire": false,
+    "isPiglinCurrency": false,
+    "repairItems": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
-    "specialInfo": [],
-    "hasGlow": true,
+    "attackSpeed": 1.6,
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "openGUIOnRightClick": {
+      "fixedValue": false
+    },
     "inventorySize": 9,
     "inventoryStackSize": 64,
-    "onFinishUsingItem": {
-      "name": "UltrasugarFoodEaten"
-    },
-    "hasDispenseBehavior": false,
+    "onFinishUsingItem": "UltrasugarFoodEaten",
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": false,
+    "projectileDisableAmmoCheck": false,
     "isFood": true,
     "nutritionalValue": 51,
     "saturation": 0.0,
-    "eatResultItem": {
-      "value": ""
-    },
+    "eatResultItem": "",
     "isMeat": false,
     "isAlwaysEdible": true,
-    "animation": "eat"
+    "animation": "eat",
+    "isMusicDisc": false,
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": [],
+    "attributeModifiers": []
   }
 }

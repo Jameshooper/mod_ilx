@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "mod_ilx:blocks/kylma_leaves",
-    "particle": "mod_ilx:blocks/kylma_leaves"
+    "all": "mod_ilx:block/kylma_leaves",
+    "particle": "mod_ilx:block/kylma_leaves"
   }
 }

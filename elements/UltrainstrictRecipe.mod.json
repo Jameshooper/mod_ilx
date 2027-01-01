@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "Blocks.DRAGON_EGG"
-      },
-      {
-        "value": "CUSTOM:Magicalium"
-      },
-      {
-        "value": "CUSTOM:AlmontWaterDrink"
-      },
-      {
-        "value": "CUSTOM:Mikkikylmykkiliinimieksu"
-      },
-      {
-        "value": "CUSTOM:AlmontWaterDrink"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Sillitikku"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Magicalium",
+      "Blocks.DRAGON_EGG",
+      "CUSTOM:Magicalium",
+      "CUSTOM:AlmontWaterDrink",
+      "CUSTOM:Mikkikylmykkiliinimieksu",
+      "CUSTOM:AlmontWaterDrink",
+      "",
+      "CUSTOM:Sillitikku",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ultrainstict"
-    },
+    "recipeReturnStack": "CUSTOM:Ultrainstict",
     "name": "ultrainstrict_recipe",
     "namespace": "mod"
   }

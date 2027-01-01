@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/lohkoino",
   "textures": {
-    "all": "mod_ilx:blocks/aaaaaaaaaaaaa123456",
-    "particle": "mod_ilx:blocks/aaaaaaaaaaaaa123456",
-    "0": "mod_ilx:blocks/aaaaaaaaaaaaa123456"
+    "all": "mod_ilx:block/aaaaaaaaaaaaa123456",
+    "particle": "mod_ilx:block/aaaaaaaaaaaaa123456",
+    "0": "mod_ilx:block/aaaaaaaaaaaaa123456"
   }
 }

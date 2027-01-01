@@ -1,6 +1,7 @@
 {
   "parent": "block/template_fence_gate",
   "textures": {
-    "texture": "mod_ilx:blocks/blood_planks"
+    "texture": "mod_ilx:block/blood_planks",
+    "particle": "mod_ilx:block/blood_planks"
   }
 }

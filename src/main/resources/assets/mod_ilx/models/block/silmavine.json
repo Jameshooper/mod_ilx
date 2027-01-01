@@ -1,7 +1,7 @@
 {
   "parent": "block/crop",
   "textures": {
-    "crop": "mod_ilx:blocks/regtyry",
-    "particle": "mod_ilx:blocks/regtyry"
+    "crop": "mod_ilx:block/regtyry",
+    "particle": "mod_ilx:block/regtyry"
   }
 }

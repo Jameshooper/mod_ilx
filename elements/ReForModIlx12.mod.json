@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "suss",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Susblock"
-      },
-      {
-        "value": "CUSTOM:Sussy"
-      },
-      {
-        "value": "CUSTOM:Susblock"
-      },
-      {
-        "value": "CUSTOM:Sussy"
-      },
-      {
-        "value": "Items.WOODEN_SWORD"
-      },
-      {
-        "value": "CUSTOM:Sussy"
-      },
-      {
-        "value": "CUSTOM:Susblock"
-      },
-      {
-        "value": "CUSTOM:Sussy"
-      },
-      {
-        "value": "CUSTOM:Susblock"
-      }
+      "CUSTOM:Susblock",
+      "CUSTOM:Sussy",
+      "CUSTOM:Susblock",
+      "CUSTOM:Sussy",
+      "Items.WOODEN_SWORD",
+      "CUSTOM:Sussy",
+      "CUSTOM:Susblock",
+      "CUSTOM:Sussy",
+      "CUSTOM:Susblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Goofysword"
-    },
+    "recipeReturnStack": "CUSTOM:Goofysword",
     "name": "re_for_mod_ilx_12",
     "namespace": "mod"
   }

@@ -1,338 +1,168 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.LightningBolt;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.vector.Vector3d;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.Items;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.item.ItemEntity;
-import net.minecraft.entity.effect.LightningBoltEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.Entity;
-import net.minecraft.block.Blocks;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
+import net.mcreator.modilx.init.ModIlxModBlocks;
 
-import net.mcreator.modilx.potion.UnoreversepotionPotionEffect;
-import net.mcreator.modilx.item.UltrapotatoItem;
-import net.mcreator.modilx.item.RainbowcrosaantItem;
-import net.mcreator.modilx.item.Raha50000Item;
-import net.mcreator.modilx.item.Raha1000000Item;
-import net.mcreator.modilx.item.PettiliettiItem;
-import net.mcreator.modilx.block.WowowowBlock;
-import net.mcreator.modilx.block.WarpspeedBlock;
-import net.mcreator.modilx.block.UnoreverseblockBlock;
-import net.mcreator.modilx.block.GrypriumbockBlock;
-import net.mcreator.modilx.block.DigitalblockBlock;
-import net.mcreator.modilx.block.BlockyblockBlock;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.function.Function;
-import java.util.Map;
 import java.util.Comparator;
-import java.util.Collection;
 
 public class LoopblockOnBlockRightClickedProcedure {
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
+			return;
+		if (((findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)) instanceof ItemEntity _itemEnt ? _itemEnt.getItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.PETTILIETTI.get()
+				&& (world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == ModIlxModBlocks.WARPSPEED.get() && entity instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION)) {
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:toom_loud")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:toom_loud")), SoundSource.NEUTRAL, 1, 1, false);
+				}
+			}
+			world.setBlock(BlockPos.containing(x, y, z), ModIlxModBlocks.UNOREVERSEBLOCK.get().defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 1, z), Blocks.AIR.defaultBlockState(), 3);
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (!(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).level().isClientSide())
+				(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).discard();
+		}
+		if ((world.getBlockState(BlockPos.containing(x, y + 3, z))).getBlock() == Blocks.SLIME_BLOCK && (world.getBlockState(BlockPos.containing(x, y + 2, z))).getBlock() == ModIlxModBlocks.WOWOWOW.get()
+				&& (world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == ModIlxModBlocks.WOWOWOW.get()) {
+			world.setBlock(BlockPos.containing(x, y, z), ModIlxModBlocks.GRYPRIUMBOCK.get().defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 1, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 2, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 3, z), Blocks.AIR.defaultBlockState(), 3);
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
+			}
+		}
+		if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.SLIME_BLOCK
+				&& ((findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)) instanceof ItemEntity _itemEnt ? _itemEnt.getItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.RAHA_50000.get()) {
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cave2_but_loud")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cave2_but_loud")), SoundSource.NEUTRAL, 1, 1, false);
+				}
+			}
+			world.setBlock(BlockPos.containing(x, y + 1, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
+			if (!(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).level().isClientSide())
+				(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).discard();
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.BLOCKYBLOCK.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.BLOCKYBLOCK.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.BLOCKYBLOCK.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.BLOCKYBLOCK.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModBlocks.BLOCKYBLOCK.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+		}
+		if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == ModIlxModBlocks.DIGITALBLOCK.get()
+				&& ((findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)) instanceof ItemEntity _itemEnt ? _itemEnt.getItem() : ItemStack.EMPTY).getItem() == Items.POTATO) {
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cave2_but_loud")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:cave2_but_loud")), SoundSource.NEUTRAL, 1, 1, false);
+				}
+			}
+			world.setBlock(BlockPos.containing(x, y + 1, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
+			if (!(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).level().isClientSide())
+				(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).discard();
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.ULTRAPOTATO.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+		}
+		if (((findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)) instanceof ItemEntity _itemEnt ? _itemEnt.getItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.RAHA_1000000.get()
+				&& (world.getBlockState(BlockPos.containing(x, y + 3, z))).getBlock() == ModIlxModBlocks.WOWOWOW.get() && (world.getBlockState(BlockPos.containing(x, y + 2, z))).getBlock() == ModIlxModBlocks.GRYPRIUMBOCK.get()
+				&& (world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == ModIlxModBlocks.UNOREVERSEBLOCK.get()) {
+			if (world instanceof ServerLevel _level) {
+				LightningBolt entityToSpawn = EntityTypes.LIGHTNING_BOLT.create(_level, EntitySpawnReason.TRIGGERED);
+				entityToSpawn.snapTo(Vec3.atBottomCenterOf(BlockPos.containing(x, y, z)));
+				entityToSpawn.setVisualOnly(true);
+				_level.addFreshEntity(entityToSpawn);
+			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:big_explosion")), SoundSource.NEUTRAL, 20, (float) 0.8);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:big_explosion")), SoundSource.NEUTRAL, 20, (float) 0.8, false);
+				}
+			}
+			world.setBlock(BlockPos.containing(x, y + 3, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 2, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 1, z), Blocks.AIR.defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
+			if (!(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).level().isClientSide())
+				(findEntityInWorldRange(world, ItemEntity.class, x, y, z, 10)).discard();
+			if (world instanceof ServerLevel _level) {
+				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(ModIlxModItems.RAINBOWCROSAANT.get()));
+				entityToSpawn.setPickUpDelay(40);
+				_level.addFreshEntity(entityToSpawn);
+			}
+		}
+	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure LoopblockOnBlockRightClicked!");
-			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure LoopblockOnBlockRightClicked!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure LoopblockOnBlockRightClicked!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure LoopblockOnBlockRightClicked!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure LoopblockOnBlockRightClicked!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		if ((new Object() {
-			public ItemStack entityToItem(Entity _ent) {
-				if (_ent instanceof ItemEntity) {
-					return ((ItemEntity) _ent).getItem();
-				}
-				return ItemStack.EMPTY;
-			}
-		}.entityToItem(((Entity) world
-				.getEntitiesWithinAABB(ItemEntity.class,
-						new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-				.stream().sorted(new Object() {
-					Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-						return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-					}
-				}.compareDistOf(x, y, z)).findFirst().orElse(null)))).getItem() == PettiliettiItem.block
-				&& (world.getBlockState(new BlockPos(x, y + 1, z))).getBlock() == WarpspeedBlock.block && new Object() {
-					boolean check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-									return true;
-							}
-						}
-						return false;
-					}
-				}.check(entity)) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:toom_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:toom_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
-			}
-			world.setBlockState(new BlockPos(x, y, z), UnoreverseblockBlock.block.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 1, z), Blocks.AIR.getDefaultState(), 3);
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-			if (!((Entity) world
-					.getEntitiesWithinAABB(ItemEntity.class,
-							new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-					.stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(x, y, z)).findFirst().orElse(null)).world.isRemote())
-				((Entity) world
-						.getEntitiesWithinAABB(ItemEntity.class,
-								new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).findFirst().orElse(null)).remove();
-		}
-		if ((world.getBlockState(new BlockPos(x, y + 3, z))).getBlock() == Blocks.SLIME_BLOCK
-				&& (world.getBlockState(new BlockPos(x, y + 2, z))).getBlock() == WowowowBlock.block
-				&& (world.getBlockState(new BlockPos(x, y + 1, z))).getBlock() == WowowowBlock.block) {
-			world.setBlockState(new BlockPos(x, y, z), GrypriumbockBlock.block.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 1, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 2, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 3, z), Blocks.AIR.getDefaultState(), 3);
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-		}
-		if ((world.getBlockState(new BlockPos(x, y + 1, z))).getBlock() == Blocks.SLIME_BLOCK && (new Object() {
-			public ItemStack entityToItem(Entity _ent) {
-				if (_ent instanceof ItemEntity) {
-					return ((ItemEntity) _ent).getItem();
-				}
-				return ItemStack.EMPTY;
-			}
-		}.entityToItem(((Entity) world
-				.getEntitiesWithinAABB(ItemEntity.class,
-						new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-				.stream().sorted(new Object() {
-					Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-						return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-					}
-				}.compareDistOf(x, y, z)).findFirst().orElse(null)))).getItem() == Raha50000Item.block) {
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cave2_but_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cave2_but_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
-			}
-			world.setBlockState(new BlockPos(x, y + 1, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y, z), Blocks.AIR.getDefaultState(), 3);
-			if (!((Entity) world
-					.getEntitiesWithinAABB(ItemEntity.class,
-							new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-					.stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(x, y, z)).findFirst().orElse(null)).world.isRemote())
-				((Entity) world
-						.getEntitiesWithinAABB(ItemEntity.class,
-								new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).findFirst().orElse(null)).remove();
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(BlockyblockBlock.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(BlockyblockBlock.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(BlockyblockBlock.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(BlockyblockBlock.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(BlockyblockBlock.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-		}
-		if ((world.getBlockState(new BlockPos(x, y + 1, z))).getBlock() == DigitalblockBlock.block && (new Object() {
-			public ItemStack entityToItem(Entity _ent) {
-				if (_ent instanceof ItemEntity) {
-					return ((ItemEntity) _ent).getItem();
-				}
-				return ItemStack.EMPTY;
-			}
-		}.entityToItem(((Entity) world
-				.getEntitiesWithinAABB(ItemEntity.class,
-						new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-				.stream().sorted(new Object() {
-					Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-						return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-					}
-				}.compareDistOf(x, y, z)).findFirst().orElse(null)))).getItem() == Items.POTATO) {
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cave2_but_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:cave2_but_loud")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
-			}
-			world.setBlockState(new BlockPos(x, y + 1, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y, z), Blocks.AIR.getDefaultState(), 3);
-			if (!((Entity) world
-					.getEntitiesWithinAABB(ItemEntity.class,
-							new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-					.stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(x, y, z)).findFirst().orElse(null)).world.isRemote())
-				((Entity) world
-						.getEntitiesWithinAABB(ItemEntity.class,
-								new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).findFirst().orElse(null)).remove();
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(UltrapotatoItem.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-		}
-		if ((new Object() {
-			public ItemStack entityToItem(Entity _ent) {
-				if (_ent instanceof ItemEntity) {
-					return ((ItemEntity) _ent).getItem();
-				}
-				return ItemStack.EMPTY;
-			}
-		}.entityToItem(((Entity) world
-				.getEntitiesWithinAABB(ItemEntity.class,
-						new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-				.stream().sorted(new Object() {
-					Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-						return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-					}
-				}.compareDistOf(x, y, z)).findFirst().orElse(null)))).getItem() == Raha1000000Item.block
-				&& (world.getBlockState(new BlockPos(x, y + 3, z))).getBlock() == WowowowBlock.block
-				&& (world.getBlockState(new BlockPos(x, y + 2, z))).getBlock() == GrypriumbockBlock.block
-				&& (world.getBlockState(new BlockPos(x, y + 1, z))).getBlock() == UnoreverseblockBlock.block) {
-			if (world instanceof ServerWorld) {
-				LightningBoltEntity _ent = EntityType.LIGHTNING_BOLT.create((World) world);
-				_ent.moveForced(Vector3d.copyCenteredHorizontally(new BlockPos(x, y, z)));
-				_ent.setEffectOnly(true);
-				((World) world).addEntity(_ent);
-			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:big_explosion")),
-						SoundCategory.NEUTRAL, (float) 20, (float) 0.8);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:big_explosion")),
-						SoundCategory.NEUTRAL, (float) 20, (float) 0.8, false);
-			}
-			world.setBlockState(new BlockPos(x, y + 3, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 2, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y + 1, z), Blocks.AIR.getDefaultState(), 3);
-			world.setBlockState(new BlockPos(x, y, z), Blocks.AIR.getDefaultState(), 3);
-			if (!((Entity) world
-					.getEntitiesWithinAABB(ItemEntity.class,
-							new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-					.stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(x, y, z)).findFirst().orElse(null)).world.isRemote())
-				((Entity) world
-						.getEntitiesWithinAABB(ItemEntity.class,
-								new AxisAlignedBB(x - (10 / 2d), y - (10 / 2d), z - (10 / 2d), x + (10 / 2d), y + (10 / 2d), z + (10 / 2d)), null)
-						.stream().sorted(new Object() {
-							Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-								return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-							}
-						}.compareDistOf(x, y, z)).findFirst().orElse(null)).remove();
-			if (world instanceof World && !world.isRemote()) {
-				ItemEntity entityToSpawn = new ItemEntity((World) world, x, y, z, new ItemStack(RainbowcrosaantItem.block));
-				entityToSpawn.setPickupDelay((int) 40);
-				world.addEntity(entityToSpawn);
-			}
-		}
+	private static Entity findEntityInWorldRange(LevelAccessor world, Class<? extends Entity> clazz, double x, double y, double z, double range) {
+		return (Entity) world.getEntitiesOfClass(clazz, AABB.ofSize(new Vec3(x, y, z), range, range, range), e -> true).stream().sorted(Comparator.comparingDouble(e -> e.distanceToSqr(x, y, z))).findFirst().orElse(null);
 	}
 }

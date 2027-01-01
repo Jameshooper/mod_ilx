@@ -1,7 +1,7 @@
 {
   "parent": "mod_ilx:custom/klekko.mod",
   "textures": {
-    "all": "mod_ilx:blocks/rgrtg",
-    "particle": "mod_ilx:blocks/rgrtg"
+    "all": "mod_ilx:block/rgrtg",
+    "particle": "mod_ilx:block/rgrtg"
   }
 }

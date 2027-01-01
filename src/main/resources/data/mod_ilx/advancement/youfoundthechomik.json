@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:chomikblock"
+    },
+    "title": {
+      "translate": "advancements.youfoundthechomik.title"
+    },
+    "description": {
+      "translate": "advancements.youfoundthechomik.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "youfoundthechomik_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:vovolo"
+}

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "knock",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:WanderingSoulItem"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      }
+      "CUSTOM:Glovadust",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Glovadust",
+      "CUSTOM:WanderingSoulItem",
+      "Items.STICK",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Glovadust",
+      "CUSTOM:WanderingSoulItem",
+      "CUSTOM:Glovadust"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Theultimatecnockbackstick"
-    },
+    "recipeReturnStack": "CUSTOM:Theultimatecnockbackstick",
     "name": "knock_back_stick_recipe",
     "namespace": "mod"
   }

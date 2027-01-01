@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "lolllllllll",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:magicalium_block"
+  ],
+  "result": {
+    "id": "mod_ilx:magicalium",
+    "count": 9
+  }
+}

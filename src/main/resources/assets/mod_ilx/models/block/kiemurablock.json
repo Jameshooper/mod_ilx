@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/kiemur",
-    "up": "mod_ilx:blocks/kiemur",
-    "north": "mod_ilx:blocks/kiemur",
-    "east": "mod_ilx:blocks/kiemur",
-    "south": "mod_ilx:blocks/kiemur",
-    "west": "mod_ilx:blocks/kiemur",
-    "particle": "mod_ilx:blocks/kiemur"
+    "down": "mod_ilx:block/kiemur",
+    "up": "mod_ilx:block/kiemur",
+    "north": "mod_ilx:block/kiemur",
+    "east": "mod_ilx:block/kiemur",
+    "south": "mod_ilx:block/kiemur",
+    "west": "mod_ilx:block/kiemur",
+    "particle": "mod_ilx:block/kiemur"
   }
 }

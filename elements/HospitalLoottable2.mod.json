@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Medication"
-            },
+            "item": "CUSTOM:Medication",
             "weight": 10,
             "minCount": 5,
             "maxCount": 6,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Antibiote"
-            },
+            "item": "CUSTOM:Antibiote",
             "weight": 4,
             "minCount": 1,
             "maxCount": 1,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Vaccine"
-            },
+            "item": "CUSTOM:Vaccine",
             "weight": 4,
             "minCount": 1,
             "maxCount": 2,
@@ -64,9 +58,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.SPLASH_POTION"
-            },
+            "item": "Items.SPLASH_POTION",
             "weight": 4,
             "minCount": 1,
             "maxCount": 1,
@@ -78,9 +70,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.GOLDEN_APPLE#0"
-            },
+            "item": "Items.GOLDEN_APPLE#0",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -92,9 +82,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Raha100"
-            },
+            "item": "CUSTOM:Raha100",
             "weight": 7,
             "minCount": 3,
             "maxCount": 4,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.ENCHANTED_BOOK"
-            },
+            "item": "Items.ENCHANTED_BOOK",
             "weight": 5,
             "minCount": 1,
             "maxCount": 3,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Laska"
-            },
+            "item": "CUSTOM:Laska",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Dominance"
-            },
+            "item": "CUSTOM:Dominance",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -157,9 +139,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Glovadust"
-            },
+            "item": "CUSTOM:Glovadust",
             "weight": 10,
             "minCount": 2,
             "maxCount": 3,
@@ -171,9 +151,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.STRING"
-            },
+            "item": "Items.STRING",
             "weight": 10,
             "minCount": 2,
             "maxCount": 4,
@@ -185,9 +163,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Elektroniikka"
-            },
+            "item": "CUSTOM:Elektroniikka",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -199,9 +175,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Healingblock"
-            },
+            "item": "CUSTOM:Healingblock",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -213,9 +187,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Items.SPIDER_EYE"
-            },
+            "item": "Items.SPIDER_EYE",
             "weight": 10,
             "minCount": 4,
             "maxCount": 5,
@@ -227,9 +199,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Speedydrink"
-            },
+            "item": "CUSTOM:Speedydrink",
             "weight": 4,
             "minCount": 1,
             "maxCount": 2,
@@ -241,9 +211,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Upordown"
-            },
+            "item": "CUSTOM:Upordown",
             "weight": 4,
             "minCount": 1,
             "maxCount": 1,
@@ -255,9 +223,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Loopblock"
-            },
+            "item": "CUSTOM:Loopblock",
             "weight": 3,
             "minCount": 1,
             "maxCount": 1,
@@ -269,9 +235,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Reversium"
-            },
+            "item": "CUSTOM:Reversium",
             "weight": 2,
             "minCount": 1,
             "maxCount": 1,

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    "bc ",
+    "dba"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "mod_ilx:hyhhy",
+    "c": "minecraft:redstone",
+    "d": "mod_ilx:laala"
+  },
+  "result": {
+    "id": "mod_ilx:kylmy",
+    "count": 1
+  }
+}

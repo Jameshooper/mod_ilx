@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "greenballoonop",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "b"
+  ],
+  "key": {
+    "a": "mod_ilx:nerdblock",
+    "b": "minecraft:string"
+  },
+  "result": {
+    "id": "mod_ilx:dasgreen_balloon",
+    "count": 1
+  }
+}

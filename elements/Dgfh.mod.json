@@ -1,19 +1,18 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Smelting",
-    "xpReward": 1.0,
-    "cookingTime": 500,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 500,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "smeltingInputStack": {
-      "value": "CUSTOM:Blagaimnum"
-    },
-    "smeltingReturnStack": {
-      "value": "CUSTOM:Blagaimnumingot"
-    },
+    "smeltingInputStack": "CUSTOM:Blagaimnum",
+    "smeltingReturnStack": "CUSTOM:Blagaimnumingot",
     "name": "dgfh",
     "namespace": "mod"
   }

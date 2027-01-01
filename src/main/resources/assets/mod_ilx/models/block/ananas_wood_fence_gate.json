@@ -1,6 +1,7 @@
 {
   "parent": "block/template_fence_gate",
   "textures": {
-    "texture": "mod_ilx:blocks/ananas_wood_planks"
+    "texture": "mod_ilx:block/ananas_wood_planks",
+    "particle": "mod_ilx:block/ananas_wood_planks"
   }
 }

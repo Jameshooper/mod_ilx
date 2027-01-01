@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "mod_ilx:healingblock",
+    "b": "mod_ilx:rainbowfrogblock",
+    "c": "mod_ilx:illusionblock",
+    "d": "mod_ilx:loopblock",
+    "e": "mod_ilx:grypriumbock",
+    "f": "mod_ilx:digitalblock"
+  },
+  "result": {
+    "id": "mod_ilx:satisfyingnium",
+    "count": 1
+  }
+}

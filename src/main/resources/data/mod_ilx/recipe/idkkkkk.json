@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "stickk",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:elektrikkiyr",
+    "mod_ilx:sillitikku"
+  ],
+  "result": {
+    "id": "mod_ilx:grabstick",
+    "count": 1
+  }
+}

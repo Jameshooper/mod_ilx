@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "mod_ilx:lanayper"
+  },
+  "result": {
+    "id": "mod_ilx:sytyr_leggings",
+    "count": 1
+  }
+}

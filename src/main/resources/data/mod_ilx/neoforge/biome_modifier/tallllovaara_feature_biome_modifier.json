@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:vaarametsa",
+  "features": "mod_ilx:tallllovaara_feature",
+  "step": "surface_structures"
+}

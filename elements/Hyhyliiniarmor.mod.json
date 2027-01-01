@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "armor",
   "definition": {
     "enableHelmet": true,
@@ -10,18 +10,26 @@
     "textureLeggings": "koilli_leggings",
     "enableBoots": true,
     "textureBoots": "koilli_boots",
-    "creativeTab": {
-      "value": "COMBAT"
-    },
+    "creativeTabs": [
+      "COMBAT"
+    ],
     "armorTextureFile": "koilli",
     "helmetName": "Hyhyliiniarmor Helmet",
     "bodyName": "Hyhyliiniarmor Body",
     "leggingsName": "Hyhyliiniarmor Leggings",
     "bootsName": "Hyhyliiniarmor Boots",
-    "helmetSpecialInfo": [],
-    "bodySpecialInfo": [],
-    "leggingsSpecialInfo": [],
-    "bootsSpecialInfo": [],
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
     "helmetModelName": "Default",
     "helmetModelPart": "Helmet",
     "helmetModelTexture": "From armor",
@@ -38,6 +46,18 @@
     "bootsModelPartL": "Boots L",
     "bootsModelPartR": "Boots R",
     "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetTranslucency": false,
+    "bodyTranslucency": false,
+    "leggingsTranslucency": false,
+    "bootsTranslucency": false,
     "helmetImmuneToFire": false,
     "bodyImmuneToFire": false,
     "leggingsImmuneToFire": false,
@@ -50,13 +70,11 @@
     "enchantability": 17,
     "toughness": 3.5,
     "knockbackResistance": 0.1,
-    "equipSound": {
-      "value": "item.armor.equip_diamond"
-    },
+    "equipSound": "item.armor.equip_diamond",
     "repairItems": [
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      }
-    ]
+      "CUSTOM:RUUTUNIIngot"
+    ],
+    "rarity": "COMMON",
+    "attributeModifiers": []
   }
 }

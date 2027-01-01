@@ -1,7 +1,7 @@
 {
   "parent": "block/fence_side",
   "textures": {
-    "texture": "mod_ilx:blocks/saku_wood_planks",
-    "particle": "mod_ilx:blocks/saku_wood_planks"
+    "texture": "mod_ilx:block/saku_wood_planks",
+    "particle": "mod_ilx:block/saku_wood_planks"
   }
 }

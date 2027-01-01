@@ -1,31 +1,38 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.projectile.ArrowEntity;
-import net.minecraft.entity.projectile.AbstractArrowEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.projectile.arrow.Arrow;
+import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.Entity;
 
 public class MoninaariRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure MoninaariRightClickedInAir!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof LivingEntity) {
-			LivingEntity _ent = (LivingEntity) entity;
-			if (!_ent.world.isRemote()) {
-				AbstractArrowEntity entityToSpawn = new ArrowEntity(_ent.world, _ent);
-				entityToSpawn.shoot(_ent.getLookVec().x, _ent.getLookVec().y, _ent.getLookVec().z, 2, 0);
-				entityToSpawn.setDamage(5);
-				_ent.world.addEntity(entityToSpawn);
+		{
+			Entity _shootFrom = entity;
+			Level projectileLevel = _shootFrom.level();
+			if (!projectileLevel.isClientSide()) {
+				Projectile _entityToSpawn = initArrowProjectile(new Arrow(EntityTypes.ARROW, projectileLevel), entity, 5, false, false, false, AbstractArrow.Pickup.DISALLOWED);
+				_entityToSpawn.setPos(_shootFrom.getX(), _shootFrom.getEyeY() - 0.1, _shootFrom.getZ());
+				_entityToSpawn.shoot(_shootFrom.getLookAngle().x, _shootFrom.getLookAngle().y, _shootFrom.getLookAngle().z, 2, 0);
+				projectileLevel.addFreshEntity(_entityToSpawn);
 			}
 		}
+	}
+
+	private static AbstractArrow initArrowProjectile(AbstractArrow entityToSpawn, Entity shooter, float damage, boolean silent, boolean fire, boolean particles, AbstractArrow.Pickup pickup) {
+		entityToSpawn.setOwner(shooter);
+		entityToSpawn.setBaseDamage(damage);
+		if (silent)
+			entityToSpawn.setSilent(true);
+		if (fire)
+			entityToSpawn.igniteForSeconds(100);
+		if (particles)
+			entityToSpawn.setCritArrow(true);
+		entityToSpawn.pickup = pickup;
+		return entityToSpawn;
 	}
 }

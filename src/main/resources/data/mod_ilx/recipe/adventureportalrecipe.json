@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ok",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "ccc",
+    "ada"
+  ],
+  "key": {
+    "a": "mod_ilx:lakala",
+    "b": "mod_ilx:laska",
+    "c": "mod_ilx:nonmagicalium",
+    "d": "mod_ilx:titan_ingot"
+  },
+  "result": {
+    "id": "mod_ilx:adventureportal",
+    "count": 4
+  }
+}

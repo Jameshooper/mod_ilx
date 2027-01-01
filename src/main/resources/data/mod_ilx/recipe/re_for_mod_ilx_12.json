@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "suss",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:susblock",
+    "b": "mod_ilx:sussy",
+    "c": "minecraft:wooden_sword"
+  },
+  "result": {
+    "id": "mod_ilx:goofysword",
+    "count": 1
+  }
+}

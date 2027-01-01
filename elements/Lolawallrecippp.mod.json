@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 6,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      },
-      {
-        "value": "CUSTOM:Lola"
-      }
+      "",
+      "",
+      "",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola",
+      "CUSTOM:Lola"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Lolawall"
-    },
+    "recipeReturnStack": "CUSTOM:Lolawall",
     "name": "lolawallrecippp",
     "namespace": "mod"
   }

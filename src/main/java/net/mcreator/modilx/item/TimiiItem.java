@@ -1,87 +1,29 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.minecraft.world.item.equipment.EquipmentAssets;
+import net.minecraft.world.item.equipment.ArmorType;
+import net.minecraft.world.item.equipment.ArmorMaterial;
+import net.minecraft.world.item.Item;
+import net.minecraft.tags.TagKey;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.registries.BuiltInRegistries;
 
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.item.IArmorMaterial;
-import net.minecraft.item.ArmorItem;
-import net.minecraft.inventory.EquipmentSlotType;
-import net.minecraft.entity.Entity;
+import java.util.Map;
 
-import net.mcreator.modilx.ModIlxModElements;
+public abstract class TimiiItem extends Item {
+	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(25, Map.of(ArmorType.BOOTS, 2, ArmorType.LEGGINGS, 5, ArmorType.CHESTPLATE, 6, ArmorType.HELMET, 2, ArmorType.BODY, 6), 9,
+			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 0f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:timii_repair_items")), ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("mod_ilx:timii")));
 
-@ModIlxModElements.ModElement.Tag
-public class TimiiItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:timii_helmet")
-	public static final Item helmet = null;
-	@ObjectHolder("mod_ilx:timii_chestplate")
-	public static final Item body = null;
-	@ObjectHolder("mod_ilx:timii_leggings")
-	public static final Item legs = null;
-	@ObjectHolder("mod_ilx:timii_boots")
-	public static final Item boots = null;
-
-	public TimiiItem(ModIlxModElements instance) {
-		super(instance, 583);
+	private TimiiItem(Item.Properties properties) {
+		super(properties);
 	}
 
-	@Override
-	public void initElements() {
-		IArmorMaterial armormaterial = new IArmorMaterial() {
-			@Override
-			public int getDurability(EquipmentSlotType slot) {
-				return new int[]{13, 15, 16, 11}[slot.getIndex()] * 25;
-			}
-
-			@Override
-			public int getDamageReductionAmount(EquipmentSlotType slot) {
-				return new int[]{2, 5, 6, 2}[slot.getIndex()];
-			}
-
-			@Override
-			public int getEnchantability() {
-				return 9;
-			}
-
-			@Override
-			public net.minecraft.util.SoundEvent getSoundEvent() {
-				return (net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation(""));
-			}
-
-			@Override
-			public Ingredient getRepairMaterial() {
-				return Ingredient.EMPTY;
-			}
-
-			@OnlyIn(Dist.CLIENT)
-			@Override
-			public String getName() {
-				return "timii";
-			}
-
-			@Override
-			public float getToughness() {
-				return 0f;
-			}
-
-			@Override
-			public float getKnockbackResistance() {
-				return 0f;
-			}
-		};
-		elements.items.add(() -> new ArmorItem(armormaterial, EquipmentSlotType.HEAD, new Item.Properties().group(null)) {
-			@Override
-			public String getArmorTexture(ItemStack stack, Entity entity, EquipmentSlotType slot, String type) {
-				return "mod_ilx:textures/models/armor/timiiii_layer_" + (slot == EquipmentSlotType.LEGS ? "2" : "1") + ".png";
-			}
-		}.setRegistryName("timii_helmet"));
+	public static class Helmet extends TimiiItem {
+		public Helmet(Item.Properties properties) {
+			super(properties.humanoidArmor(ARMOR_MATERIAL, ArmorType.HELMET));
+		}
 	}
-
 }

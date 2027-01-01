@@ -1,78 +1,29 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-
-import net.minecraft.world.World;
-import net.minecraft.util.Hand;
-import net.minecraft.util.ActionResult;
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.SwordItem;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.item.IItemTier;
-import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.tags.TagKey;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
 
 import net.mcreator.modilx.procedures.RulertoolRightClickedInAirProcedure;
-import net.mcreator.modilx.itemgroup.IlxtuulsItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
 
-import java.util.stream.Stream;
-import java.util.Map;
-import java.util.HashMap;
-import java.util.AbstractMap;
+public class RulertoolItem extends Item {
+	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_STONE_TOOL, 1000, 4f, 0, 2, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:rulertool_repair_items")));
 
-@ModIlxModElements.ModElement.Tag
-public class RulertoolItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:rulertool")
-	public static final Item block = null;
-
-	public RulertoolItem(ModIlxModElements instance) {
-		super(instance, 1892);
+	public RulertoolItem(Item.Properties properties) {
+		super(properties.sword(TOOL_MATERIAL, 9f, -3f));
 	}
 
 	@Override
-	public void initElements() {
-		elements.items.add(() -> new SwordItem(new IItemTier() {
-			public int getMaxUses() {
-				return 1000;
-			}
-
-			public float getEfficiency() {
-				return 4f;
-			}
-
-			public float getAttackDamage() {
-				return 8f;
-			}
-
-			public int getHarvestLevel() {
-				return 1;
-			}
-
-			public int getEnchantability() {
-				return 2;
-			}
-
-			public Ingredient getRepairMaterial() {
-				return Ingredient.EMPTY;
-			}
-		}, 3, -3f, new Item.Properties().group(IlxtuulsItemGroup.tab)) {
-			@Override
-			public ActionResult<ItemStack> onItemRightClick(World world, PlayerEntity entity, Hand hand) {
-				ActionResult<ItemStack> retval = super.onItemRightClick(world, entity, hand);
-				ItemStack itemstack = retval.getResult();
-				double x = entity.getPosX();
-				double y = entity.getPosY();
-				double z = entity.getPosZ();
-
-				RulertoolRightClickedInAirProcedure.executeProcedure(Stream
-						.of(new AbstractMap.SimpleEntry<>("world", world), new AbstractMap.SimpleEntry<>("x", x),
-								new AbstractMap.SimpleEntry<>("y", y), new AbstractMap.SimpleEntry<>("z", z),
-								new AbstractMap.SimpleEntry<>("entity", entity), new AbstractMap.SimpleEntry<>("itemstack", itemstack))
-						.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-				return retval;
-			}
-		}.setRegistryName("rulertool"));
+	public InteractionResult use(Level world, Player entity, InteractionHand hand) {
+		InteractionResult ar = super.use(world, entity, hand);
+		RulertoolRightClickedInAirProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ(), entity, entity.getItemInHand(hand));
+		return ar;
 	}
 }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 4,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      },
-      {
-        "value": "CUSTOM:Ananas_woodPlanks"
-      }
+      "CUSTOM:Ananas_woodPlanks",
+      "",
+      "",
+      "CUSTOM:Ananas_woodPlanks",
+      "CUSTOM:Ananas_woodPlanks",
+      "",
+      "CUSTOM:Ananas_woodPlanks",
+      "CUSTOM:Ananas_woodPlanks",
+      "CUSTOM:Ananas_woodPlanks"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Ananas_woodStairs"
-    },
+    "recipeReturnStack": "CUSTOM:Ananas_woodStairs",
     "name": "ananas_wood_stairs_recipe",
     "namespace": "mod"
   }

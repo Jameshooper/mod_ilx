@@ -1,23 +1,18 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.core.component.DataComponents;
 
 public class MinibankItemInInventoryTickProcedure {
-
-	public static boolean executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure MinibankItemInInventoryTick!");
-			return false;
-		}
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
+	public static boolean execute(ItemStack itemstack) {
 		if (Math.random() < 0.01) {
-			itemstack.getOrCreateTag().putBoolean("lolcool", (true));
+			{
+				final String _tagName = "lolcool";
+				final boolean _tagValue = true;
+				CustomData.update(DataComponents.CUSTOM_DATA, itemstack, tag -> tag.putBoolean(_tagName, _tagValue));
+			}
 		}
-		return itemstack.getOrCreateTag().getBoolean("lolcool");
+		return itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBooleanOr("lolcool", false);
 	}
 }

@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:gd",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:kaupunki",
+    "plains",
+    "forest"
+  ],
+  "spawners": {
+    "type": "mod_ilx:timi",
+    "weight": 1,
+    "count": 1
+  }
+}

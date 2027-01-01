@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Cooldown",
@@ -9,15 +9,12 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": false,
+    "mobEffectCategory": "NEUTRAL",
     "renderStatusInInventory": false,
     "renderStatusInHUD": false,
-    "onStarted": {
-      "name": "CooldownPotionStartedapplied"
-    },
-    "onExpired": {
-      "name": "CooldownPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "CooldownPotionStartedapplied",
+    "onExpired": "CooldownPotionExpires"
   }
 }

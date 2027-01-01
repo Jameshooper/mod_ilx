@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "mod_ilx:raha_10"
+  },
+  "result": {
+    "id": "mod_ilx:raha_5",
+    "count": 2
+  }
+}

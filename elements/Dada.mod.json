@@ -1,46 +1,58 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Silmabiome"
-      },
-      {
-        "value": "CUSTOM:Fruitbiome"
-      },
-      {
-        "value": "CUSTOM:Koripallobiome"
-      }
+      "CUSTOM:Silmabiome",
+      "CUSTOM:Fruitbiome",
+      "CUSTOM:Koripallobiome"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "End like gen",
-    "mainFillerBlock": {
-      "value": "Blocks.STONE#0"
-    },
-    "fluidBlock": {
-      "value": "Blocks.FLOWING_WATER"
-    },
+    "mainFillerBlock": "Blocks.STONE#0",
+    "fluidBlock": "Blocks.FLOWING_WATER",
+    "seaLevel": 0,
+    "generateOreVeins": false,
+    "generateAquifers": false,
+    "horizontalNoiseSize": 2,
+    "verticalNoiseSize": 1,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": true,
+    "cloudHeight": 192,
+    "skyType": "NORMAL",
+    "sunHeightAffectsFog": true,
     "canRespawnHere": true,
     "hasFog": false,
-    "isDark": true,
+    "ambientLight": 0.0,
     "doesWaterVaporize": false,
-    "sleepResult": "ALLOW",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": true,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": true,
-    "portalFrame": {
-      "value": "CUSTOM:Raheli2"
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kelta"
-    },
+    "piglinSafe": false,
+    "hasRaids": true,
+    "minMonsterSpawnLightLimit": 0,
+    "maxMonsterSpawnLightLimit": 7,
+    "monsterSpawnBlockLightLimit": 0,
+    "portalFrame": "CUSTOM:Raheli2",
+    "portalParticles": "CUSTOM:Kelta",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Dada Portal Igniter",
-    "igniterTab": {
-      "value": "TOOLS"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "texture": "hhhhiiiiiiiiiiiiiiihi",
     "portalTexture": "rtreyy",
     "enablePortal": true

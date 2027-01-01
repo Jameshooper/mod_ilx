@@ -1,0 +1,13 @@
+{
+  "type": "mod_ilx:structure_feature",
+  "structure": "mod_ilx:kiemura3",
+  "ignored_blocks": [
+    "minecraft:structure_block",
+    "minecraft:air"
+  ],
+  "offset": [
+    0,
+    -1,
+    0
+  ]
+}

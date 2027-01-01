@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "achievement",
   "definition": {
     "achievementName": "Fruits!",
     "achievementDescription": "enter fruts biome",
-    "achievementIcon": {
-      "value": "CUSTOM:Ananas"
-    },
+    "achievementIcon": "CUSTOM:Ananas",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -16,12 +14,9 @@
     "rewardRecipes": [
       "Jokurecipe"
     ],
-    "rewardFunction": "No function",
     "rewardXP": 2,
     "achievementType": "task",
-    "parent": {
-      "value": "No parent: root"
-    },
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"biome_entered\" x=\"50\" y=\"56\"><field name=\"biome\">CUSTOM:Fruitbiome</field><next><block type=\"advancement_trigger\" deletable=\"false\"></block></next></block></xml>"
+    "parent": "No parent: root",
+    "triggerxml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"advancement_trigger\" x=\"40\" y=\"80\"><next><block type=\"biome_entered\" x=\"50\" y=\"56\"><field name=\"biome\">CUSTOM:Fruitbiome</field></block></next></block></xml>"
   }
 }

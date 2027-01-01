@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:upordown"
+    },
+    "title": {
+      "translate": "advancements.veryup.title"
+    },
+    "description": {
+      "translate": "advancements.veryup.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "veryup_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

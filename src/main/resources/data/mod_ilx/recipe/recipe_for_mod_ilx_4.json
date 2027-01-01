@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "slaaap",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": "mod_ilx:wandering_soul_item",
+    "b": "#minecraft:wool",
+    "c": "mod_ilx:cottonitem",
+    "d": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:glove",
+    "count": 1
+  }
+}

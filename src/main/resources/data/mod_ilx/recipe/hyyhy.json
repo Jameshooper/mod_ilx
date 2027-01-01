@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "aba",
+    "ba "
+  ],
+  "key": {
+    "a": "mod_ilx:ruutuni_ingot",
+    "b": "mod_ilx:laska"
+  },
+  "result": {
+    "id": "mod_ilx:hyhyliini",
+    "count": 2
+  }
+}

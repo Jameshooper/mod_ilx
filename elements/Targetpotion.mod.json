@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Targetpotion",
@@ -9,15 +9,12 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": true,
-    "isBenefitical": false,
+    "mobEffectCategory": "HARMFUL",
     "renderStatusInInventory": true,
     "renderStatusInHUD": true,
-    "onActiveTick": {
-      "name": "TargetpotionOnPotionActiveTick"
-    },
-    "onExpired": {
-      "name": "TargetpotionPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": "TargetpotionOnPotionActiveTick",
+    "onExpired": "TargetpotionPotionExpires"
   }
 }

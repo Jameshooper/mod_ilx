@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:hyhyliini",
+    "b": "minecraft:diamond"
+  },
+  "result": {
+    "id": "mod_ilx:hyhyliiniarmor_chestplate",
+    "count": 1
+  }
+}

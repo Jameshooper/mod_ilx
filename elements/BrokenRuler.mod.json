@@ -1,32 +1,33 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "rulertexture",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Broken ruler",
-    "specialInfo": [
-      "baldi broke it"
-    ],
-    "creativeTab": {
-      "value": "No creative tab entry"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": [
+        "baldi broke it"
+      ]
     },
-    "toolType": "Sword",
-    "harvestLevel": 1,
+    "creativeTabs": [],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 10.0,
     "usageCount": 3,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "RulertoolRightClickedInAir"
-    }
+    "onRightClickedInAir": "RulertoolRightClickedInAir"
   }
 }

@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "keybind",
   "definition": {
     "triggerKey": "C",
     "keyBindingName": "Ratsku",
     "keyBindingCategoryKey": "misc",
-    "onKeyPressed": {
-      "name": "RatskuOnKeyPressed"
-    }
+    "onKeyPressed": "RatskuOnKeyPressed"
   }
 }

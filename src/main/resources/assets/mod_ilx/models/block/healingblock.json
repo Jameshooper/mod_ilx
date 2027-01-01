@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/satysfying",
-    "up": "mod_ilx:blocks/satysfying",
-    "north": "mod_ilx:blocks/satysfying",
-    "east": "mod_ilx:blocks/satysfying",
-    "south": "mod_ilx:blocks/satysfying",
-    "west": "mod_ilx:blocks/satysfying",
-    "particle": "mod_ilx:blocks/satysfying"
+    "down": "mod_ilx:block/satysfying",
+    "up": "mod_ilx:block/satysfying",
+    "north": "mod_ilx:block/satysfying",
+    "east": "mod_ilx:block/satysfying",
+    "south": "mod_ilx:block/satysfying",
+    "west": "mod_ilx:block/satysfying",
+    "particle": "mod_ilx:block/satysfying"
   }
 }

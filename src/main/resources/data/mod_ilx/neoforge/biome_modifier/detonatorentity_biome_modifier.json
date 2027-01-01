@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:slapbattles",
+  "spawners": {
+    "type": "mod_ilx:detonatorentity",
+    "weight": 1,
+    "count": 1
+  }
+}

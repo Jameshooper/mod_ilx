@@ -1,114 +1,32 @@
-
 package net.mcreator.modilx.world.dimension;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
-import net.minecraftforge.fml.common.ObfuscationReflectionHelper;
-import net.minecraftforge.fml.DeferredWorkQueue;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.player.PlayerEvent;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
 
-import net.minecraft.world.gen.carver.WorldCarver;
-import net.minecraft.world.World;
-import net.minecraft.util.registry.Registry;
-import net.minecraft.util.math.vector.Vector3d;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.RegistryKey;
-import net.minecraft.entity.Entity;
-import net.minecraft.client.world.DimensionRenderInfo;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.Block;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
 
 import net.mcreator.modilx.procedures.EludemazePlayerLeavesDimensionProcedure;
 import net.mcreator.modilx.procedures.EludemazePlayerEntersDimensionProcedure;
-import net.mcreator.modilx.ModIlxModElements;
 
-import java.util.stream.Stream;
-import java.util.Set;
-import java.util.Map;
-import java.util.HashSet;
-import java.util.HashMap;
-import java.util.AbstractMap;
-
-import it.unimi.dsi.fastutil.objects.Object2ObjectMap;
-
-import com.google.common.collect.ImmutableSet;
-
-@ModIlxModElements.ModElement.Tag
-public class EludemazeDimension extends ModIlxModElements.ModElement {
-	public EludemazeDimension(ModIlxModElements instance) {
-		super(instance, 1517);
-		MinecraftForge.EVENT_BUS.register(this);
-	}
-
-	@Override
-	public void init(FMLCommonSetupEvent event) {
-		Set<Block> replaceableBlocks = new HashSet<>();
-		replaceableBlocks.add(Blocks.AIR);
-		replaceableBlocks.add(ForgeRegistries.BIOMES.getValue(new ResourceLocation("mod_ilx:eludemazebiome")).getGenerationSettings()
-				.getSurfaceBuilder().get().getConfig().getTop().getBlock());
-		replaceableBlocks.add(ForgeRegistries.BIOMES.getValue(new ResourceLocation("mod_ilx:eludemazebiome")).getGenerationSettings()
-				.getSurfaceBuilder().get().getConfig().getUnder().getBlock());
-		DeferredWorkQueue.runLater(() -> {
-			try {
-				ObfuscationReflectionHelper.setPrivateValue(WorldCarver.class, WorldCarver.CAVE, new ImmutableSet.Builder<Block>()
-						.addAll((Set<Block>) ObfuscationReflectionHelper.getPrivateValue(WorldCarver.class, WorldCarver.CAVE, "field_222718_j"))
-						.addAll(replaceableBlocks).build(), "field_222718_j");
-				ObfuscationReflectionHelper.setPrivateValue(WorldCarver.class, WorldCarver.CANYON, new ImmutableSet.Builder<Block>()
-						.addAll((Set<Block>) ObfuscationReflectionHelper.getPrivateValue(WorldCarver.class, WorldCarver.CANYON, "field_222718_j"))
-						.addAll(replaceableBlocks).build(), "field_222718_j");
-			} catch (Exception e) {
-				e.printStackTrace();
-			}
-		});
-	}
-
-	@Override
-	@OnlyIn(Dist.CLIENT)
-	public void clientLoad(FMLClientSetupEvent event) {
-		DimensionRenderInfo customEffect = new DimensionRenderInfo(Float.NaN, true, DimensionRenderInfo.FogType.NONE, false, false) {
-			@Override
-			public Vector3d func_230494_a_(Vector3d color, float sunHeight) {
-				return new Vector3d(0, 0, 0);
-			}
-
-			@Override
-			public boolean func_230493_a_(int x, int y) {
-				return true;
-			}
-		};
-		DeferredWorkQueue.runLater(() -> {
-			try {
-				Object2ObjectMap<ResourceLocation, DimensionRenderInfo> effectsRegistry = (Object2ObjectMap<ResourceLocation, DimensionRenderInfo>) ObfuscationReflectionHelper
-						.getPrivateValue(DimensionRenderInfo.class, null, "field_239208_a_");
-				effectsRegistry.put(new ResourceLocation("mod_ilx:eludemaze"), customEffect);
-			} catch (Exception e) {
-				e.printStackTrace();
-			}
-		});
-	}
-
+@EventBusSubscriber
+public class EludemazeDimension {
 	@SubscribeEvent
-	public void onPlayerChangedDimensionEvent(PlayerEvent.PlayerChangedDimensionEvent event) {
-		Entity entity = event.getPlayer();
-		World world = entity.world;
-		double x = entity.getPosX();
-		double y = entity.getPosY();
-		double z = entity.getPosZ();
-		if (event.getFrom() == RegistryKey.getOrCreateKey(Registry.WORLD_KEY, new ResourceLocation("mod_ilx:eludemaze"))) {
-
-			EludemazePlayerLeavesDimensionProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("world", world)).collect(HashMap::new,
-					(_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
+	public static void onPlayerChangedDimensionEvent(PlayerEvent.PlayerChangedDimensionEvent event) {
+		Entity entity = event.getEntity();
+		Level world = entity.level();
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		if (event.getFrom() == ResourceKey.create(Registries.DIMENSION, Identifier.parse("mod_ilx:eludemaze"))) {
+			EludemazePlayerLeavesDimensionProcedure.execute(world);
 		}
-		if (event.getTo() == RegistryKey.getOrCreateKey(Registry.WORLD_KEY, new ResourceLocation("mod_ilx:eludemaze"))) {
-
-			EludemazePlayerEntersDimensionProcedure
-					.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("world", world), new AbstractMap.SimpleEntry<>("entity", entity))
-							.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
+		if (event.getTo() == ResourceKey.create(Registries.DIMENSION, Identifier.parse("mod_ilx:eludemaze"))) {
+			EludemazePlayerEntersDimensionProcedure.execute(world, entity);
 		}
 	}
 }

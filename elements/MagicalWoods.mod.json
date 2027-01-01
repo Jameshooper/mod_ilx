@@ -1,14 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Magical Woods",
-    "groundBlock": {
-      "value": "CUSTOM:MagicGrassBlo"
-    },
-    "undergroundBlock": {
-      "value": "CUSTOM:MagicDirt"
-    },
+    "groundBlock": "CUSTOM:MagicGrassBlo",
+    "undergroundBlock": "CUSTOM:MagicDirt",
     "foliageColor": {
       "value": -3407617,
       "falpha": 0.0
@@ -21,59 +17,60 @@
       "value": -3407668,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": true,
-    "particleToSpawn": {
-      "value": "ENTITY_EFFECT"
-    },
+    "particleToSpawn": "ENTITY_EFFECT",
     "particlesProbability": 2.0,
-    "biomeCategory": "PLAINS",
     "rainingPossibility": 0.5,
     "temperature": 0.6,
-    "baseHeight": 0.1,
-    "heightVariation": 0.1,
     "spawnBiome": true,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 60,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 10,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 15,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 4,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -1.1333333333333333,
+      "max": 1.2666666666666666
+    },
+    "genHumidity": {
+      "min": -1.2,
+      "max": 1.2
+    },
+    "genContinentalness": {
+      "min": -0.69,
+      "max": 1.71
+    },
+    "genErosion": {
+      "min": -0.30000000000000004,
+      "max": 2.0
+    },
+    "genWeirdness": {
+      "min": -0.44166081898865395,
+      "max": 1.958339181011346
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 30,
     "vanillaTreeType": "Birch trees",
     "treeType": 0,
     "minHeight": 7,
-    "treeStem": {
-      "value": ""
-    },
-    "treeBranch": {
-      "value": ""
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": ""
-    },
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ExtraGoldOre",
+      "ReedsAndPumpkins",
+      "ForestGrass",
+      "DefaultFlowers"
+    ],
     "spawnStronghold": true,
     "spawnMineshaft": true,
     "spawnMineshaftMesa": false,
@@ -94,13 +91,6 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer",
-      "ExtraGoldOre",
-      "ReedsAndPumpkins"
-    ],
     "spawnEntries": []
   }
 }

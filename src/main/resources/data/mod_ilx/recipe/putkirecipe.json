@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": "mod_ilx:titan_ingot",
+    "b": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "mod_ilx:putkisuora",
+    "count": 4
+  }
+}

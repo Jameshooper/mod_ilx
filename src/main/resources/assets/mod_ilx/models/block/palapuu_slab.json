@@ -1,8 +1,9 @@
 {
   "parent": "block/slab",
   "textures": {
-    "bottom": "mod_ilx:blocks/palapuu_planks",
-    "top": "mod_ilx:blocks/palapuu_planks",
-    "side": "mod_ilx:blocks/palapuu_planks"
+    "particle": "mod_ilx:block/palapuu_planks",
+    "bottom": "mod_ilx:block/palapuu_planks",
+    "top": "mod_ilx:block/palapuu_planks",
+    "side": "mod_ilx:block/palapuu_planks"
   }
 }

@@ -1,253 +1,131 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.mcreator.modilx.potion.UnoreversepotionPotionEffect;
-import net.mcreator.modilx.potion.ReaperpotionPotionEffect;
-import net.mcreator.modilx.item.TheultimatecnockbackstickItem;
-import net.mcreator.modilx.item.ReapertoolItem;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 import net.mcreator.modilx.entity.SnowEntity;
 import net.mcreator.modilx.entity.BlagueentityEntity;
 import net.mcreator.modilx.entity.ArsyEntity;
-import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Map;
-import java.util.HashMap;
-import java.util.Collection;
+import javax.annotation.Nullable;
 
+@EventBusSubscriber
 public class HittaProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onEntityAttacked(LivingAttackEvent event) {
-			if (event != null && event.getEntity() != null) {
-				Entity entity = event.getEntity();
-				Entity sourceentity = event.getSource().getTrueSource();
-				Entity immediatesourceentity = event.getSource().getImmediateSource();
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				double amount = event.getAmount();
-				World world = entity.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("amount", amount);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("sourceentity", sourceentity);
-				dependencies.put("immediatesourceentity", immediatesourceentity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
+	@SubscribeEvent
+	public static void onEntityAttacked(LivingIncomingDamageEvent event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getEntity().level(), event.getEntity().getX(), event.getEntity().getY(), event.getEntity().getZ(), event.getEntity(), event.getSource().getEntity());
 		}
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Hitta!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		execute(null, world, x, y, z, entity, sourceentity);
+	}
+
+	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Hitta!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Hitta!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Hitta!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Hitta!");
-			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Hitta!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
-		if (sourceentity instanceof ArsyEntity.CustomEntity) {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-								return true;
-						}
+		if (sourceentity instanceof ArsyEntity) {
+			if (!(entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION))) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:explosion")), SoundSource.NEUTRAL, 1, 5);
+					} else {
+						_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:explosion")), SoundSource.NEUTRAL, 1, 5, false);
 					}
-					return false;
 				}
-			}.check(entity))) {
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:explosion")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 5);
-				} else {
-					((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:explosion")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 5, false);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 8, 1);
+					} else {
+						_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 8, 1, false);
+					}
 				}
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-							SoundCategory.NEUTRAL, (float) 8, (float) 1);
-				} else {
-					((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-							SoundCategory.NEUTRAL, (float) 8, (float) 1, false);
-				}
-				entity.setMotion(((entity.getPosX() - sourceentity.getPosX()) * 2), 1, ((entity.getPosZ() - sourceentity.getPosZ()) * 2));
+				entity.setDeltaMovement(new Vec3(((entity.getX() - sourceentity.getX()) * 2), 1, ((entity.getZ() - sourceentity.getZ()) * 2)));
 			} else {
-				sourceentity.setMotion(((entity.getPosX() - sourceentity.getPosX()) * 2), 1, ((entity.getPosZ() - sourceentity.getPosZ()) * 2));
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(entity.getPosX(), entity.getPosY(), entity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:explosion")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 5);
-				} else {
-					((World) world).playSound((entity.getPosX()), (entity.getPosY()), (entity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:explosion")),
-							SoundCategory.NEUTRAL, (float) 1, (float) 5, false);
+				sourceentity.setDeltaMovement(new Vec3(((entity.getX() - sourceentity.getX()) * 2), 1, ((entity.getZ() - sourceentity.getZ()) * 2)));
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(entity.getX(), entity.getY(), entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:explosion")), SoundSource.NEUTRAL, 1, 5);
+					} else {
+						_level.playLocalSound((entity.getX()), (entity.getY()), (entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:explosion")), SoundSource.NEUTRAL, 1, 5, false);
+					}
 				}
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(entity.getPosX(), entity.getPosY(), entity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-							SoundCategory.NEUTRAL, (float) 8, (float) 1);
-				} else {
-					((World) world).playSound((entity.getPosX()), (entity.getPosY()), (entity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:aiiooohohoooo")),
-							SoundCategory.NEUTRAL, (float) 8, (float) 1, false);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(entity.getX(), entity.getY(), entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 8, 1);
+					} else {
+						_level.playLocalSound((entity.getX()), (entity.getY()), (entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:aiiooohohoooo")), SoundSource.NEUTRAL, 8, 1, false);
+					}
 				}
 			}
 		}
-		if (sourceentity instanceof BlagueentityEntity.CustomEntity) {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity))) {
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.POISON, (int) 120, (int) 1));
+		if (sourceentity instanceof BlagueentityEntity) {
+			if (!(entity instanceof LivingEntity _livEnt29 && _livEnt29.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION))) {
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 120, 1));
 			} else {
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.POISON, (int) 120, (int) 1));
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 120, 1));
 			}
 		}
-		if (sourceentity instanceof SnowEntity.CustomEntity) {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity))) {
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) 120, (int) 1));
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 120, (int) 1));
+		if (sourceentity instanceof SnowEntity) {
+			if (!(entity instanceof LivingEntity _livEnt33 && _livEnt33.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION))) {
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 120, 1));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 120, 1));
 			} else {
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.NAUSEA, (int) 120, (int) 1));
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.SLOWNESS, (int) 120, (int) 1));
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 120, 1));
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 120, 1));
 			}
 		}
-		if (((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
-				.getItem() == ReapertoolItem.block) {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity))) {
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity).addPotionEffect(new EffectInstance(ReaperpotionPotionEffect.potion, (int) 400, (int) 1));
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.REAPERTOOL.get()) {
+			if (!(entity instanceof LivingEntity _livEnt40 && _livEnt40.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION))) {
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.REAPERPOTION, 400, 1));
 			} else {
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(ReaperpotionPotionEffect.potion, (int) 400, (int) 1));
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.REAPERPOTION, 400, 1));
 			}
 		}
-		if (((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
-				.getItem() == TheultimatecnockbackstickItem.block) {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == UnoreversepotionPotionEffect.potion)
-								return true;
-						}
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.THEULTIMATECNOCKBACKSTICK.get()) {
+			if (!(entity instanceof LivingEntity _livEnt45 && _livEnt45.hasEffect(ModIlxModMobEffects.UNOREVERSEPOTION))) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 3, 1);
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 3, 1, false);
 					}
-					return false;
-				}
-			}.check(entity))) {
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(x, y, z),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1);
-				} else {
-					((World) world).playSound(x, y, z,
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
 				}
 			} else {
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(x, y, z),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1);
-				} else {
-					((World) world).playSound(x, y, z,
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:bonk")),
-							SoundCategory.NEUTRAL, (float) 3, (float) 1, false);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 3, 1);
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:bonk")), SoundSource.NEUTRAL, 3, 1, false);
+					}
 				}
-				sourceentity.setMotion(5, 9, 5);
+				sourceentity.setDeltaMovement(new Vec3(5, 9, 5));
 			}
 		}
 	}

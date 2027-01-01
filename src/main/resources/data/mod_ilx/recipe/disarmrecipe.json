@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "disarm",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": "mod_ilx:wandering_soul_block",
+    "b": "mod_ilx:digitalblock",
+    "c": "minecraft:netherite_sword",
+    "d": "mod_ilx:sillitikku"
+  },
+  "result": {
+    "id": "mod_ilx:disarm",
+    "count": 1
+  }
+}

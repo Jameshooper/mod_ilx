@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cad",
+    "aea"
+  ],
+  "key": {
+    "a": "mod_ilx:glovadust",
+    "b": "mod_ilx:ujjaluul",
+    "c": "mod_ilx:vymmyyluul",
+    "d": "mod_ilx:petoniluul",
+    "e": "mod_ilx:llavvaluul"
+  },
+  "result": {
+    "id": "mod_ilx:allaluul",
+    "count": 1
+  }
+}

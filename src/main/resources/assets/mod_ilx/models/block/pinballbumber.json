@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/pinbol",
-    "up": "mod_ilx:blocks/pinbol",
-    "north": "mod_ilx:blocks/pinbol",
-    "east": "mod_ilx:blocks/pinbol",
-    "south": "mod_ilx:blocks/pinbol",
-    "west": "mod_ilx:blocks/pinbol",
-    "particle": "mod_ilx:blocks/pinbol"
+    "down": "mod_ilx:block/pinbol",
+    "up": "mod_ilx:block/pinbol",
+    "north": "mod_ilx:block/pinbol",
+    "east": "mod_ilx:block/pinbol",
+    "south": "mod_ilx:block/pinbol",
+    "west": "mod_ilx:block/pinbol",
+    "particle": "mod_ilx:block/pinbol"
   }
 }

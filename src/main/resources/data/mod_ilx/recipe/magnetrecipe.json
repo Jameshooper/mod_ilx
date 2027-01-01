@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "magnet",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    "  b",
+    "abb"
+  ],
+  "key": {
+    "a": "mod_ilx:illusionblock",
+    "b": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "mod_ilx:magnet",
+    "count": 1
+  }
+}

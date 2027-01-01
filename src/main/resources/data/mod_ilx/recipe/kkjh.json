@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "ccc",
+    " d "
+  ],
+  "key": {
+    "a": "mod_ilx:beemium",
+    "b": "minecraft:lapis_lazuli",
+    "c": "#minecraft:wool",
+    "d": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "mod_ilx:lana",
+    "count": 6
+  }
+}

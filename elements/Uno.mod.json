@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:UNOReverse"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      },
-      {
-        "value": "CUSTOM:Unoreverseblock"
-      }
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:UNOReverse",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock",
+      "CUSTOM:Unoreverseblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Legendaryreversecard"
-    },
+    "recipeReturnStack": "CUSTOM:Legendaryreversecard",
     "name": "uno",
     "namespace": "mod"
   }

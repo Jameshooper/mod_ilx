@@ -1,42 +1,32 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.DamageSource;
-import net.minecraft.potion.Effects;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.damagesource.DamageTypes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.server.level.ServerLevel;
 
 public class AntibioteProcedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure AntibioteProced!");
+	public static void execute(LevelAccessor world, Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure AntibioteProced!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if (entity instanceof PlayerEntity) {
+		if (entity instanceof Player _player) {
 			ItemStack _stktoremove = itemstack;
-			((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-					((PlayerEntity) entity).container.func_234641_j_());
+			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 		}
-		entity.attackEntityFrom(DamageSource.GENERIC, (float) (Math.round(Math.random() * 2) + 2));
-		if (entity instanceof LivingEntity) {
-			((LivingEntity) entity).removePotionEffect(Effects.POISON);
+		{
+			Entity _ent = entity;
+			if (_ent.level() instanceof ServerLevel _serverLevel) {
+				_ent.hurtServer(_serverLevel, new DamageSource(world.holderOrThrow(DamageTypes.GENERIC)), Math.round(Math.random() * 2) + 2);
+			}
 		}
-		if (entity instanceof LivingEntity) {
-			((LivingEntity) entity).removePotionEffect(Effects.WITHER);
-		}
+		if (entity instanceof LivingEntity _entity)
+			_entity.removeEffect(MobEffects.POISON);
+		if (entity instanceof LivingEntity _entity)
+			_entity.removeEffect(MobEffects.WITHER);
 	}
 }

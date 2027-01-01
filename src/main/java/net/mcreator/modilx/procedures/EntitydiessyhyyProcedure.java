@@ -1,377 +1,202 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.living.LivingDeathEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.GameRules;
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.util.registry.Registry;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.RegistryKey;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.network.play.server.SPlayerAbilitiesPacket;
-import net.minecraft.network.play.server.SPlaySoundEventPacket;
-import net.minecraft.network.play.server.SPlayEntityEffectPacket;
-import net.minecraft.network.play.server.SChangeGameStatePacket;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.item.ItemEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.network.protocol.game.ClientboundUpdateMobEffectPacket;
+import net.minecraft.network.protocol.game.ClientboundPlayerAbilitiesPacket;
+import net.minecraft.network.protocol.game.ClientboundLevelEventPacket;
+import net.minecraft.network.protocol.game.ClientboundGameEventPacket;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 import net.minecraft.advancements.AdvancementProgress;
-import net.minecraft.advancements.Advancement;
+import net.minecraft.advancements.AdvancementHolder;
 
-import net.mcreator.modilx.potion.SrkillsPotionEffect;
-import net.mcreator.modilx.potion.SlaproyaleinPotionEffect;
-import net.mcreator.modilx.item.Raha1000Item;
-import net.mcreator.modilx.item.Raha10000Item;
-import net.mcreator.modilx.ModIlxModVariables;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.stream.Collectors;
-import java.util.function.Function;
-import java.util.Map;
-import java.util.List;
-import java.util.Iterator;
-import java.util.HashMap;
-import java.util.Comparator;
-import java.util.Collection;
+import javax.annotation.Nullable;
 
+import java.util.Set;
+import java.util.Comparator;
+
+@EventBusSubscriber
 public class EntitydiessyhyyProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onEntityDeath(LivingDeathEvent event) {
-			if (event != null && event.getEntity() != null) {
-				Entity entity = event.getEntity();
-				Entity sourceentity = event.getSource().getTrueSource();
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				World world = entity.world;
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("sourceentity", sourceentity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
+	@SubscribeEvent
+	public static void onEntityDeath(LivingDeathEvent event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getEntity().level(), event.getEntity().getX(), event.getEntity().getY(), event.getEntity().getZ(), event.getEntity());
 		}
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Entitydiessyhyy!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		execute(null, world, x, y, z, entity);
+	}
+
+	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure Entitydiessyhyy!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure Entitydiessyhyy!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure Entitydiessyhyy!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Entitydiessyhyy!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		if (world.func_241828_r().getRegistry(Registry.BIOME_KEY).getKey(world.getBiome(new BlockPos(x, y, z))) != null
-				&& world.func_241828_r().getRegistry(Registry.BIOME_KEY).getKey(world.getBiome(new BlockPos(x, y, z)))
-						.equals(new ResourceLocation("mod_ilx:slaproyalebiome"))) {
-			if (new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == SlaproyaleinPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity)) {
-				if (entity instanceof PlayerEntity) {
+		if (world.getBiome(BlockPos.containing(x, y, z)).is(Identifier.parse("mod_ilx:slaproyalebiome"))) {
+			if (entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(ModIlxModMobEffects.SLAPROYALEIN)) {
+				if (entity instanceof Player) {
 					ModIlxModVariables.WorldVariables.get(world).entititiesalive = 0;
-					ModIlxModVariables.WorldVariables.get(world).syncData(world);
-					if (world instanceof World) {
-						((World) world).getGameRules().get(GameRules.DO_MOB_SPAWNING).set((true), ((World) world).getServer());
-					}
+					ModIlxModVariables.WorldVariables.get(world).markSyncDirty();
+					if (world instanceof ServerLevel _serverLevel)
+						_serverLevel.getGameRules().set(GameRules.SPAWN_MOBS, true, world.getServer());
 					{
-						List<Entity> _entfound = world.getEntitiesWithinAABB(Entity.class,
-								new AxisAlignedBB(x - (300 / 2d), y - (300 / 2d), z - (300 / 2d), x + (300 / 2d), y + (300 / 2d), z + (300 / 2d)),
-								null).stream().sorted(new Object() {
-									Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-										return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-									}
-								}.compareDistOf(x, y, z)).collect(Collectors.toList());
-						for (Entity entityiterator : _entfound) {
-							if (!(entityiterator instanceof PlayerEntity)) {
-								if (!entityiterator.world.isRemote())
-									entityiterator.remove();
+						final Vec3 _center = new Vec3(x, y, z);
+						for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(300 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+							if (!(entityiterator instanceof Player)) {
+								if (!entityiterator.level().isClientSide())
+									entityiterator.discard();
 							}
 						}
 					}
 				} else {
-					ModIlxModVariables.WorldVariables.get(world).entititiesalive = (ModIlxModVariables.WorldVariables.get(world).entititiesalive - 1);
-					ModIlxModVariables.WorldVariables.get(world).syncData(world);
+					ModIlxModVariables.WorldVariables.get(world).entititiesalive = ModIlxModVariables.WorldVariables.get(world).entititiesalive - 1;
+					ModIlxModVariables.WorldVariables.get(world).markSyncDirty();
 					if (ModIlxModVariables.WorldVariables.get(world).entititiesalive == 1) {
 						{
-							List<Entity> _entfound = world.getEntitiesWithinAABB(Entity.class,
-									new AxisAlignedBB(x - (200 / 2d), y - (200 / 2d), z - (200 / 2d), x + (200 / 2d), y + (200 / 2d), z + (200 / 2d)),
-									null).stream().sorted(new Object() {
-										Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-											return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-										}
-									}.compareDistOf(x, y, z)).collect(Collectors.toList());
-							for (Entity entityiterator : _entfound) {
+							final Vec3 _center = new Vec3(x, y, z);
+							for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(200 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center)))
+									.toList()) {
 								if (entityiterator.isAlive()) {
-									if (world instanceof World && !world.isRemote()) {
-										ItemEntity entityToSpawn = new ItemEntity((World) world, (entityiterator.getPosX()),
-												(entityiterator.getPosY()), (entityiterator.getPosZ()), new ItemStack(Raha10000Item.block));
-										entityToSpawn.setPickupDelay((int) 1);
-										world.addEntity(entityToSpawn);
+									if (world instanceof ServerLevel _level) {
+										ItemEntity entityToSpawn = new ItemEntity(_level, (entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ()), new ItemStack(ModIlxModItems.RAHA_10000.get()));
+										entityToSpawn.setPickUpDelay(1);
+										_level.addFreshEntity(entityToSpawn);
 									}
-									if (entityiterator instanceof PlayerEntity) {
-										for (int index0 = 0; index0 < (int) (new Object() {
-											int check(Entity _entity) {
-												if (_entity instanceof LivingEntity) {
-													Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-													for (EffectInstance effect : effects) {
-														if (effect.getPotion() == SrkillsPotionEffect.potion)
-															return effect.getAmplifier();
-													}
-												}
-												return 0;
-											}
-										}.check(entityiterator)); index0++) {
-											if (world instanceof World && !world.isRemote()) {
-												ItemEntity entityToSpawn = new ItemEntity((World) world, (entityiterator.getPosX()),
-														(entityiterator.getPosY()), (entityiterator.getPosZ()), new ItemStack(Raha1000Item.block));
-												entityToSpawn.setPickupDelay((int) 1);
-												world.addEntity(entityToSpawn);
+									if (entityiterator instanceof Player) {
+										for (int _i1 = 0; _i1 < (int) (entityiterator instanceof net.minecraft.world.entity.LivingEntity _lv && _lv.hasEffect(net.mcreator.modilx.init.ModIlxModMobEffects.SRKILLS)
+												? _lv.getEffect(net.mcreator.modilx.init.ModIlxModMobEffects.SRKILLS).getAmplifier()
+												: 0); _i1++) {
+											if (world instanceof ServerLevel _level) {
+												ItemEntity entityToSpawn = new ItemEntity(_level, (entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ()), new ItemStack(ModIlxModItems.RAHA_1000.get()));
+												entityToSpawn.setPickUpDelay(1);
+												_level.addFreshEntity(entityToSpawn);
 											}
 										}
-										if (entityiterator instanceof PlayerEntity && !entityiterator.world.isRemote()) {
-											((PlayerEntity) entityiterator).sendStatusMessage(new StringTextComponent(
-													("you just won with " + (new java.text.DecimalFormat("##.##").format(new Object() {
-														int check(Entity _entity) {
-															if (_entity instanceof LivingEntity) {
-																Collection<EffectInstance> effects = ((LivingEntity) _entity)
-																		.getActivePotionEffects();
-																for (EffectInstance effect : effects) {
-																	if (effect.getPotion() == SrkillsPotionEffect.potion)
-																		return effect.getAmplifier();
-																}
-															}
-															return 0;
-														}
-													}.check(entityiterator))) + " kills")), (false));
-										}
-										if (entityiterator instanceof ServerPlayerEntity) {
-											Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entityiterator).server)
-													.getAdvancementManager().getAdvancement(new ResourceLocation("mod_ilx:winner"));
-											AdvancementProgress _ap = ((ServerPlayerEntity) entityiterator).getAdvancements().getProgress(_adv);
-											if (!_ap.isDone()) {
-												Iterator _iterator = _ap.getRemaningCriteria().iterator();
-												while (_iterator.hasNext()) {
-													String _criterion = (String) _iterator.next();
-													((ServerPlayerEntity) entityiterator).getAdvancements().grantCriterion(_adv, _criterion);
-												}
-											}
-										}
-										new Object() {
-											private int ticks = 0;
-											private float waitTicks;
-											private IWorld world;
-
-											public void start(IWorld world, int waitTicks) {
-												this.waitTicks = waitTicks;
-												MinecraftForge.EVENT_BUS.register(this);
-												this.world = world;
-											}
-
-											@SubscribeEvent
-											public void tick(TickEvent.ServerTickEvent event) {
-												if (event.phase == TickEvent.Phase.END) {
-													this.ticks += 1;
-													if (this.ticks >= this.waitTicks)
-														run();
-												}
-											}
-
-											private void run() {
-												if (entityiterator instanceof LivingEntity)
-													((LivingEntity) entityiterator).clearActivePotions();
-												{
-													Entity _ent = entityiterator;
-													if (!_ent.world.isRemote && _ent instanceof ServerPlayerEntity) {
-														RegistryKey<World> destinationType = World.OVERWORLD;
-														ServerWorld nextWorld = _ent.getServer().getWorld(destinationType);
-														if (nextWorld != null) {
-															((ServerPlayerEntity) _ent).connection.sendPacket(
-																	new SChangeGameStatePacket(SChangeGameStatePacket.field_241768_e_, 0));
-															((ServerPlayerEntity) _ent).teleport(nextWorld, nextWorld.getSpawnPoint().getX(),
-																	nextWorld.getSpawnPoint().getY() + 1, nextWorld.getSpawnPoint().getZ(),
-																	_ent.rotationYaw, _ent.rotationPitch);
-															((ServerPlayerEntity) _ent).connection
-																	.sendPacket(new SPlayerAbilitiesPacket(((ServerPlayerEntity) _ent).abilities));
-															for (EffectInstance effectinstance : ((ServerPlayerEntity) _ent)
-																	.getActivePotionEffects()) {
-																((ServerPlayerEntity) _ent).connection
-																		.sendPacket(new SPlayEntityEffectPacket(_ent.getEntityId(), effectinstance));
-															}
-															((ServerPlayerEntity) _ent).connection
-																	.sendPacket(new SPlaySoundEventPacket(1032, BlockPos.ZERO, 0, false));
-														}
-													}
-												}
-												MinecraftForge.EVENT_BUS.unregister(this);
-											}
-										}.start(world, (int) 100);
-										if (new Object() {
-											int check(Entity _entity) {
-												if (_entity instanceof LivingEntity) {
-													Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-													for (EffectInstance effect : effects) {
-														if (effect.getPotion() == SrkillsPotionEffect.potion)
-															return effect.getAmplifier();
-													}
-												}
-												return 0;
-											}
-										}.check(entityiterator) >= 5) {
-											if (entityiterator instanceof ServerPlayerEntity) {
-												Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entityiterator).server)
-														.getAdvancementManager().getAdvancement(new ResourceLocation("mod_ilx:notbad"));
-												AdvancementProgress _ap = ((ServerPlayerEntity) entityiterator).getAdvancements().getProgress(_adv);
+										if (entityiterator instanceof ServerPlayer _player)
+											_player.sendSystemMessage(
+													Component.literal(("you just won with "
+															+ (new java.text.DecimalFormat("##.##")
+																	.format(entityiterator instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.SRKILLS) ? _livEnt.getEffect(ModIlxModMobEffects.SRKILLS).getAmplifier() : 0))
+															+ " kills")),
+													false);
+										if (entityiterator instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+											AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:winner"));
+											if (_adv != null) {
+												AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
 												if (!_ap.isDone()) {
-													Iterator _iterator = _ap.getRemaningCriteria().iterator();
-													while (_iterator.hasNext()) {
-														String _criterion = (String) _iterator.next();
-														((ServerPlayerEntity) entityiterator).getAdvancements().grantCriterion(_adv, _criterion);
+													for (String criteria : _ap.getRemainingCriteria())
+														_player.getAdvancements().award(_adv, criteria);
+												}
+											}
+										}
+										ModIlxMod.queueServerWork(100, () -> {
+											if (entityiterator instanceof LivingEntity _entity)
+												_entity.removeAllEffects();
+											if (entityiterator instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _serverLevel) {
+												ResourceKey<Level> destinationType = Level.OVERWORLD;
+												if (_player.level().dimension() == destinationType)
+													return;
+												ServerLevel nextLevel = _serverLevel.getServer().getLevel(destinationType);
+												if (nextLevel != null) {
+													_player.connection.send(new ClientboundGameEventPacket(ClientboundGameEventPacket.WIN_GAME, 0));
+													_player.teleportTo(nextLevel, _player.getX(), _player.getY(), _player.getZ(), Set.of(), _player.getYRot(), _player.getXRot(), true);
+													_player.connection.send(new ClientboundPlayerAbilitiesPacket(_player.getAbilities()));
+													for (MobEffectInstance _effectinstance : _player.getActiveEffects())
+														_player.connection.send(new ClientboundUpdateMobEffectPacket(_player.getId(), _effectinstance, false));
+													_player.connection.send(new ClientboundLevelEventPacket(1032, BlockPos.ZERO, 0, false));
+												}
+											}
+										});
+										if ((entityiterator instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.SRKILLS) ? _livEnt.getEffect(ModIlxModMobEffects.SRKILLS).getAmplifier() : 0) >= 5) {
+											if (entityiterator instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+												AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:notbad"));
+												if (_adv != null) {
+													AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+													if (!_ap.isDone()) {
+														for (String criteria : _ap.getRemainingCriteria())
+															_player.getAdvancements().award(_adv, criteria);
 													}
 												}
 											}
 										}
-										if (new Object() {
-											int check(Entity _entity) {
-												if (_entity instanceof LivingEntity) {
-													Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-													for (EffectInstance effect : effects) {
-														if (effect.getPotion() == SrkillsPotionEffect.potion)
-															return effect.getAmplifier();
-													}
-												}
-												return 0;
-											}
-										}.check(entityiterator) >= 10) {
-											if (entityiterator instanceof ServerPlayerEntity) {
-												Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entityiterator).server)
-														.getAdvancementManager().getAdvancement(new ResourceLocation("mod_ilx:insanekiller"));
-												AdvancementProgress _ap = ((ServerPlayerEntity) entityiterator).getAdvancements().getProgress(_adv);
-												if (!_ap.isDone()) {
-													Iterator _iterator = _ap.getRemaningCriteria().iterator();
-													while (_iterator.hasNext()) {
-														String _criterion = (String) _iterator.next();
-														((ServerPlayerEntity) entityiterator).getAdvancements().grantCriterion(_adv, _criterion);
+										if ((entityiterator instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.SRKILLS) ? _livEnt.getEffect(ModIlxModMobEffects.SRKILLS).getAmplifier() : 0) >= 10) {
+											if (entityiterator instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+												AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:insanekiller"));
+												if (_adv != null) {
+													AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+													if (!_ap.isDone()) {
+														for (String criteria : _ap.getRemainingCriteria())
+															_player.getAdvancements().award(_adv, criteria);
 													}
 												}
 											}
 										}
-										if (new Object() {
-											int check(Entity _entity) {
-												if (_entity instanceof LivingEntity) {
-													Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-													for (EffectInstance effect : effects) {
-														if (effect.getPotion() == SrkillsPotionEffect.potion)
-															return effect.getAmplifier();
-													}
-												}
-												return 0;
-											}
-										}.check(entityiterator) >= 15) {
-											if (entityiterator instanceof ServerPlayerEntity) {
-												Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entityiterator).server)
-														.getAdvancementManager().getAdvancement(new ResourceLocation("mod_ilx:headhunter"));
-												AdvancementProgress _ap = ((ServerPlayerEntity) entityiterator).getAdvancements().getProgress(_adv);
-												if (!_ap.isDone()) {
-													Iterator _iterator = _ap.getRemaningCriteria().iterator();
-													while (_iterator.hasNext()) {
-														String _criterion = (String) _iterator.next();
-														((ServerPlayerEntity) entityiterator).getAdvancements().grantCriterion(_adv, _criterion);
+										if ((entityiterator instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.SRKILLS) ? _livEnt.getEffect(ModIlxModMobEffects.SRKILLS).getAmplifier() : 0) >= 15) {
+											if (entityiterator instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+												AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:headhunter"));
+												if (_adv != null) {
+													AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+													if (!_ap.isDone()) {
+														for (String criteria : _ap.getRemainingCriteria())
+															_player.getAdvancements().award(_adv, criteria);
 													}
 												}
 											}
 										}
 									}
 								}
-								if (entityiterator instanceof PlayerEntity && !entityiterator.world.isRemote()) {
-									((PlayerEntity) entityiterator).sendStatusMessage(new StringTextComponent("mach ended"), (false));
-								}
+								if (entityiterator instanceof ServerPlayer _player)
+									_player.sendSystemMessage(Component.literal("mach ended"), false);
 							}
 						}
 						ModIlxModVariables.WorldVariables.get(world).entititiesalive = 0;
-						ModIlxModVariables.WorldVariables.get(world).syncData(world);
-						if (world instanceof World) {
-							((World) world).getGameRules().get(GameRules.DO_MOB_SPAWNING).set((true), ((World) world).getServer());
-						}
+						ModIlxModVariables.WorldVariables.get(world).markSyncDirty();
+						if (world instanceof ServerLevel _serverLevel)
+							_serverLevel.getGameRules().set(GameRules.SPAWN_MOBS, true, world.getServer());
 					} else if (ModIlxModVariables.WorldVariables.get(world).entititiesalive <= 0) {
 						ModIlxModVariables.WorldVariables.get(world).entititiesalive = 0;
-						ModIlxModVariables.WorldVariables.get(world).syncData(world);
+						ModIlxModVariables.WorldVariables.get(world).markSyncDirty();
 					}
 					if (ModIlxModVariables.WorldVariables.get(world).entititiesalive == 3) {
-						if (world instanceof World && !world.isRemote()) {
-							((World) world)
-									.playSound(null, new BlockPos(x, y, z),
-											(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-													.getValue(new ResourceLocation("mod_ilx:kill_streak_75")),
-											SoundCategory.NEUTRAL, (float) 20, (float) 1);
-						} else {
-							((World) world).playSound(x, y, z,
-									(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS
-											.getValue(new ResourceLocation("mod_ilx:kill_streak_75")),
-									SoundCategory.NEUTRAL, (float) 20, (float) 1, false);
+						if (world instanceof Level _level) {
+							if (!_level.isClientSide()) {
+								_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:kill_streak_75")), SoundSource.NEUTRAL, 20, 1);
+							} else {
+								_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:kill_streak_75")), SoundSource.NEUTRAL, 20, 1, false);
+							}
 						}
 					}
 				}
 			}
 		}
-		if (world.func_241828_r().getRegistry(Registry.BIOME_KEY).getKey(world.getBiome(new BlockPos(x, y, z))) != null
-				&& world.func_241828_r().getRegistry(Registry.BIOME_KEY).getKey(world.getBiome(new BlockPos(x, y, z)))
-						.equals(new ResourceLocation("mod_ilx:eludemazebiome"))) {
-			if (world instanceof World) {
-				((World) world).getGameRules().get(GameRules.DO_MOB_SPAWNING).set((true), ((World) world).getServer());
-			}
+		if (world.getBiome(BlockPos.containing(x, y, z)).is(Identifier.parse("mod_ilx:eludemazebiome"))) {
+			if (world instanceof ServerLevel _serverLevel)
+				_serverLevel.getGameRules().set(GameRules.SPAWN_MOBS, true, world.getServer());
 		}
 	}
 }

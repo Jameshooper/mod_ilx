@@ -1,11 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Rahat",
-    "icon": {
-      "value": "CUSTOM:Raha10000"
-    },
-    "showSearch": false
+    "icon": "CUSTOM:Raha10000",
+    "showSearch": false,
+    "hideTitle": false
   }
 }

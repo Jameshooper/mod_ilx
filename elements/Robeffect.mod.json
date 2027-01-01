@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Robeffect",
@@ -9,15 +9,12 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": true,
+    "mobEffectCategory": "BENEFICIAL",
     "renderStatusInInventory": false,
     "renderStatusInHUD": false,
-    "onStarted": {
-      "name": "RobeffectPotionStartedapplied"
-    },
-    "onActiveTick": {
-      "name": "RobeffectOnPotionActiveTick"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "RobeffectPotionStartedapplied",
+    "onActiveTick": "RobeffectOnPotionActiveTick"
   }
 }

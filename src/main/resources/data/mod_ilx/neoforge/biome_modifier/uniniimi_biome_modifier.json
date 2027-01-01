@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:silmaaikaaaaa",
+  "features": "mod_ilx:uniniimi",
+  "step": "underground_ores"
+}

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Keeping",
@@ -9,15 +9,12 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": false,
+    "mobEffectCategory": "NEUTRAL",
     "renderStatusInInventory": true,
     "renderStatusInHUD": true,
-    "onStarted": {
-      "name": "KeepingPotionStartedapplied"
-    },
-    "onExpired": {
-      "name": "KeepingPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "KeepingPotionStartedapplied",
+    "onExpired": "KeepingPotionExpires"
   }
 }

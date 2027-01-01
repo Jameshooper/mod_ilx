@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Elektrikkiyr"
-      },
-      {
-        "value": "Items.NETHERITE_INGOT"
-      },
-      {
-        "value": "Items.PAPER"
-      },
-      {
-        "value": "CUSTOM:Reversium"
-      },
-      {
-        "value": "Items.PAPER"
-      },
-      {
-        "value": "CUSTOM:Hyhyliini"
-      },
-      {
-        "value": "CUSTOM:Elektrikkiyr"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      }
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Elektrikkiyr",
+      "Items.NETHERITE_INGOT",
+      "Items.PAPER",
+      "CUSTOM:Reversium",
+      "Items.PAPER",
+      "CUSTOM:Hyhyliini",
+      "CUSTOM:Elektrikkiyr",
+      "CUSTOM:Unobtainium"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:UNOReverse"
-    },
+    "recipeReturnStack": "CUSTOM:UNOReverse",
     "name": "recipeformodilx_15",
     "namespace": "mod"
   }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -13,36 +13,40 @@
       {
         "type": "button",
         "data": {
+          "name": "button_10k",
           "text": "10k$",
-          "onClick": {
-            "name": "Ugradsku1"
-          },
+          "isUndecorated": false,
+          "onClick": "Ugradsku1",
           "width": 40,
           "height": 20,
-          "name": "10k$",
           "x": 182,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "ugrade",
+          "name": "label_ugrade",
+          "text": {
+            "fixedValue": "ugrade"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "ugrade",
+          "hasShadow": false,
           "x": 149,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,157 +13,181 @@
       {
         "type": "button",
         "data": {
+          "name": "button_back",
           "text": "back",
-          "onClick": {
-            "name": "Ohback"
-          },
+          "isUndecorated": false,
+          "onClick": "Ohback",
           "width": 45,
           "height": 20,
-          "name": "back",
           "x": 187,
-          "y": 179
+          "y": 179,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_buy_50_kills",
           "text": "buy 50 kills",
-          "onClick": {
-            "name": "Buy50killahdus"
-          },
+          "isUndecorated": false,
+          "onClick": "Buy50killahdus",
           "width": 85,
           "height": 20,
-          "name": "buy 50 kills",
           "x": 132,
-          "y": 94
+          "y": 94,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_buy_100_kills",
           "text": "buy 100 kills",
-          "onClick": {
-            "name": "Buy100killsahdus"
-          },
+          "isUndecorated": false,
+          "onClick": "Buy100killsahdus",
           "width": 90,
           "height": 20,
-          "name": "buy 100 kills",
           "x": 132,
-          "y": 118
+          "y": 118,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_buy_1_kill",
           "text": "buy 1 kill",
-          "onClick": {
-            "name": "Buy1killahdus"
-          },
+          "isUndecorated": false,
+          "onClick": "Buy1killahdus",
           "width": 75,
           "height": 20,
-          "name": "buy 1 kill",
           "x": 132,
-          "y": 47
+          "y": 47,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_buy_10_kills",
           "text": "buy 10 kills",
-          "onClick": {
-            "name": "Buy10killahdus"
-          },
+          "isUndecorated": false,
+          "onClick": "Buy10killahdus",
           "width": 85,
           "height": 20,
-          "name": "buy 10 kills",
           "x": 132,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "2 credits",
+          "name": "label_2_credits",
+          "text": {
+            "fixedValue": "2 credits"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "2 credits",
+          "hasShadow": false,
           "x": 250,
-          "y": 51
+          "y": 51,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "10 credits",
+          "name": "label_10_credits",
+          "text": {
+            "fixedValue": "10 credits"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "10 credits",
+          "hasShadow": false,
           "x": 246,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "40 credits",
+          "name": "label_40_credits",
+          "text": {
+            "fixedValue": "40 credits"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "40 credits",
+          "hasShadow": false,
           "x": 246,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "75 credits",
+          "name": "label_75_credits",
+          "text": {
+            "fixedValue": "75 credits"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "75 credits",
+          "hasShadow": false,
           "x": 246,
-          "y": 124
+          "y": 124,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "<VAR:integer:credits>",
+          "name": "label_varintegercredits",
+          "text": {
+            "fixedValue": "<VAR:integer:credits>"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "<VAR:integer:credits>",
+          "hasShadow": false,
           "x": 170,
-          "y": 161
+          "y": 161,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "credits:",
+          "name": "label_credits",
+          "text": {
+            "fixedValue": "credits:"
+          },
           "color": {
             "value": -13369600,
             "falpha": 0.0
           },
-          "name": "credits:",
+          "hasShadow": false,
           "x": 131,
-          "y": 161
+          "y": 161,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

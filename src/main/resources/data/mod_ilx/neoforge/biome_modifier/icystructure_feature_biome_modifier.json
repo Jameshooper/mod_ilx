@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:hyhyhy",
+    "snowy_plains",
+    "plains",
+    "snowy_beach",
+    "ice_spikes",
+    "snowy_taiga"
+  ],
+  "features": "mod_ilx:icystructure_feature",
+  "step": "surface_structures"
+}

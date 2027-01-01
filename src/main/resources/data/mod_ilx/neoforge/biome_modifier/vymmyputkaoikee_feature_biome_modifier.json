@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:vymmy",
+  "features": "mod_ilx:vymmyputkaoikee_feature",
+  "step": "surface_structures"
+}

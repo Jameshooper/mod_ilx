@@ -1,131 +1,49 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.world.World;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
 import net.minecraft.advancements.AdvancementProgress;
-import net.minecraft.advancements.Advancement;
+import net.minecraft.advancements.AdvancementHolder;
 
-import net.mcreator.modilx.potion.YourgonnaexplodePotionEffect;
-import net.mcreator.modilx.potion.StopPotionEffect;
-import net.mcreator.modilx.potion.ReaperpotionPotionEffect;
-import net.mcreator.modilx.potion.RagepotionPotionEffect;
-import net.mcreator.modilx.potion.ConfushionPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
-import java.util.Map;
-import java.util.Iterator;
-import java.util.HashMap;
-import java.util.Collection;
+import javax.annotation.Nullable;
 
+@EventBusSubscriber
 public class ReaperpotionOnPotionActiveTickcheccayrProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
-			if (event.phase == TickEvent.Phase.END) {
-				Entity entity = event.player;
-				World world = entity.world;
-				double i = entity.getPosX();
-				double j = entity.getPosY();
-				double k = entity.getPosZ();
-				Map<String, Object> dependencies = new HashMap<>();
-				dependencies.put("x", i);
-				dependencies.put("y", j);
-				dependencies.put("z", k);
-				dependencies.put("world", world);
-				dependencies.put("entity", entity);
-				dependencies.put("event", event);
-				executeProcedure(dependencies);
-			}
-		}
+	@SubscribeEvent
+	public static void onPlayerTick(PlayerTickEvent.Post event) {
+		execute(event, event.getEntity());
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure ReaperpotionOnPotionActiveTickcheccayr!");
+	public static void execute(Entity entity) {
+		execute(null, entity);
+	}
+
+	private static void execute(@Nullable Event event, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (new Object() {
-			boolean check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == RagepotionPotionEffect.potion)
-							return true;
-					}
-				}
-				return false;
-			}
-		}.check(entity)) {
-			if (new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == ReaperpotionPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(entity)) {
-				if (new Object() {
-					boolean check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == StopPotionEffect.potion)
-									return true;
-							}
-						}
-						return false;
-					}
-				}.check(entity)) {
-					if (new Object() {
-						boolean check(Entity _entity) {
-							if (_entity instanceof LivingEntity) {
-								Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-								for (EffectInstance effect : effects) {
-									if (effect.getPotion() == ConfushionPotionEffect.potion)
-										return true;
-								}
-							}
-							return false;
-						}
-					}.check(entity)) {
-						if (new Object() {
-							boolean check(Entity _entity) {
-								if (_entity instanceof LivingEntity) {
-									Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-									for (EffectInstance effect : effects) {
-										if (effect.getPotion() == YourgonnaexplodePotionEffect.potion)
-											return true;
-									}
-								}
-								return false;
-							}
-						}.check(entity)) {
-							if (entity.getPersistentData().getBoolean("mailedd")) {
-								if (entity instanceof ServerPlayerEntity) {
-									Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entity).server).getAdvancementManager()
-											.getAdvancement(new ResourceLocation("mod_ilx:effectremix"));
-									AdvancementProgress _ap = ((ServerPlayerEntity) entity).getAdvancements().getProgress(_adv);
-									if (!_ap.isDone()) {
-										Iterator _iterator = _ap.getRemaningCriteria().iterator();
-										while (_iterator.hasNext()) {
-											String _criterion = (String) _iterator.next();
-											((ServerPlayerEntity) entity).getAdvancements().grantCriterion(_adv, _criterion);
+		if (entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(ModIlxModMobEffects.RAGEPOTION)) {
+			if (entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(ModIlxModMobEffects.REAPERPOTION)) {
+				if (entity instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(ModIlxModMobEffects.STOP)) {
+					if (entity instanceof LivingEntity _livEnt3 && _livEnt3.hasEffect(ModIlxModMobEffects.CONFUSHION)) {
+						if (entity instanceof LivingEntity _livEnt4 && _livEnt4.hasEffect(ModIlxModMobEffects.YOURGONNAEXPLODE)) {
+							if (entity.getPersistentData().getBooleanOr("mailedd", false)) {
+								if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+									AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:effectremix"));
+									if (_adv != null) {
+										AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+										if (!_ap.isDone()) {
+											for (String criteria : _ap.getRemainingCriteria())
+												_player.getAdvancements().award(_adv, criteria);
 										}
 									}
 								}

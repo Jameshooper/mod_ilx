@@ -1,7 +1,7 @@
 {
   "textures": {
-    "particle": "mod_ilx:blocks/erg",
-    "portal": "mod_ilx:blocks/erg"
+    "particle": "mod_ilx:block/erg",
+    "portal": "mod_ilx:block/erg"
   },
   "elements": [
     {

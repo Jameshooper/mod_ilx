@@ -1,0 +1,40 @@
+{
+  "display": {
+    "background": "minecraft:block/stone",
+    "icon": {
+      "id": "mod_ilx:ananas"
+    },
+    "title": {
+      "translate": "advancements.fruitsan.title"
+    },
+    "description": {
+      "translate": "advancements.fruitsan.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fruitsan_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "mod_ilx:fruitbiome"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2,
+    "recipes": [
+      "mod_ilx:jokurecipe"
+    ]
+  }
+}

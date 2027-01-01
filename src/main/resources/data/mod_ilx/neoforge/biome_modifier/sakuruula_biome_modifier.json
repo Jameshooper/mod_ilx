@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:vymmy",
+    "mod_ilx:lollomaha",
+    "mod_ilx:tohkola",
+    "river"
+  ],
+  "features": "mod_ilx:sakuruula",
+  "step": "vegetal_decoration"
+}

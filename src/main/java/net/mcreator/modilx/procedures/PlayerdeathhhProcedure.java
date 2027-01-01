@@ -1,49 +1,34 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.Event;
 
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
+import net.mcreator.modilx.network.ModIlxModVariables;
 
-import java.util.Map;
-import java.util.HashMap;
+import javax.annotation.Nullable;
 
+@EventBusSubscriber
 public class PlayerdeathhhProcedure {
-	@Mod.EventBusSubscriber
-	private static class GlobalTrigger {
-		@SubscribeEvent
-		public static void onPlayerRespawned(PlayerEvent.PlayerRespawnEvent event) {
-			Entity entity = event.getPlayer();
-			Map<String, Object> dependencies = new HashMap<>();
-			dependencies.put("x", entity.getPosX());
-			dependencies.put("y", entity.getPosY());
-			dependencies.put("z", entity.getPosZ());
-			dependencies.put("world", entity.world);
-			dependencies.put("entity", entity);
-			dependencies.put("endconquered", event.isEndConquered());
-			dependencies.put("event", event);
-			executeProcedure(dependencies);
-		}
+	@SubscribeEvent
+	public static void onPlayerRespawned(PlayerEvent.PlayerRespawnEvent event) {
+		execute(event, event.getEntity());
 	}
 
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Playerdeathhh!");
+	public static void execute(Entity entity) {
+		execute(null, entity);
+	}
+
+	private static void execute(@Nullable Event event, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
 		{
-			double _setval = ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-					.orElse(new ModIlxModVariables.PlayerVariables())).deaths + 1);
-			entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-				capability.deaths = _setval;
-				capability.syncPlayerVariables(entity);
-			});
+			ModIlxModVariables.PlayerVariables _vars = entity.getData(ModIlxModVariables.PLAYER_VARIABLES);
+			_vars.deaths = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).deaths + 1;
+			_vars.markSyncDirty();
 		}
 	}
 }

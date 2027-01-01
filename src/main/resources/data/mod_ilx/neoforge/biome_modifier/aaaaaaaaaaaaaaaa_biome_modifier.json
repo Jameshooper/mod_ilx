@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:ohiobiome",
+  "spawners": {
+    "type": "mod_ilx:aaaaaaaaaaaaaaaa",
+    "weight": 7,
+    "count": 4
+  }
+}

@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "mod_ilx:blocks/lavao_ore_block",
-    "particle": "mod_ilx:blocks/lavao_ore_block"
+    "all": "mod_ilx:block/lavao_ore_block",
+    "particle": "mod_ilx:block/lavao_ore_block"
   }
 }

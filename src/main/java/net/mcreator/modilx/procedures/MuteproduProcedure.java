@@ -1,71 +1,41 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.items.IItemHandlerModifiable;
-import net.minecraftforge.items.CapabilityItemHandler;
+import net.neoforged.neoforge.transfer.transaction.Transaction;
+import net.neoforged.neoforge.transfer.item.ItemResource;
+import net.neoforged.neoforge.transfer.ResourceHandler;
+import net.neoforged.neoforge.capabilities.Capabilities;
 
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.potion.CooldownPotionEffect;
-import net.mcreator.modilx.item.SounditemItem;
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class MuteproduProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Muteprodu!");
+	public static void execute(Entity entity, ItemStack itemstack, double slot) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure Muteprodu!");
-			return;
-		}
-		if (dependencies.get("slot") == null) {
-			if (!dependencies.containsKey("slot"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency slot for procedure Muteprodu!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		double slot = dependencies.get("slot") instanceof Integer ? (int) dependencies.get("slot") : (double) dependencies.get("slot");
-		if ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new ModIlxModVariables.PlayerVariables())).nocooldownn
-				|| !(new Object() {
-					boolean check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == CooldownPotionEffect.potion)
-									return true;
-							}
-						}
-						return false;
-					}
-				}.check(entity))) {
-			if (entity instanceof PlayerEntity) {
+		if (entity.getData(ModIlxModVariables.PLAYER_VARIABLES).nocooldownn || !(entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(ModIlxModMobEffects.COOLDOWN))) {
+			if (entity instanceof Player _player) {
 				ItemStack _stktoremove = itemstack;
-				((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-						((PlayerEntity) entity).container.func_234641_j_());
+				_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 			}
-			{
-				final ItemStack _setstack = new ItemStack(SounditemItem.block);
-				final int _sltid = (int) ((slot));
-				_setstack.setCount((int) 1);
-				entity.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null).ifPresent(capability -> {
-					if (capability instanceof IItemHandlerModifiable) {
-						((IItemHandlerModifiable) capability).setStackInSlot(_sltid, _setstack);
-					}
-				});
+			if (entity.getCapability(Capabilities.Item.ENTITY, null) instanceof ResourceHandler<ItemResource> _resourceHandler) {
+				setStackInSlot(_resourceHandler, (int) slot, ItemResource.of(new ItemStack(ModIlxModItems.SOUNDITEM.get())), 1);
 			}
+		}
+	}
+
+	private static void setStackInSlot(ResourceHandler<ItemResource> handler, int index, ItemResource resource, int amount) {
+		try (var tx = Transaction.openRoot()) {
+			if (!handler.getResource(index).isEmpty())
+				handler.extract(index, handler.getResource(index), handler.getAmountAsInt(index), tx);
+			if (!resource.isEmpty() && amount > 0)
+				handler.insert(index, resource, amount, tx);
+			tx.commit();
 		}
 	}
 }

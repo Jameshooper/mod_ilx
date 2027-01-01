@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/tookkolo"
+    "layer0": "mod_ilx:item/tookkolo"
   }
 }

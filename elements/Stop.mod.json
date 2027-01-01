@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Stop",
@@ -9,18 +9,13 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": false,
+    "mobEffectCategory": "NEUTRAL",
     "renderStatusInInventory": false,
     "renderStatusInHUD": false,
-    "onStarted": {
-      "name": "StopPotionStartedapplied"
-    },
-    "onActiveTick": {
-      "name": "StopOnPotionActiveTick"
-    },
-    "onExpired": {
-      "name": "StopPotionExpires"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "StopPotionStartedapplied",
+    "onActiveTick": "StopOnPotionActiveTick",
+    "onExpired": "StopPotionExpires"
   }
 }

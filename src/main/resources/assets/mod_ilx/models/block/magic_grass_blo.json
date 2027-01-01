@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/rainbowwwwwow",
-    "up": "mod_ilx:blocks/rainbowgrasstop",
-    "north": "mod_ilx:blocks/rainbowgrassblockformod",
-    "east": "mod_ilx:blocks/rainbowgrassblockformod",
-    "south": "mod_ilx:blocks/rainbowgrassblockformod",
-    "west": "mod_ilx:blocks/rainbowgrassblockformod",
-    "particle": "mod_ilx:blocks/rainbowwwwwow"
+    "down": "mod_ilx:block/rainbowwwwwow",
+    "up": "mod_ilx:block/rainbowgrasstop",
+    "north": "mod_ilx:block/rainbowgrassblockformod",
+    "east": "mod_ilx:block/rainbowgrassblockformod",
+    "south": "mod_ilx:block/rainbowgrassblockformod",
+    "west": "mod_ilx:block/rainbowgrassblockformod",
+    "particle": "mod_ilx:block/rainbowwwwwow"
   }
 }

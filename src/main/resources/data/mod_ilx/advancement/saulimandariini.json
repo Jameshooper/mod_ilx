@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:mandariinirangeditem"
+    },
+    "title": {
+      "translate": "advancements.saulimandariini.title"
+    },
+    "description": {
+      "translate": "advancements.saulimandariini.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "saulimandariini_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 8,
+    "recipes": [
+      "mod_ilx:gfbg"
+    ]
+  },
+  "parent": "mod_ilx:fruitsan"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " e "
+  ],
+  "key": {
+    "a": "mod_ilx:uiiiiinium",
+    "b": "mod_ilx:sakunaama",
+    "c": "mod_ilx:susblock",
+    "d": "mod_ilx:murkkkk",
+    "e": "mod_ilx:glowelektroniikka"
+  },
+  "result": {
+    "id": "mod_ilx:sussy",
+    "count": 9
+  }
+}

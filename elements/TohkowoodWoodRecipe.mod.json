@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:TohkowoodLog"
-      },
-      {
-        "value": "CUSTOM:TohkowoodLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:TohkowoodLog"
-      },
-      {
-        "value": "CUSTOM:TohkowoodLog"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:TohkowoodLog",
+      "CUSTOM:TohkowoodLog",
+      "",
+      "CUSTOM:TohkowoodLog",
+      "CUSTOM:TohkowoodLog",
+      "",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:TohkowoodWood"
-    },
+    "recipeReturnStack": "CUSTOM:TohkowoodWood",
     "name": "tohkowood_wood_recipe",
     "namespace": "mod"
   }

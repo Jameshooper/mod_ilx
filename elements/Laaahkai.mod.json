@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": true,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Susblock"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Ananas"
-      },
-      {
-        "value": "CUSTOM:Sussy"
-      },
-      {
-        "value": "CUSTOM:Box"
-      },
-      {
-        "value": "CUSTOM:Pettilietti"
-      },
-      {
-        "value": "CUSTOM:NakriumarmorArmor.body"
-      },
-      {
-        "value": "CUSTOM:Raha500000"
-      }
+      "",
+      "CUSTOM:Susblock",
+      "",
+      "CUSTOM:Ananas",
+      "CUSTOM:Sussy",
+      "CUSTOM:Box",
+      "CUSTOM:Pettilietti",
+      "CUSTOM:NakriumarmorArmor.body",
+      "CUSTOM:Raha500000"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Godssword"
-    },
+    "recipeReturnStack": "CUSTOM:Godssword",
     "name": "laaahkai",
     "namespace": "mod"
   }

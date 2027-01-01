@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": "Blocks.PLANKS"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.PLANKS"
-      }
+      "Blocks.PLANKS",
+      "",
+      "",
+      "",
+      "Blocks.PLANKS",
+      "Blocks.PLANKS",
+      "",
+      "",
+      "Blocks.PLANKS"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Avadiir"
-    },
+    "recipeReturnStack": "CUSTOM:Avadiir",
     "name": "diir",
     "namespace": "mod"
   }

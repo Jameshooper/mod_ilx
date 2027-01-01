@@ -1,7 +1,7 @@
 {
   "parent": "block/cross",
   "textures": {
-    "cross": "mod_ilx:blocks/kuikuik",
-    "particle": "mod_ilx:blocks/kuikuik"
+    "cross": "mod_ilx:block/kuikuik",
+    "particle": "mod_ilx:block/kuikuik"
   }
 }

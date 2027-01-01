@@ -1,43 +1,31 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
 import net.minecraft.advancements.AdvancementProgress;
-import net.minecraft.advancements.Advancement;
+import net.minecraft.advancements.AdvancementHolder;
 
-import net.mcreator.modilx.item.LotsoItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Iterator;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class LotsoRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure LotsoRightClickedInAir!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
+		if (entity instanceof Player _player) {
+			ItemStack _stktoremove = new ItemStack(ModIlxModItems.LOTSO.get());
+			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof PlayerEntity) {
-			ItemStack _stktoremove = new ItemStack(LotsoItem.block);
-			((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-					((PlayerEntity) entity).container.func_234641_j_());
-		}
-		if (entity instanceof ServerPlayerEntity) {
-			Advancement _adv = ((MinecraftServer) ((ServerPlayerEntity) entity).server).getAdvancementManager()
-					.getAdvancement(new ResourceLocation("mod_ilx:u"));
-			AdvancementProgress _ap = ((ServerPlayerEntity) entity).getAdvancements().getProgress(_adv);
-			if (!_ap.isDone()) {
-				Iterator _iterator = _ap.getRemaningCriteria().iterator();
-				while (_iterator.hasNext()) {
-					String _criterion = (String) _iterator.next();
-					((ServerPlayerEntity) entity).getAdvancements().grantCriterion(_adv, _criterion);
+		if (entity instanceof ServerPlayer _player && _player.level() instanceof ServerLevel _level) {
+			AdvancementHolder _adv = _level.getServer().getAdvancements().get(Identifier.parse("mod_ilx:u"));
+			if (_adv != null) {
+				AdvancementProgress _ap = _player.getAdvancements().getOrStartProgress(_adv);
+				if (!_ap.isDone()) {
+					for (String criteria : _ap.getRemainingCriteria())
+						_player.getAdvancements().award(_adv, criteria);
 				}
 			}
 		}

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "harder",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Enhelpollaunohdatuota"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Haaheli"
-      },
-      {
-        "value": "CUSTOM:Haavaitem"
-      },
-      {
-        "value": "CUSTOM:Haaheli"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Enhelpollaunohdatuota",
+      "",
+      "CUSTOM:Haaheli",
+      "CUSTOM:Haavaitem",
+      "CUSTOM:Haaheli",
+      "",
+      "Items.STICK",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Rage"
-    },
+    "recipeReturnStack": "CUSTOM:Rage",
     "name": "recipeformodilx_23",
     "namespace": "mod"
   }

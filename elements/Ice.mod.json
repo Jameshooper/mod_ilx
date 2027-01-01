@@ -1,12 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "achievement",
   "definition": {
     "achievementName": "Ice",
     "achievementDescription": "enter ICE dimension",
-    "achievementIcon": {
-      "value": "CUSTOM:Laala"
-    },
+    "achievementIcon": "CUSTOM:Laala",
     "background": "Default",
     "disableDisplay": false,
     "showPopup": true,
@@ -14,12 +12,9 @@
     "hideIfNotCompleted": false,
     "rewardLoot": [],
     "rewardRecipes": [],
-    "rewardFunction": "No function",
     "rewardXP": 1,
     "achievementType": "task",
-    "parent": {
-      "value": "CUSTOM:Vovolo"
-    },
-    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"dimension_entered\" x=\"82\" y=\"139\"><field name=\"dimension\">CUSTOM:Kylmy</field><next><block type=\"advancement_trigger\" deletable=\"false\"></block></next></block></xml>"
+    "parent": "CUSTOM:Vovolo",
+    "triggerxml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><xml xmlns=\"https://developers.google.com/blockly/xml\"><block deletable=\"false\" type=\"advancement_trigger\" x=\"40\" y=\"80\"><next><block type=\"dimension_entered\" x=\"82\" y=\"139\"><field name=\"dimension\">CUSTOM:Kylmy</field></block></next></block></xml>"
   }
 }

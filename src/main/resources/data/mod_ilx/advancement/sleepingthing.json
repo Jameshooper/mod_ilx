@@ -1,0 +1,29 @@
+{
+  "display": {
+    "background": "minecraft:block/stone",
+    "icon": {
+      "id": "mod_ilx:joku"
+    },
+    "title": {
+      "translate": "advancements.sleepingthing.title"
+    },
+    "description": {
+      "translate": "advancements.sleepingthing.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sleepingthing_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "mod_ilx:hekkora"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  }
+}

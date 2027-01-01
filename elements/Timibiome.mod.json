@@ -1,91 +1,86 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Timibiome",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "Blocks.STONE#1"
-    },
-    "ambientSound": {
-      "value": ""
-    },
-    "additionsSound": {
-      "value": ""
-    },
-    "music": {
-      "value": ""
-    },
-    "moodSound": {
-      "value": ""
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "Blocks.STONE#1",
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "",
+    "moodSound": "",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
-    "parent": {
-      "value": "No parent"
-    },
     "rainingPossibility": 0.1,
     "temperature": 0.6,
-    "baseHeight": 0.1,
-    "heightVariation": 0.5,
-    "biomeType": "WARM",
     "spawnBiome": true,
-    "biomeWeight": 20,
-    "biomeDictionaryTypes": [],
-    "grassPerChunk": 9,
-    "seagrassPerChunk": 3,
-    "flowersPerChunk": 7,
-    "mushroomsPerChunk": 13,
-    "bigMushroomsChunk": 9,
-    "sandPatchesPerChunk": 26,
-    "gravelPatchesPerChunk": 25,
-    "reedsPerChunk": 5,
-    "cactiPerChunk": 10,
+    "spawnInCaves": false,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -0.33333333333333337,
+      "max": 0.4666666666666667
+    },
+    "genHumidity": {
+      "min": -1.2000000000000002,
+      "max": -0.4
+    },
+    "genContinentalness": {
+      "min": 0.10999999999999999,
+      "max": 0.91
+    },
+    "genErosion": {
+      "min": 0.09999999999999998,
+      "max": 0.9
+    },
+    "genWeirdness": {
+      "min": -0.33134344529679505,
+      "max": 0.468656554703205
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 28,
     "vanillaTreeType": "Mega pine trees",
     "treeType": 1,
     "minHeight": 2,
-    "maxWaterDepth": 0,
-    "treeStem": {
-      "value": "CUSTOM:TimskuLog"
-    },
-    "treeBranch": {
-      "value": "CUSTOM:TimskuLeaves"
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": "CUSTOM:Roboboxtnt"
-    },
+    "treeStem": "CUSTOM:TimskuLog",
+    "treeBranch": "CUSTOM:TimskuLeaves",
+    "treeVines": "",
+    "treeFruits": "CUSTOM:Roboboxtnt",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass",
+      "DefaultFlowers",
+      "DesertFeatures"
+    ],
     "spawnStronghold": true,
     "spawnMineshaft": true,
+    "spawnMineshaftMesa": false,
     "spawnPillagerOutpost": true,
     "villageType": "desert",
     "spawnWoodlandMansion": false,
     "spawnJungleTemple": false,
     "spawnDesertPyramid": false,
+    "spawnSwampHut": false,
     "spawnIgloo": false,
     "spawnOceanMonument": false,
     "spawnShipwreck": false,
+    "spawnShipwreckBeached": false,
+    "spawnBuriedTreasure": false,
     "oceanRuinType": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "NONE",
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Timi"
-        },
+        "entity": "CUSTOM:Timi",
         "minGroup": 1,
         "maxGroup": 4,
         "weight": 15,

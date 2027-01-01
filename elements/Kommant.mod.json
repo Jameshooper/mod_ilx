@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 0,
@@ -13,68 +13,65 @@
       {
         "type": "button",
         "data": {
+          "name": "button_rajah",
           "text": "rajah",
-          "onClick": {
-            "name": "Rajah"
-          },
+          "isUndecorated": false,
+          "onClick": "Rajah",
           "width": 50,
           "height": 20,
-          "name": "rajah",
           "x": 137,
-          "y": 48
+          "y": 48,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_sala",
           "text": "sala",
-          "onClick": {
-            "name": "Sala"
-          },
+          "isUndecorated": false,
+          "onClick": "Sala",
           "width": 45,
           "height": 20,
-          "name": "sala",
           "x": 140,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_timi",
           "text": "timi",
-          "onClick": {
-            "name": "Lil"
-          },
+          "isUndecorated": false,
+          "onClick": "Lil",
           "width": 45,
           "height": 20,
-          "name": "timi",
           "x": 140,
-          "y": 103
+          "y": 103,
+          "locked": false
         }
       },
       {
         "type": "textfield",
         "data": {
           "placeholder": "loi",
+          "name": "loi",
           "width": 120,
           "height": 20,
-          "name": "loi",
           "x": 152,
-          "y": 133
+          "y": 133,
+          "locked": false
         }
       }
     ],
-    "onOpen": {
-      "name": "KommantThisGUIIsOpened"
-    },
-    "onTick": {
-      "name": "KommantWhileThisGUIIsOpenTick"
-    },
+    "onOpen": "KommantThisGUIIsOpened",
+    "onTick": "KommantWhileThisGUIIsOpenTick",
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

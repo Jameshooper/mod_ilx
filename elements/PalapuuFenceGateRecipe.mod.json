@@ -1,45 +1,28 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:PalapuuPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:PalapuuPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      }
+      "",
+      "",
+      "",
+      "Items.STICK",
+      "CUSTOM:PalapuuPlanks",
+      "Items.STICK",
+      "Items.STICK",
+      "CUSTOM:PalapuuPlanks",
+      "Items.STICK"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:PalapuuFenceGate"
-    },
+    "recipeReturnStack": "CUSTOM:PalapuuFenceGate",
     "name": "palapuu_fence_gate_recipe",
     "namespace": "mod"
   }

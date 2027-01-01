@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "hamstra",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Hamaham"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.WATER_BUCKET"
-      },
-      {
-        "value": "CUSTOM:Hamaham"
-      },
-      {
-        "value": "Items.WATER_BUCKET"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Sillitikku"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Hamaham",
+      "",
+      "Items.WATER_BUCKET",
+      "CUSTOM:Hamaham",
+      "Items.WATER_BUCKET",
+      "",
+      "CUSTOM:Sillitikku",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Hamstrasword"
-    },
+    "recipeReturnStack": "CUSTOM:Hamstrasword",
     "name": "hamstaraswordrecipe",
     "namespace": "mod"
   }

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potioneffect",
   "definition": {
     "effectName": "Newkill 3",
@@ -9,12 +9,11 @@
       "falpha": 0.0
     },
     "isInstant": false,
-    "isBad": false,
-    "isBenefitical": false,
+    "mobEffectCategory": "NEUTRAL",
     "renderStatusInInventory": false,
     "renderStatusInHUD": false,
-    "onStarted": {
-      "name": "Newkill3PotionStartedapplied"
-    }
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "Newkill3PotionStartedapplied"
   }
 }

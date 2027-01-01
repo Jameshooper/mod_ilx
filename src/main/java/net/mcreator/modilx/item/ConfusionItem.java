@@ -1,60 +1,35 @@
-
 package net.mcreator.modilx.item;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.neoforged.neoforge.event.ModifyDefaultComponentsEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
 
-import net.minecraft.item.crafting.Ingredient;
-import net.minecraft.item.PickaxeItem;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.item.IItemTier;
+import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.tags.TagKey;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.core.component.DataComponents;
 
-import net.mcreator.modilx.itemgroup.IlxtuulsItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
+import net.mcreator.modilx.init.ModIlxModItems;
 
-@ModIlxModElements.ModElement.Tag
-public class ConfusionItem extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:confusion")
-	public static final Item block = null;
+@EventBusSubscriber
+public class ConfusionItem extends Item {
+	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_STONE_TOOL, 0, 4f, 0, 2, TagKey.create(Registries.ITEM, Identifier.parse("mod_ilx:confusion_repair_items")));
 
-	public ConfusionItem(ModIlxModElements instance) {
-		super(instance, 1144);
+	public ConfusionItem(Item.Properties properties) {
+		super(properties.pickaxe(TOOL_MATERIAL, 3f, -3f));
+	}
+
+	@SubscribeEvent
+	public static void modifyDefaultComponents(ModifyDefaultComponentsEvent event) {
+		event.modify(ModIlxModItems.CONFUSION.get(), (builder, _, _) -> builder.set(DataComponents.MAX_DAMAGE, null));
 	}
 
 	@Override
-	public void initElements() {
-		elements.items.add(() -> new PickaxeItem(new IItemTier() {
-			public int getMaxUses() {
-				return 0;
-			}
-
-			public float getEfficiency() {
-				return 4f;
-			}
-
-			public float getAttackDamage() {
-				return 2f;
-			}
-
-			public int getHarvestLevel() {
-				return 1;
-			}
-
-			public int getEnchantability() {
-				return 2;
-			}
-
-			public Ingredient getRepairMaterial() {
-				return Ingredient.EMPTY;
-			}
-		}, 1, -3f, new Item.Properties().group(IlxtuulsItemGroup.tab)) {
-			@Override
-			@OnlyIn(Dist.CLIENT)
-			public boolean hasEffect(ItemStack itemstack) {
-				return true;
-			}
-		}.setRegistryName("confusion"));
+	public boolean isFoil(ItemStack itemstack) {
+		return true;
 	}
 }

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "background": "minecraft:block/stone",
+    "icon": {
+      "id": "mod_ilx:susblock"
+    },
+    "title": {
+      "translate": "advancements.susadvance.title"
+    },
+    "description": {
+      "translate": "advancements.susadvance.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "susadvance_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 64
+  }
+}

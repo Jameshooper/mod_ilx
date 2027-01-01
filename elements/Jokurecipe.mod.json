@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:RUUTUNIIngot"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      },
-      {
-        "value": "CUSTOM:Beemium"
-      },
-      {
-        "value": "CUSTOM:Glovadust"
-      }
+      "CUSTOM:Glovadust",
+      "CUSTOM:Beemium",
+      "CUSTOM:Glovadust",
+      "CUSTOM:Beemium",
+      "CUSTOM:RUUTUNIIngot",
+      "CUSTOM:Beemium",
+      "CUSTOM:Glovadust",
+      "CUSTOM:Beemium",
+      "CUSTOM:Glovadust"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Joku"
-    },
+    "recipeReturnStack": "CUSTOM:Joku",
     "name": "jokurecipe",
     "namespace": "mod"
   }

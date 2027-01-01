@@ -1,34 +1,35 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "ancientrodtexture",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Ancient Rod",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "TOOLS"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Sword",
-    "harvestLevel": 1,
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 8.0,
     "usageCount": 40,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
-      {
-        "value": "CUSTOM:AncientStuff"
-      }
+      "CUSTOM:AncientStuff"
     ],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "AncientRodRightClickedInAir"
-    }
+    "onRightClickedInAir": "AncientRodRightClickedInAir"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "mod_ilx:beemium_block",
+    "b": "mod_ilx:glowelektroniikka",
+    "c": "mod_ilx:beemium",
+    "d": "mod_ilx:klova",
+    "e": "mod_ilx:commonblock",
+    "f": "mod_ilx:lyikgryystallytli"
+  },
+  "result": {
+    "id": "mod_ilx:elektroniikkapouta",
+    "count": 1
+  }
+}

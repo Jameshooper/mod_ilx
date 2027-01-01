@@ -1,58 +1,62 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Kaupunki"
-      },
-      {
-        "value": "CUSTOM:Vaarametsa"
-      },
-      {
-        "value": "plains"
-      },
-      {
-        "value": "forest"
-      },
-      {
-        "value": "taiga"
-      },
-      {
-        "value": "CUSTOM:Ohiobiome"
-      }
+      "CUSTOM:Kaupunki",
+      "CUSTOM:Vaarametsa",
+      "plains",
+      "forest",
+      "taiga",
+      "CUSTOM:Ohiobiome"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "fluidBlock": {
-      "value": "Blocks.FLOWING_LAVA"
-    },
+    "mainFillerBlock": "Blocks.GRASS",
+    "fluidBlock": "Blocks.FLOWING_LAVA",
+    "seaLevel": 63,
+    "generateOreVeins": true,
+    "generateAquifers": true,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
+    "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": false,
-    "isDark": true,
+    "ambientLight": 0.0,
     "doesWaterVaporize": false,
-    "sleepResult": "BED_EXPLODES",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": false,
     "hasSkyLight": true,
     "imitateOverworldBehaviour": false,
-    "onPlayerEntersDimension": {
-      "name": "OhioPlayerEntersDimension"
-    },
-    "portalFrame": {
-      "value": "Blocks.STRUCTURE_BLOCK"
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 0,
+    "maxMonsterSpawnLightLimit": 7,
+    "monsterSpawnBlockLightLimit": 0,
+    "onPlayerEntersDimension": "OhioPlayerEntersDimension",
+    "portalFrame": "Blocks.STRUCTURE_BLOCK",
+    "portalParticles": "CUSTOM:Kylmyjaa",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "best thing",
-    "igniterTab": {
-      "value": "CUSTOM:Hmmmmmmm"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "CUSTOM:Hmmmmmmm"
+    ],
     "texture": "oho",
     "portalTexture": "the_most_cursed_steve",
     "enablePortal": true

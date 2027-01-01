@@ -1,28 +1,18 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.potion.CooldownPotionEffect;
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class CooldownPotionStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure CooldownPotionStartedapplied!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-				.orElse(new ModIlxModVariables.PlayerVariables())).nocooldownn) {
-			if (entity instanceof LivingEntity) {
-				((LivingEntity) entity).removePotionEffect(CooldownPotionEffect.potion);
-			}
+		if (entity.getData(ModIlxModVariables.PLAYER_VARIABLES).nocooldownn) {
+			if (entity instanceof LivingEntity _entity)
+				_entity.removeEffect(ModIlxModMobEffects.COOLDOWN);
 		}
 	}
 }

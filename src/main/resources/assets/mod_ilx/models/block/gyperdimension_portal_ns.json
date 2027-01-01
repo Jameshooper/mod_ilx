@@ -1,7 +1,7 @@
 {
   "textures": {
-    "particle": "mod_ilx:blocks/wppoo",
-    "portal": "mod_ilx:blocks/wppoo"
+    "particle": "mod_ilx:block/wppoo",
+    "portal": "mod_ilx:block/wppoo"
   },
   "elements": [
     {

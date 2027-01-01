@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:vaarametsa",
+  "spawners": {
+    "type": "mod_ilx:pahatkadet",
+    "weight": 9,
+    "count": 1
+  }
+}

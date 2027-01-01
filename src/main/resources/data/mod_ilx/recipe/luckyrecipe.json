@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "bbb"
+  ],
+  "key": {
+    "a": "#minecraft:planks",
+    "b": "#minecraft:dirt",
+    "c": "mod_ilx:raha_010"
+  },
+  "result": {
+    "id": "mod_ilx:luckyblock",
+    "count": 1
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "potion",
   "definition": {
     "potionName": "Items",
@@ -8,10 +8,9 @@
     "arrowName": "Arrow of Items",
     "effects": [
       {
-        "effect": {
-          "value": "CUSTOM:Items"
-        },
+        "effect": "CUSTOM:Items",
         "duration": 3600,
+        "infinite": false,
         "amplifier": 0,
         "ambient": false,
         "showParticles": true

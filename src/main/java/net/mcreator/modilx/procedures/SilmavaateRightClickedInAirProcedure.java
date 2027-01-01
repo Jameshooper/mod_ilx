@@ -1,38 +1,23 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.inventory.EquipmentSlotType;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.item.SilmavaateItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class SilmavaateRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure SilmavaateRightClickedInAir!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
+		if (entity instanceof LivingEntity _living) {
+			_living.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ModIlxModItems.SILMAVAATE.get()));
 		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof LivingEntity) {
-			if (entity instanceof PlayerEntity)
-				((PlayerEntity) entity).inventory.armorInventory.set((int) 3, new ItemStack(SilmavaateItem.block));
-			else
-				((LivingEntity) entity).setItemStackToSlot(EquipmentSlotType.HEAD, new ItemStack(SilmavaateItem.block));
-			if (entity instanceof ServerPlayerEntity)
-				((ServerPlayerEntity) entity).inventory.markDirty();
-		}
-		if (entity instanceof PlayerEntity) {
-			ItemStack _stktoremove = new ItemStack(SilmavaateItem.block);
-			((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-					((PlayerEntity) entity).container.func_234641_j_());
+		if (entity instanceof Player _player) {
+			ItemStack _stktoremove = new ItemStack(ModIlxModItems.SILMAVAATE.get());
+			_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 		}
 	}
 }

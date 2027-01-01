@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ded",
+    "fbg"
+  ],
+  "key": {
+    "a": "mod_ilx:blagaimnumingot",
+    "b": "mod_ilx:elektrikkiyr",
+    "c": "minecraft:netherite_ingot",
+    "d": "minecraft:paper",
+    "e": "mod_ilx:reversium",
+    "f": "mod_ilx:hyhyliini",
+    "g": "mod_ilx:unobtainium"
+  },
+  "result": {
+    "id": "mod_ilx:uno_reverse",
+    "count": 1
+  }
+}

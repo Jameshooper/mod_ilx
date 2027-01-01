@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "mod_ilx:nakrium",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:nakriumn_sword",
+    "count": 1
+  }
+}

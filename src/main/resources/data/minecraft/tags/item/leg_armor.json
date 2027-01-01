@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:nakriumarmor_armor_leggings",
+    "mod_ilx:hyhyliiniarmor_leggings",
+    "mod_ilx:sytyr_leggings",
+    "mod_ilx:neonarmor_leggings",
+    "mod_ilx:itymarmor_leggings"
+  ]
+}

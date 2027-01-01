@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "mergemachine",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "CUSTOM:TitanIngot"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "CUSTOM:Unobtainium"
-      },
-      {
-        "value": "Items.IRON_INGOT"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      }
+      "Items.IRON_INGOT",
+      "CUSTOM:TitanIngot",
+      "Items.IRON_INGOT",
+      "Items.IRON_INGOT",
+      "CUSTOM:Unobtainium",
+      "Items.IRON_INGOT",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Blagaimnumingot"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Mergemakhine"
-    },
+    "recipeReturnStack": "CUSTOM:Mergemakhine",
     "name": "mergemachinerecipe",
     "namespace": "mod"
   }

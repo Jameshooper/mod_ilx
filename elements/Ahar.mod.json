@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": true,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha10000"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha10000"
-      },
-      {
-        "value": "CUSTOM:Raha10000"
-      },
-      {
-        "value": "CUSTOM:Raha10000"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha10000"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Raha10000",
+      "",
+      "CUSTOM:Raha10000",
+      "CUSTOM:Raha10000",
+      "CUSTOM:Raha10000",
+      "",
+      "CUSTOM:Raha10000",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Raha50000"
-    },
+    "recipeReturnStack": "CUSTOM:Raha50000",
     "name": "ahar",
     "namespace": "mod"
   }

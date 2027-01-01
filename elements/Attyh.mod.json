@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Lanayper"
-      },
-      {
-        "value": "CUSTOM:Lanayper"
-      },
-      {
-        "value": "CUSTOM:Lanayper"
-      },
-      {
-        "value": "CUSTOM:Lanayper"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Lanayper"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Lanayper",
+      "CUSTOM:Lanayper",
+      "CUSTOM:Lanayper",
+      "CUSTOM:Lanayper",
+      "",
+      "CUSTOM:Lanayper",
+      "",
+      "",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Sytyr.helmet"
-    },
+    "recipeReturnStack": "CUSTOM:Sytyr.helmet",
     "name": "attyh",
     "namespace": "mod"
   }

@@ -1,0 +1,13 @@
+{
+  "asset_id": "mod_ilx:ovelus",
+  "height": 4,
+  "width": 5,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.mod_ilx.ovelus.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.mod_ilx.ovelus.author"
+  }
+}

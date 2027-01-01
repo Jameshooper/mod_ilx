@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    " c ",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:yellow_dye",
+    "b": "minecraft:iron_ingot",
+    "c": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "mod_ilx:warnigsign",
+    "count": 1
+  }
+}

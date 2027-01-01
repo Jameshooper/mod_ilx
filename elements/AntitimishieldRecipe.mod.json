@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "Items.DIAMOND"
-      },
-      {
-        "value": "CUSTOM:Laika"
-      },
-      {
-        "value": "Items.DIAMOND"
-      },
-      {
-        "value": "CUSTOM:Timium"
-      },
-      {
-        "value": "CUSTOM:LocaTIMITIMITIMI"
-      },
-      {
-        "value": "CUSTOM:Timium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Timium"
-      },
-      {
-        "value": ""
-      }
+      "Items.DIAMOND",
+      "CUSTOM:Laika",
+      "Items.DIAMOND",
+      "CUSTOM:Timium",
+      "CUSTOM:LocaTIMITIMITIMI",
+      "CUSTOM:Timium",
+      "",
+      "CUSTOM:Timium",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:AntitimiShield"
-    },
+    "recipeReturnStack": "CUSTOM:AntitimiShield",
     "name": "antitimishield_recipe",
     "namespace": "mod"
   }

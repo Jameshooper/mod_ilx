@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:lola",
+    "b": "mod_ilx:beemium",
+    "c": "#minecraft:planks"
+  },
+  "result": {
+    "id": "mod_ilx:gate",
+    "count": 4
+  }
+}

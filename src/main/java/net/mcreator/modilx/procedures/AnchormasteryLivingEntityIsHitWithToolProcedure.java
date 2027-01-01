@@ -1,42 +1,27 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collections;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.core.component.DataComponents;
 
 public class AnchormasteryLivingEntityIsHitWithToolProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure AnchormasteryLivingEntityIsHitWithTool!");
+	public static void execute(Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure AnchormasteryLivingEntityIsHitWithTool!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
 		double dx = 0;
 		double dy = 0;
 		double dz = 0;
-		if (itemstack.getOrCreateTag().getBoolean("flingSet")) {
+		if (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBooleanOr("flingSet", false)) {
 			{
 				Entity _ent = entity;
-				_ent.setPositionAndUpdate((itemstack.getOrCreateTag().getDouble("flingX")), (itemstack.getOrCreateTag().getDouble("flingY")),
-						(itemstack.getOrCreateTag().getDouble("flingZ")));
-				if (_ent instanceof ServerPlayerEntity) {
-					((ServerPlayerEntity) _ent).connection.setPlayerLocation((itemstack.getOrCreateTag().getDouble("flingX")),
-							(itemstack.getOrCreateTag().getDouble("flingY")), (itemstack.getOrCreateTag().getDouble("flingZ")), _ent.rotationYaw,
-							_ent.rotationPitch, Collections.emptySet());
-				}
+				double _tx = (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingX", 0));
+				double _ty = (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingY", 0));
+				double _tz = (itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDoubleOr("flingZ", 0));
+				_ent.teleportTo(_tx, _ty, _tz);
+				if (_ent instanceof ServerPlayer _serverPlayer)
+					_serverPlayer.connection.teleport(_tx, _ty, _tz, _ent.getYRot(), _ent.getXRot());
 			}
 		}
 	}

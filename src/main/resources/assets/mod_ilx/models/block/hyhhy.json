@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/vg",
-    "up": "mod_ilx:blocks/vg",
-    "north": "mod_ilx:blocks/vg",
-    "east": "mod_ilx:blocks/vg",
-    "south": "mod_ilx:blocks/vg",
-    "west": "mod_ilx:blocks/vg",
-    "particle": "mod_ilx:blocks/vg"
+    "down": "mod_ilx:block/vg",
+    "up": "mod_ilx:block/vg",
+    "north": "mod_ilx:block/vg",
+    "east": "mod_ilx:block/vg",
+    "south": "mod_ilx:block/vg",
+    "west": "mod_ilx:block/vg",
+    "particle": "mod_ilx:block/vg"
   }
 }

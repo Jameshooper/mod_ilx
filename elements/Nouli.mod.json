@@ -1,9 +1,11 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "painting",
   "definition": {
     "texture": "nuoloii.png",
     "width": 16,
-    "height": 16
+    "height": 16,
+    "title": "Nouli",
+    "author": "Unknown"
   }
 }

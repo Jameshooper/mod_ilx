@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -16,48 +16,53 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 297,
-          "y": 178
+          "y": 178,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_gydiis",
           "text": "gydiis",
-          "onClick": {
-            "name": "Badge10"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge10",
           "width": 55,
           "height": 20,
-          "name": "gydiis",
           "x": 95,
-          "y": 44
+          "y": 44,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_effect_remix",
           "text": "effect remix",
-          "onClick": {
-            "name": "Badge11"
-          },
+          "isUndecorated": false,
+          "onClick": "Badge11",
           "width": 85,
           "height": 20,
-          "name": "effect remix",
           "x": 94,
-          "y": 67
+          "y": 67,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

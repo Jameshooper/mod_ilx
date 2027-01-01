@@ -1,8 +1,9 @@
 {
   "parent": "block/slab",
   "textures": {
-    "bottom": "mod_ilx:blocks/blood_planks",
-    "top": "mod_ilx:blocks/blood_planks",
-    "side": "mod_ilx:blocks/blood_planks"
+    "particle": "mod_ilx:block/blood_planks",
+    "bottom": "mod_ilx:block/blood_planks",
+    "top": "mod_ilx:block/blood_planks",
+    "side": "mod_ilx:block/blood_planks"
   }
 }

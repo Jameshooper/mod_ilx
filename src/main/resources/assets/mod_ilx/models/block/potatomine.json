@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/potatomine",
   "textures": {
-    "all": "mod_ilx:blocks/potatttttttttttttt",
-    "particle": "mod_ilx:blocks/potatttttttttttttt",
-    "0": "mod_ilx:blocks/potatttttttttttttt"
+    "all": "mod_ilx:block/potatttttttttttttt",
+    "particle": "mod_ilx:block/potatttttttttttttt",
+    "0": "mod_ilx:block/potatttttttttttttt"
   }
 }

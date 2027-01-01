@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mod_ilx:kaupunki",
+    "mod_ilx:vaarametsa",
+    "plains",
+    "forest",
+    "taiga",
+    "mod_ilx:ohiobiome"
+  ],
+  "features": "mod_ilx:sus_feature",
+  "step": "surface_structures"
+}

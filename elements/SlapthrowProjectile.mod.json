@@ -1,0 +1,19 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "Items.ARROW",
+    "showParticles": false,
+    "actionSound": "",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 2.0,
+    "damage": 1.0,
+    "knockback": 3,
+    "entityModel": "Default",
+    "customModelTexture": "slapper2000.png",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5
+  }
+}

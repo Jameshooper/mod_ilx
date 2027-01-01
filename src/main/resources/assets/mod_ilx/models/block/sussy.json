@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/bestthingeverr",
-    "up": "mod_ilx:blocks/bestthingeverr",
-    "north": "mod_ilx:blocks/bestthingeverr",
-    "east": "mod_ilx:blocks/bestthingeverr",
-    "south": "mod_ilx:blocks/bestthingeverr",
-    "west": "mod_ilx:blocks/bestthingeverr",
-    "particle": "mod_ilx:blocks/bestthingeverr"
+    "down": "mod_ilx:block/bestthingeverr",
+    "up": "mod_ilx:block/bestthingeverr",
+    "north": "mod_ilx:block/bestthingeverr",
+    "east": "mod_ilx:block/bestthingeverr",
+    "south": "mod_ilx:block/bestthingeverr",
+    "west": "mod_ilx:block/bestthingeverr",
+    "particle": "mod_ilx:block/bestthingeverr"
   }
 }

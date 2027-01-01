@@ -1,45 +1,33 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.inventory.container.Slot;
-import net.minecraft.inventory.container.Container;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.item.Raha5Item;
-import net.mcreator.modilx.item.NaamanruokaItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.function.Supplier;
-import java.util.Map;
+import net.mcreator.modilx.init.ModIlxModMenus;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class SauleuskauppaProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Sauleuskauppa!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if ((entity instanceof PlayerEntity) ? ((PlayerEntity) entity).inventory.hasItemStack(new ItemStack(Raha5Item.block)) : false) {
-			if (entity instanceof PlayerEntity) {
-				Container _current = ((PlayerEntity) entity).openContainer;
-				if (_current instanceof Supplier) {
-					Object invobj = ((Supplier) _current).get();
-					if (invobj instanceof Map) {
-						ItemStack _setstack = new ItemStack(NaamanruokaItem.block);
-						_setstack.setCount((int) 1);
-						((Slot) ((Map) invobj).get((int) (3))).putStack(_setstack);
-						_current.detectAndSendChanges();
-					}
-				}
+		if (hasEntityInInventory(entity, new ItemStack(ModIlxModItems.RAHA_5.get()))) {
+			if (entity instanceof Player _player && _player.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu) {
+				ItemStack _setstack1 = new ItemStack(ModIlxModItems.NAAMANRUOKA.get()).copy();
+				_setstack1.setCount(1);
+				_menu.getSlots().get(3).set(_setstack1);
+				_player.containerMenu.broadcastChanges();
 			}
-			if (entity instanceof PlayerEntity) {
-				ItemStack _stktoremove = new ItemStack(Raha5Item.block);
-				((PlayerEntity) entity).inventory.func_234564_a_(p -> _stktoremove.getItem() == p.getItem(), (int) 1,
-						((PlayerEntity) entity).container.func_234641_j_());
+			if (entity instanceof Player _player) {
+				ItemStack _stktoremove = new ItemStack(ModIlxModItems.RAHA_5.get());
+				_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 			}
 		}
+	}
+
+	private static boolean hasEntityInInventory(Entity entity, ItemStack itemstack) {
+		if (entity instanceof Player player)
+			return player.getInventory().contains(stack -> !stack.isEmpty() && ItemStack.isSameItem(stack, itemstack));
+		return false;
 	}
 }

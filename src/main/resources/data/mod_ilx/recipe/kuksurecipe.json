@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mod_ilx:poopblock",
+    "minecraft:bone_meal",
+    "mod_ilx:raha_10",
+    "mod_ilx:kirsikka_2"
+  ],
+  "result": {
+    "id": "mod_ilx:kuksu_boots",
+    "count": 1
+  }
+}

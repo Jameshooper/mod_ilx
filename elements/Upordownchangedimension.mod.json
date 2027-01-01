@@ -1,47 +1,61 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "CUSTOM:Baaad"
-      }
+      "CUSTOM:Baaad"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "Blocks.COAL_BLOCK"
-    },
-    "fluidBlock": {
-      "value": "CUSTOM:Asvaltti"
-    },
+    "mainFillerBlock": "Blocks.COAL_BLOCK",
+    "fluidBlock": "CUSTOM:Asvaltti",
+    "seaLevel": 63,
+    "generateOreVeins": true,
+    "generateAquifers": true,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
     "airColor": {
       "value": -16777216,
       "falpha": 0.0
     },
+    "sunHeightAffectsFog": false,
     "canRespawnHere": false,
     "hasFog": true,
-    "isDark": true,
+    "ambientLight": 0.0,
     "doesWaterVaporize": false,
-    "sleepResult": "BED_EXPLODES",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": false,
     "hasSkyLight": false,
     "imitateOverworldBehaviour": false,
-    "onPlayerEntersDimension": {
-      "name": "UpordownchangedimensionPlayerEntersDimension"
-    },
-    "portalFrame": {
-      "value": ""
-    },
-    "portalParticles": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 0,
+    "maxMonsterSpawnLightLimit": 7,
+    "monsterSpawnBlockLightLimit": 0,
+    "onPlayerEntersDimension": "UpordownchangedimensionPlayerEntersDimension",
+    "portalFrame": "",
+    "portalParticles": "CUSTOM:Kylmyjaa",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Upordownchangedimension Portal Igniter",
-    "igniterTab": {
-      "value": "TOOLS"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "TOOLS"
+    ],
     "texture": "",
     "portalTexture": "",
     "enablePortal": false

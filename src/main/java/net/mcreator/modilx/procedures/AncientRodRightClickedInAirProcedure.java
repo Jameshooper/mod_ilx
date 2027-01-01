@@ -1,173 +1,71 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
-
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.particles.ParticleTypes;
-import net.minecraft.nbt.CompoundNBT;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.monster.HuskEntity;
-import net.minecraft.entity.SpawnReason;
-import net.minecraft.entity.MobEntity;
-import net.minecraft.entity.ILivingEntityData;
-import net.minecraft.entity.EntityType;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.core.BlockPos;
 
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Random;
-import java.util.Map;
-
 public class AncientRodRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure AncientRodRightClickedInAir!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity, ItemStack itemstack) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure AncientRodRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure AncientRodRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure AncientRodRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure AncientRodRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure AncientRodRightClickedInAir!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if (entity instanceof PlayerEntity && !((PlayerEntity) entity).getCooldownTracker().hasCooldown(itemstack.getItem())) {
-			if (entity instanceof PlayerEntity)
-				((PlayerEntity) entity).getCooldownTracker().setCooldown(itemstack.getItem(), (int) 100);
-			{
-				ItemStack _ist = itemstack;
-				if (_ist.attemptDamageItem((int) 10, new Random(), null)) {
-					_ist.shrink(1);
-					_ist.setDamage(0);
+		if (entity instanceof net.minecraft.world.entity.player.Player _p && !_p.getCooldowns().isOnCooldown(itemstack)) {
+			if (entity instanceof Player _player)
+				_player.getCooldowns().addCooldown(itemstack, 100);
+			if (world instanceof ServerLevel _level) {
+				itemstack.hurtAndBreak(10, _level, null, _stkprov -> {
+				});
+			}
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.end_portal.spawn")), SoundSource.NEUTRAL, 1, 1);
+				} else {
+					_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.end_portal.spawn")), SoundSource.NEUTRAL, 1, 1, false);
 				}
 			}
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(x, y, z),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.end_portal.spawn")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1);
-			} else {
-				((World) world).playSound(x, y, z,
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.end_portal.spawn")),
-						SoundCategory.NEUTRAL, (float) 1, (float) 1, false);
-			}
-			if (world instanceof ServerWorld) {
-				((ServerWorld) world).spawnParticle(ParticleTypes.ENCHANT, x, y, z, (int) 15, 3, 3, 3, 0.1);
-			}
-			new Object() {
-				private int ticks = 0;
-				private float waitTicks;
-				private IWorld world;
-
-				public void start(IWorld world, int waitTicks) {
-					this.waitTicks = waitTicks;
-					MinecraftForge.EVENT_BUS.register(this);
-					this.world = world;
-				}
-
-				@SubscribeEvent
-				public void tick(TickEvent.ServerTickEvent event) {
-					if (event.phase == TickEvent.Phase.END) {
-						this.ticks += 1;
-						if (this.ticks >= this.waitTicks)
-							run();
+			if (world instanceof ServerLevel _level)
+				_level.sendParticles(ParticleTypes.ENCHANT, x, y, z, 15, 3, 3, 3, 0.1);
+			ModIlxMod.queueServerWork(40, () -> {
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.POOF, (x + 2), (y + 2), (z + 2), 3, 0.5, 0.5, 0.5, 0.1);
+				if (world instanceof ServerLevel _level) {
+					Entity entityToSpawn = EntityTypes.HUSK.spawn(_level, BlockPos.containing(x + 2, y + 2, z + 2), EntitySpawnReason.MOB_SUMMONED);
+					if (entityToSpawn != null) {
 					}
 				}
-
-				private void run() {
-					if (world instanceof ServerWorld) {
-						((ServerWorld) world).spawnParticle(ParticleTypes.POOF, (x + 2), (y + 2), (z + 2), (int) 3, 0.5, 0.5, 0.5, 0.1);
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.POOF, (x - 2), (y + 2), (z + 2), 3, 0.5, 0.5, 0.5, 0.1);
+				if (world instanceof ServerLevel _level) {
+					Entity entityToSpawn = EntityTypes.HUSK.spawn(_level, BlockPos.containing(x - 2, y + 2, z + 2), EntitySpawnReason.MOB_SUMMONED);
+					if (entityToSpawn != null) {
 					}
-					if (world instanceof ServerWorld) {
-						Entity entityToSpawn = new HuskEntity(EntityType.HUSK, (World) world);
-						entityToSpawn.setLocationAndAngles((x + 2), (y + 2), (z + 2), (float) 0, (float) 0);
-						entityToSpawn.setRenderYawOffset((float) 0);
-						entityToSpawn.setRotationYawHead((float) 0);
-						if (entityToSpawn instanceof MobEntity)
-							((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world,
-									world.getDifficultyForLocation(entityToSpawn.getPosition()), SpawnReason.MOB_SUMMONED, (ILivingEntityData) null,
-									(CompoundNBT) null);
-						world.addEntity(entityToSpawn);
-					}
-					if (world instanceof ServerWorld) {
-						((ServerWorld) world).spawnParticle(ParticleTypes.POOF, (x - 2), (y + 2), (z + 2), (int) 3, 0.5, 0.5, 0.5, 0.1);
-					}
-					if (world instanceof ServerWorld) {
-						Entity entityToSpawn = new HuskEntity(EntityType.HUSK, (World) world);
-						entityToSpawn.setLocationAndAngles((x - 2), (y + 2), (z + 2), (float) 0, (float) 0);
-						entityToSpawn.setRenderYawOffset((float) 0);
-						entityToSpawn.setRotationYawHead((float) 0);
-						if (entityToSpawn instanceof MobEntity)
-							((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world,
-									world.getDifficultyForLocation(entityToSpawn.getPosition()), SpawnReason.MOB_SUMMONED, (ILivingEntityData) null,
-									(CompoundNBT) null);
-						world.addEntity(entityToSpawn);
-					}
-					if (world instanceof ServerWorld) {
-						((ServerWorld) world).spawnParticle(ParticleTypes.POOF, (x - 2), (y + 2), (z - 2), (int) 3, 0.5, 0.5, 0.5, 0.1);
-					}
-					if (world instanceof ServerWorld) {
-						Entity entityToSpawn = new HuskEntity(EntityType.HUSK, (World) world);
-						entityToSpawn.setLocationAndAngles((x - 2), (y + 2), (z - 2), (float) 0, (float) 0);
-						entityToSpawn.setRenderYawOffset((float) 0);
-						entityToSpawn.setRotationYawHead((float) 0);
-						if (entityToSpawn instanceof MobEntity)
-							((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world,
-									world.getDifficultyForLocation(entityToSpawn.getPosition()), SpawnReason.MOB_SUMMONED, (ILivingEntityData) null,
-									(CompoundNBT) null);
-						world.addEntity(entityToSpawn);
-					}
-					if (world instanceof ServerWorld) {
-						((ServerWorld) world).spawnParticle(ParticleTypes.POOF, (x + 2), (y + 2), (z - 2), (int) 3, 0.5, 0.5, 0.5, 0.1);
-					}
-					if (world instanceof ServerWorld) {
-						Entity entityToSpawn = new HuskEntity(EntityType.HUSK, (World) world);
-						entityToSpawn.setLocationAndAngles((x + 2), (y + 2), (z - 2), (float) 0, (float) 0);
-						entityToSpawn.setRenderYawOffset((float) 0);
-						entityToSpawn.setRotationYawHead((float) 0);
-						if (entityToSpawn instanceof MobEntity)
-							((MobEntity) entityToSpawn).onInitialSpawn((ServerWorld) world,
-									world.getDifficultyForLocation(entityToSpawn.getPosition()), SpawnReason.MOB_SUMMONED, (ILivingEntityData) null,
-									(CompoundNBT) null);
-						world.addEntity(entityToSpawn);
-					}
-					MinecraftForge.EVENT_BUS.unregister(this);
 				}
-			}.start(world, (int) 40);
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.POOF, (x - 2), (y + 2), (z - 2), 3, 0.5, 0.5, 0.5, 0.1);
+				if (world instanceof ServerLevel _level) {
+					Entity entityToSpawn = EntityTypes.HUSK.spawn(_level, BlockPos.containing(x - 2, y + 2, z - 2), EntitySpawnReason.MOB_SUMMONED);
+					if (entityToSpawn != null) {
+					}
+				}
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.POOF, (x + 2), (y + 2), (z - 2), 3, 0.5, 0.5, 0.5, 0.1);
+				if (world instanceof ServerLevel _level) {
+					Entity entityToSpawn = EntityTypes.HUSK.spawn(_level, BlockPos.containing(x + 2, y + 2, z - 2), EntitySpawnReason.MOB_SUMMONED);
+					if (entityToSpawn != null) {
+					}
+				}
+			});
 		}
 	}
 }

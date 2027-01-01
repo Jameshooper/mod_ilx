@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/matto",
   "textures": {
-    "all": "mod_ilx:blocks/matto",
-    "particle": "mod_ilx:blocks/matto",
-    "0": "mod_ilx:blocks/matto"
+    "all": "mod_ilx:block/matto",
+    "particle": "mod_ilx:block/matto",
+    "0": "mod_ilx:block/matto"
   }
 }

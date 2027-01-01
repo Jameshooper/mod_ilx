@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 4,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      },
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      },
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      },
-      {
-        "value": "CUSTOM:TohkowoodPlanks"
-      }
+      "CUSTOM:TohkowoodPlanks",
+      "",
+      "",
+      "CUSTOM:TohkowoodPlanks",
+      "CUSTOM:TohkowoodPlanks",
+      "",
+      "CUSTOM:TohkowoodPlanks",
+      "CUSTOM:TohkowoodPlanks",
+      "CUSTOM:TohkowoodPlanks"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:TohkowoodStairs"
-    },
+    "recipeReturnStack": "CUSTOM:TohkowoodStairs",
     "name": "tohkowood_stairs_recipe",
     "namespace": "mod"
   }

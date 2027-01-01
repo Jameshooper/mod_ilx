@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "jungle",
+    "sparse_jungle"
+  ],
+  "spawners": {
+    "type": "mod_ilx:brazilentity",
+    "weight": 4,
+    "count": 1
+  }
+}

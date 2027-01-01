@@ -1,7 +1,7 @@
 {
   "parent": "block/crop",
   "textures": {
-    "crop": "mod_ilx:blocks/dfgdg",
-    "particle": "mod_ilx:blocks/dfgdg"
+    "crop": "mod_ilx:block/dfgdg",
+    "particle": "mod_ilx:block/dfgdg"
   }
 }

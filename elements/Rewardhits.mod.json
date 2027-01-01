@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -16,277 +16,318 @@
           "inputLimit": {
             "value": ""
           },
+          "disablePlacement": {
+            "fixedValue": false
+          },
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 297,
-          "y": 178
+          "y": 178,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_flash",
           "text": "flash",
-          "onClick": {
-            "name": "Onhits1000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhits1000",
           "width": 50,
           "height": 20,
-          "name": "flash",
           "x": 85,
-          "y": 95
+          "y": 95,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "1000",
+          "name": "label_1000",
+          "text": {
+            "fixedValue": "1000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "1000",
+          "hasShadow": false,
           "x": 141,
-          "y": 101
+          "y": 101,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_dice",
           "text": "dice",
-          "onClick": {
-            "name": "Onhits250"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhits250",
           "width": 45,
           "height": 20,
-          "name": "dice",
           "x": 88,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_stun",
           "text": "stun",
-          "onClick": {
-            "name": "Onhit1500"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit1500",
           "width": 45,
           "height": 20,
-          "name": "stun",
           "x": 176,
-          "y": 44
+          "y": 44,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_magnet",
           "text": "magnet",
-          "onClick": {
-            "name": "Onhit50"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit50",
           "width": 55,
           "height": 20,
-          "name": "magnet",
           "x": 85,
-          "y": 44
+          "y": 44,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_rng",
           "text": "RNG",
-          "onClick": {
-            "name": "Onhit2000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit2000",
           "width": 40,
           "height": 20,
-          "name": "RNG",
           "x": 180,
-          "y": 70
+          "y": 70,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "1500",
+          "name": "label_1500",
+          "text": {
+            "fixedValue": "1500"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "1500",
+          "hasShadow": false,
           "x": 229,
-          "y": 49
+          "y": 49,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "2000",
+          "name": "label_2000",
+          "text": {
+            "fixedValue": "2000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "2000",
+          "hasShadow": false,
           "x": 230,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "250",
+          "name": "label_250",
+          "text": {
+            "fixedValue": "250"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "250",
+          "hasShadow": false,
           "x": 143,
-          "y": 74
+          "y": 74,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "50",
+          "name": "label_50",
+          "text": {
+            "fixedValue": "50"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "50",
+          "hasShadow": false,
           "x": 146,
-          "y": 48
+          "y": 48,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_swapper",
           "text": "swapper",
-          "onClick": {
-            "name": "Onhit2500"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit2500",
           "width": 60,
           "height": 20,
-          "name": "swapper",
           "x": 170,
-          "y": 95
+          "y": 95,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "2500",
+          "name": "label_2500",
+          "text": {
+            "fixedValue": "2500"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "2500",
+          "hasShadow": false,
           "x": 232,
-          "y": 98
+          "y": 98,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_empty",
           "text": ">",
-          "onClick": {
-            "name": "Nextqui2"
-          },
+          "isUndecorated": false,
+          "onClick": "Nextqui2",
           "width": 30,
           "height": 20,
-          "name": ">",
           "x": 356,
-          "y": 101
+          "y": 101,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_slow",
           "text": "slow",
-          "onClick": {
-            "name": "Onhit3000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit3000",
           "width": 45,
           "height": 20,
-          "name": "slow",
           "x": 260,
-          "y": 44
+          "y": 44,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "3000",
+          "name": "label_3000",
+          "text": {
+            "fixedValue": "3000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "3000",
+          "hasShadow": false,
           "x": 307,
-          "y": 46
+          "y": 46,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_stop",
           "text": "stop",
-          "onClick": {
-            "name": "Onhit4000"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit4000",
           "width": 45,
           "height": 20,
-          "name": "stop",
           "x": 262,
-          "y": 95
+          "y": 95,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "4000",
+          "name": "label_4000",
+          "text": {
+            "fixedValue": "4000"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "4000",
+          "hasShadow": false,
           "x": 310,
-          "y": 100
+          "y": 100,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_up_or_down",
           "text": "up or down",
-          "onClick": {
-            "name": "Onhit3500"
-          },
+          "isUndecorated": false,
+          "onClick": "Onhit3500",
           "width": 65,
           "height": 20,
-          "name": "up or down",
           "x": 252,
-          "y": 71
+          "y": 71,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "3500",
+          "name": "label_3500",
+          "text": {
+            "fixedValue": "3500"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "3500",
+          "hasShadow": false,
           "x": 320,
-          "y": 75
+          "y": 75,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

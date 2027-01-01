@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#forge:blood_log"
+  ],
+  "result": {
+    "id": "mod_ilx:blood_planks",
+    "count": 4
+  }
+}

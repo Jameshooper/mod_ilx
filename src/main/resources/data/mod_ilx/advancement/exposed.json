@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:eludeblock"
+    },
+    "title": {
+      "translate": "advancements.exposed.title"
+    },
+    "description": {
+      "translate": "advancements.exposed.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "exposed_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:slapbatleswhhaaat"
+}

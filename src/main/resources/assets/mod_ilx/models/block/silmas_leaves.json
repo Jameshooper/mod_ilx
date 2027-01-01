@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/silmas_leaves",
-    "up": "mod_ilx:blocks/silmas_leaves",
-    "north": "mod_ilx:blocks/silmas_leaves",
-    "east": "mod_ilx:blocks/silmas_leaves",
-    "south": "mod_ilx:blocks/silmas_leaves",
-    "west": "mod_ilx:blocks/silmas_leaves",
-    "particle": "mod_ilx:blocks/silmas_leaves"
+    "down": "mod_ilx:block/silmas_leaves",
+    "up": "mod_ilx:block/silmas_leaves",
+    "north": "mod_ilx:block/silmas_leaves",
+    "east": "mod_ilx:block/silmas_leaves",
+    "south": "mod_ilx:block/silmas_leaves",
+    "west": "mod_ilx:block/silmas_leaves",
+    "particle": "mod_ilx:block/silmas_leaves"
   }
 }

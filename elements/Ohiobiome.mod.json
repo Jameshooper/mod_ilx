@@ -1,15 +1,15 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "biome",
   "definition": {
     "name": "Ohiobiome",
-    "groundBlock": {
-      "value": "Blocks.GRASS"
-    },
-    "undergroundBlock": {
-      "value": "Blocks.DEAD_BUBBLE_CORAL_BLOCK"
-    },
+    "groundBlock": "Blocks.GRASS",
+    "undergroundBlock": "Blocks.DEAD_BUBBLE_CORAL_BLOCK",
     "airColor": {
+      "value": -13421773,
+      "falpha": 0.0
+    },
+    "fogColor": {
       "value": -13421773,
       "falpha": 0.0
     },
@@ -25,63 +25,58 @@
       "value": -205,
       "falpha": 0.0
     },
-    "ambientSound": {
-      "value": "CUSTOM:oof"
-    },
-    "additionsSound": {
-      "value": "CUSTOM:oof"
-    },
-    "music": {
-      "value": "CUSTOM:oof"
-    },
-    "moodSound": {
-      "value": "CUSTOM:oof"
-    },
+    "ambientSound": "CUSTOM:oof",
+    "additionsSound": "CUSTOM:oof",
+    "music": "CUSTOM:oof",
+    "moodSound": "CUSTOM:oof",
     "moodSoundDelay": 6000,
     "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
+    "particleToSpawn": "CUSTOM:Kylmyjaa",
     "particlesProbability": 0.5,
-    "biomeCategory": "NONE",
     "rainingPossibility": 0.4,
     "temperature": 0.6,
-    "baseHeight": 0.1,
-    "heightVariation": 0.2,
     "spawnBiome": false,
-    "spawnBiomeNether": false,
     "spawnInCaves": false,
-    "biomeWeight": 55,
-    "biomeDictionaryTypes": [
-      "SNOWY",
-      "DRY",
-      "MODIFIED"
-    ],
-    "grassPerChunk": 9,
-    "seagrassPerChunk": 0,
-    "flowersPerChunk": 4,
-    "mushroomsPerChunk": 0,
-    "bigMushroomsChunk": 0,
-    "sandPatchesPerChunk": 0,
-    "gravelPatchesPerChunk": 0,
-    "reedsPerChunk": 0,
-    "cactiPerChunk": 0,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": -1.0333333333333334,
+      "max": 1.1666666666666667
+    },
+    "genHumidity": {
+      "min": -1.3,
+      "max": 0.9000000000000001
+    },
+    "genContinentalness": {
+      "min": -0.5900000000000001,
+      "max": 1.61
+    },
+    "genErosion": {
+      "min": -0.30000000000000004,
+      "max": 1.9000000000000001
+    },
+    "genWeirdness": {
+      "min": -0.9393189332915035,
+      "max": 1.2606810667084967
+    },
+    "genDepth": {
+      "min": 0.2,
+      "max": 0.9
+    },
     "treesPerChunk": 10,
     "vanillaTreeType": "Birch trees",
     "treeType": 0,
     "minHeight": 7,
-    "treeStem": {
-      "value": ""
-    },
-    "treeBranch": {
-      "value": ""
-    },
-    "treeVines": {
-      "value": ""
-    },
-    "treeFruits": {
-      "value": ""
-    },
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "FrozenTopLayer",
+      "ForestGrass",
+      "DefaultFlowers"
+    ],
     "spawnStronghold": true,
     "spawnMineshaft": true,
     "spawnMineshaftMesa": false,
@@ -102,34 +97,23 @@
     "spawnBastionRemnant": false,
     "spawnEndCity": false,
     "spawnRuinedPortal": "NONE",
-    "defaultFeatures": [
-      "Caves",
-      "Ores",
-      "FrozenTopLayer"
-    ],
     "spawnEntries": [
       {
-        "entity": {
-          "value": "CUSTOM:Longpoop"
-        },
+        "entity": "CUSTOM:Longpoop",
         "minGroup": 1,
         "maxGroup": 3,
         "weight": 10,
         "spawnType": "monster"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Amogus"
-        },
+        "entity": "CUSTOM:Amogus",
         "minGroup": 4,
         "maxGroup": 4,
         "weight": 20,
         "spawnType": "creature"
       },
       {
-        "entity": {
-          "value": "CUSTOM:Impostor"
-        },
+        "entity": "CUSTOM:Impostor",
         "minGroup": 1,
         "maxGroup": 2,
         "weight": 8,

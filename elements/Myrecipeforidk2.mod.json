@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "flash",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.ARROW"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Blocks.CONCRETE#14"
-      },
-      {
-        "value": "CUSTOM:Salama"
-      },
-      {
-        "value": "Blocks.CONCRETE#14"
-      },
-      {
-        "value": "Blocks.CONCRETE#14"
-      },
-      {
-        "value": "CUSTOM:Blackliquidblock"
-      },
-      {
-        "value": "Blocks.CONCRETE#14"
-      }
+      "",
+      "Items.ARROW",
+      "",
+      "Blocks.CONCRETE#14",
+      "CUSTOM:Salama",
+      "Blocks.CONCRETE#14",
+      "Blocks.CONCRETE#14",
+      "CUSTOM:Blackliquidblock",
+      "Blocks.CONCRETE#14"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Flash"
-    },
+    "recipeReturnStack": "CUSTOM:Flash",
     "name": "myrecipeforidk_2",
     "namespace": "mod"
   }

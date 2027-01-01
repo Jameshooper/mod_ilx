@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "particle",
   "definition": {
     "texture": "jarkytys.png",
@@ -7,7 +7,10 @@
     "frameDuration": 1,
     "width": 0.6,
     "height": 0.6,
-    "scale": 3.0,
+    "scale": {
+      "fixedValue": 3.0
+    },
+    "fixedScale": false,
     "speedFactor": 0.1,
     "gravity": 0.0,
     "maxAge": 50,
@@ -16,6 +19,7 @@
     "angularAcceleration": 0.0,
     "canCollide": true,
     "alwaysShow": false,
+    "emissiveRendering": false,
     "renderType": "OPAQUE"
   }
 }

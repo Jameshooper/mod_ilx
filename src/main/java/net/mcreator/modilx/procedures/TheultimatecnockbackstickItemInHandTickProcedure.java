@@ -1,24 +1,14 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.enchantment.Enchantments;
-import net.minecraft.enchantment.EnchantmentHelper;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.core.registries.Registries;
 
 public class TheultimatecnockbackstickItemInHandTickProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure TheultimatecnockbackstickItemInHandTick!");
-			return;
-		}
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		if (!(EnchantmentHelper.getEnchantmentLevel(Enchantments.KNOCKBACK, itemstack) != 0)) {
-			(itemstack).addEnchantment(Enchantments.KNOCKBACK, (int) 100);
+	public static void execute(LevelAccessor world, ItemStack itemstack) {
+		if (!(itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK)) != 0)) {
+			itemstack.enchant(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.KNOCKBACK), 100);
 		}
 	}
 }

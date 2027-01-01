@@ -1,6 +1,7 @@
 {
   "pack": {
-    "description": "mod_ilx mod resources",
-    "pack_format": 6
+    "min_format": 121.0,
+    "max_format": 121.0,
+    "description": ""
   }
 }

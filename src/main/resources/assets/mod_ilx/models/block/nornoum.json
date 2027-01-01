@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/vaarapuska1",
   "textures": {
-    "all": "mod_ilx:blocks/vaarapuska____texture",
-    "particle": "mod_ilx:blocks/vaarapuska____texture",
-    "0": "mod_ilx:blocks/vaarapuska____texture"
+    "all": "mod_ilx:block/vaarapuska____texture",
+    "particle": "mod_ilx:block/vaarapuska____texture",
+    "0": "mod_ilx:block/vaarapuska____texture"
   }
 }

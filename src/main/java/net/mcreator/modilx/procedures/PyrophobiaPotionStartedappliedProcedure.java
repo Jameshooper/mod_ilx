@@ -1,83 +1,20 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
-import net.minecraft.world.IWorld;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.PyrophobiaPotionEffect;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Map;
-import java.util.Collection;
-
 public class PyrophobiaPotionStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure PyrophobiaPotionStartedapplied!");
+	public static void execute(LevelAccessor world, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure PyrophobiaPotionStartedapplied!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		Entity entity = (Entity) dependencies.get("entity");
-		new Object() {
-			private int ticks = 0;
-			private float waitTicks;
-			private IWorld world;
-
-			public void start(IWorld world, int waitTicks) {
-				this.waitTicks = waitTicks;
-				MinecraftForge.EVENT_BUS.register(this);
-				this.world = world;
+		ModIlxMod.queueServerWork(2, () -> {
+			if (entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(ModIlxModMobEffects.PYROPHOBIA)) {
+				entity.igniteForSeconds(entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.PYROPHOBIA) ? _livEnt.getEffect(ModIlxModMobEffects.PYROPHOBIA).getDuration() : 0);
 			}
-
-			@SubscribeEvent
-			public void tick(TickEvent.ServerTickEvent event) {
-				if (event.phase == TickEvent.Phase.END) {
-					this.ticks += 1;
-					if (this.ticks >= this.waitTicks)
-						run();
-				}
-			}
-
-			private void run() {
-				if (new Object() {
-					boolean check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == PyrophobiaPotionEffect.potion)
-									return true;
-							}
-						}
-						return false;
-					}
-				}.check(entity)) {
-					entity.setFire((int) (new Object() {
-						int check(Entity _entity) {
-							if (_entity instanceof LivingEntity) {
-								Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-								for (EffectInstance effect : effects) {
-									if (effect.getPotion() == PyrophobiaPotionEffect.potion)
-										return effect.getDuration();
-								}
-							}
-							return 0;
-						}
-					}.check(entity)));
-				}
-				MinecraftForge.EVENT_BUS.unregister(this);
-			}
-		}.start(world, (int) 2);
+		});
 	}
 }

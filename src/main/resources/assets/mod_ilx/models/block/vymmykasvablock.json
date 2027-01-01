@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/pikio",
   "textures": {
-    "all": "mod_ilx:blocks/kasvab",
-    "particle": "mod_ilx:blocks/kasvab",
-    "0": "mod_ilx:blocks/kasvab"
+    "all": "mod_ilx:block/kasvab",
+    "particle": "mod_ilx:block/kasvab",
+    "0": "mod_ilx:block/kasvab"
   }
 }

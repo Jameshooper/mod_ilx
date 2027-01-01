@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:magical_woods",
+  "features": "mod_ilx:magicalstructurespawn_feature",
+  "step": "surface_structures"
+}

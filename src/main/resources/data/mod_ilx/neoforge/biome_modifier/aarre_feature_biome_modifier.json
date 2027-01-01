@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:kuuma",
+  "features": "mod_ilx:aarre_feature",
+  "step": "surface_structures"
+}

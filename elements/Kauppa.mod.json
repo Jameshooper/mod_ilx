@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "gui",
   "definition": {
     "type": 1,
@@ -14,33 +14,39 @@
         "type": "outputslot",
         "data": {
           "id": 0,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #0",
           "x": 148,
-          "y": 43
+          "y": 43,
+          "locked": false
         }
       },
       {
         "type": "outputslot",
         "data": {
           "id": 1,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #1",
           "x": 148,
-          "y": 68
+          "y": 68,
+          "locked": false
         }
       },
       {
         "type": "outputslot",
         "data": {
           "id": 2,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #2",
           "x": 148,
-          "y": 93
+          "y": 93,
+          "locked": false
         }
       },
       {
@@ -48,115 +54,129 @@
         "data": {
           "image": "fgthhth.png",
           "use1Xscale": false,
-          "name": "fgthhth.png",
           "x": 166,
-          "y": 43
+          "y": 43,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "uranus",
+          "name": "label_uranus",
+          "text": {
+            "fixedValue": "uranus"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "uranus",
+          "hasShadow": false,
           "x": 168,
-          "y": 69
+          "y": 69,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "solar",
+          "name": "label_solar",
+          "text": {
+            "fixedValue": "solar"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "solar",
+          "hasShadow": false,
           "x": 166,
-          "y": 90
+          "y": 90,
+          "locked": false
         }
       },
       {
         "type": "label",
         "data": {
-          "text": "tomato",
+          "name": "label_tomato",
+          "text": {
+            "fixedValue": "tomato"
+          },
           "color": {
             "value": -12829636,
             "falpha": 0.0
           },
-          "name": "tomato",
+          "hasShadow": false,
           "x": 165,
-          "y": 97
+          "y": 97,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_50",
           "text": "50$",
-          "onClick": {
-            "name": "Kauppaskreprokoture"
-          },
+          "isUndecorated": false,
+          "onClick": "Kauppaskreprokoture",
           "width": 40,
           "height": 20,
-          "name": "50$",
           "x": 106,
-          "y": 42
+          "y": 42,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_5k",
           "text": "5k$",
-          "onClick": {
-            "name": "Kauppauranuspr"
-          },
+          "isUndecorated": false,
+          "onClick": "Kauppauranuspr",
           "width": 45,
           "height": 20,
-          "name": "5k$",
           "x": 101,
-          "y": 66
+          "y": 66,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_10k",
           "text": "10k$",
-          "onClick": {
-            "name": "Kauppatomatopr"
-          },
+          "isUndecorated": false,
+          "onClick": "Kauppatomatopr",
           "width": 45,
           "height": 20,
-          "name": "10k$",
           "x": 101,
-          "y": 92
+          "y": 92,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_5",
           "text": "5$",
-          "onClick": {
-            "name": "Kauppapettiruoka"
-          },
+          "isUndecorated": false,
+          "onClick": "Kauppapettiruoka",
           "width": 35,
           "height": 20,
-          "name": "5$",
           "x": 198,
-          "y": 39
+          "y": 39,
+          "locked": false
         }
       },
       {
         "type": "outputslot",
         "data": {
           "id": 3,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #3",
           "x": 235,
-          "y": 40
+          "y": 40,
+          "locked": false
         }
       },
       {
@@ -164,34 +184,36 @@
         "data": {
           "image": "hgf.png",
           "use1Xscale": true,
-          "name": "hgf.png",
           "x": 255,
-          "y": 40
+          "y": 40,
+          "locked": false
         }
       },
       {
         "type": "button",
         "data": {
+          "name": "button_1k",
           "text": "1k$",
-          "onClick": {
-            "name": "Kaupajutu"
-          },
+          "isUndecorated": false,
+          "onClick": "Kaupajutu",
           "width": 45,
           "height": 20,
-          "name": "1k$",
           "x": 198,
-          "y": 63
+          "y": 63,
+          "locked": false
         }
       },
       {
         "type": "outputslot",
         "data": {
           "id": 4,
-          "disableStackInteraction": false,
+          "disablePickup": {
+            "fixedValue": false
+          },
           "dropItemsWhenNotBound": true,
-          "name": "Slot #4",
           "x": 245,
-          "y": 64
+          "y": 64,
+          "locked": false
         }
       },
       {
@@ -199,17 +221,17 @@
         "data": {
           "image": "fdgfdghy.png",
           "use1Xscale": false,
-          "name": "fdgfdghy.png",
           "x": 266,
-          "y": 65
+          "y": 65,
+          "locked": false
         }
       }
     ],
     "gridSettings": {
-      "sx": 18,
-      "sy": 18,
-      "ox": 11,
-      "oy": 15,
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
       "snapOnGrid": false
     }
   }

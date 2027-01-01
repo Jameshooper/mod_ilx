@@ -1,5 +1,5 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -13,9 +13,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.WEB"
-            },
+            "item": "Blocks.WEB",
             "weight": 40,
             "minCount": 3,
             "maxCount": 13,
@@ -27,9 +25,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Moon"
-            },
+            "item": "CUSTOM:Moon",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -41,9 +37,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Hamstrasword"
-            },
+            "item": "CUSTOM:Hamstrasword",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -55,9 +49,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Elektrikkiyr"
-            },
+            "item": "CUSTOM:Elektrikkiyr",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -78,9 +70,7 @@
         "entries": [
           {
             "type": "item",
-            "item": {
-              "value": "Items.REDSTONE"
-            },
+            "item": "Items.REDSTONE",
             "weight": 7,
             "minCount": 3,
             "maxCount": 6,
@@ -92,9 +82,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.STONE#0"
-            },
+            "item": "Blocks.STONE#0",
             "weight": 4,
             "minCount": 3,
             "maxCount": 5,
@@ -106,9 +94,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Silver"
-            },
+            "item": "CUSTOM:Silver",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,
@@ -120,9 +106,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "Blocks.GRAVEL"
-            },
+            "item": "Blocks.GRAVEL",
             "weight": 8,
             "minCount": 2,
             "maxCount": 5,
@@ -134,9 +118,7 @@
           },
           {
             "type": "item",
-            "item": {
-              "value": "CUSTOM:Laska"
-            },
+            "item": "CUSTOM:Laska",
             "weight": 1,
             "minCount": 1,
             "maxCount": 1,

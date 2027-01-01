@@ -1,0 +1,26 @@
+{
+  "display": {
+    "background": "minecraft:block/stone",
+    "icon": {
+      "id": "mod_ilx:bkockofnograva"
+    },
+    "title": {
+      "translate": "advancements.a.title"
+    },
+    "description": {
+      "translate": "advancements.a.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "a_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  }
+}

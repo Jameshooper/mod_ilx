@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:blue_dye",
+    "b": "mod_ilx:dasgreen_balloon"
+  },
+  "result": {
+    "id": "mod_ilx:dasblue_balloon",
+    "count": 1
+  }
+}

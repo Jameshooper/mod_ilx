@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:hospital_door",
+    "mod_ilx:hospital_door_2",
+    "mod_ilx:avadiir"
+  ]
+}

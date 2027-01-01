@@ -1,12 +1,13 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "livingentity",
   "definition": {
     "mobName": "Katra",
     "mobLabel": "",
     "mobModelName": "Slime",
     "mobModelTexture": "kooi.png",
-    "mobModelGlowTexture": "",
+    "modelLayers": [],
+    "animations": [],
     "modelWidth": 1.0,
     "modelHeight": 1.0,
     "modelShadowSize": 0.5,
@@ -20,43 +21,35 @@
       "value": -16731137,
       "falpha": 0.0
     },
-    "creativeTab": {
-      "value": "CUSTOM:Entitys"
-    },
+    "creativeTabs": [
+      "CUSTOM:Entitys"
+    ],
     "isBoss": false,
     "bossBarColor": "PINK",
     "bossBarType": "PROGRESS",
-    "equipmentMainHand": {
-      "value": ""
-    },
-    "equipmentOffHand": {
-      "value": ""
-    },
-    "equipmentHelmet": {
-      "value": ""
-    },
-    "equipmentBody": {
-      "value": ""
-    },
-    "equipmentLeggings": {
-      "value": ""
-    },
-    "equipmentBoots": {
-      "value": ""
-    },
+    "equipmentMainHand": "",
+    "equipmentOffHand": "",
+    "equipmentHelmet": "",
+    "equipmentBody": "",
+    "equipmentLeggings": "",
+    "equipmentBoots": "",
     "mobBehaviourType": "Creature",
     "mobCreatureType": "UNDEFINED",
     "attackStrength": 3,
     "attackKnockback": 0.0,
     "knockbackResistance": 0.0,
     "movementSpeed": 0.3,
+    "stepHeight": 0.6,
     "armorBaseValue": 0.0,
     "trackingRange": 68,
+    "followRange": 16,
     "health": 20,
     "xpAmount": 0,
     "waterMob": false,
+    "pushedByFluids": {
+      "fixedValue": true
+    },
     "flyingMob": false,
-    "guiBoundTo": "<NONE>",
     "inventorySize": 9,
     "inventoryStackSize": 64,
     "disableCollisions": false,
@@ -76,43 +69,25 @@
     "immuneToAnvil": false,
     "immuneToWither": false,
     "immuneToDragonBreath": false,
-    "mobDrop": {
-      "value": ""
-    },
-    "livingSound": {
-      "value": "CUSTOM:katra_ambend"
-    },
-    "hurtSound": {
-      "value": "CUSTOM:katra_hurt/deadh"
-    },
-    "deathSound": {
-      "value": "CUSTOM:katra_hurt/deadh"
-    },
-    "stepSound": {
-      "value": ""
-    },
-    "spawnParticles": false,
-    "particleToSpawn": {
-      "value": "CUSTOM:Kylmyjaa"
-    },
-    "particleSpawningShape": "Spread",
-    "particleSpawningRadious": 0.5,
-    "particleAmount": 4,
+    "mobDrop": "",
+    "livingSound": "CUSTOM:katra_ambend",
+    "hurtSound": "CUSTOM:katra_hurt/deadh",
+    "deathSound": "CUSTOM:katra_hurt/deadh",
+    "stepSound": "",
+    "entityDataEntries": [],
     "hasAI": true,
     "aiBase": "(none)",
     "aixml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"aitasks_container\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"follow_item_in_hands\"><field name=\"speed\">5</field><field name=\"scared\">FALSE</field><field name=\"condition\">null,null</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:Banana</field></block></value><next><block type=\"break_blocks\"><field name=\"speed\">1</field><field name=\"y_max\">3</field><field name=\"condition\">null,null</field><value name=\"block\"><block type=\"mcitem_allblocks\"><field name=\"value\">CUSTOM:Bananaore</field></block></value><next><block type=\"attack_on_collide\"><field name=\"speed\">1.2</field><field name=\"longmemory\">FALSE</field><field name=\"condition\">null,null</field><next><block type=\"wander\"><field name=\"speed\">1</field><field name=\"condition\">null,null</field><next><block type=\"look_around\"><field name=\"condition\">null,null</field><next><block type=\"swim_in_water\"><field name=\"condition\">null,null</field></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>",
     "breedable": true,
     "tameable": false,
     "breedTriggerItems": [
-      {
-        "value": "CUSTOM:Banana"
-      }
+      "CUSTOM:Banana"
     ],
     "ranged": false,
-    "rangedAttackItem": {
-      "value": ""
-    },
+    "rangedAttackItem": "",
     "rangedItemType": "Default item",
+    "rangedAttackInterval": 20,
+    "rangedAttackRadius": 10.0,
     "spawnThisMob": true,
     "doesDespawnWhenIdle": true,
     "spawningProbability": 8,
@@ -120,40 +95,29 @@
     "minNumberOfMobsPerGroup": 1,
     "maxNumberOfMobsPerGroup": 1,
     "restrictionBiomes": [
-      {
-        "value": "CUSTOM:Extre"
-      },
-      {
-        "value": "CUSTOM:Somo"
-      },
-      {
-        "value": "CUSTOM:Vymmy"
-      },
-      {
-        "value": "CUSTOM:Saulibiome"
-      },
-      {
-        "value": "CUSTOM:Isopuubiom"
-      },
-      {
-        "value": "CUSTOM:Silmabiome"
-      },
-      {
-        "value": "CUSTOM:Tohkola"
-      },
-      {
-        "value": "plains"
-      },
-      {
-        "value": "desert"
-      },
-      {
-        "value": "mountains"
-      },
-      {
-        "value": "forest"
-      }
+      "CUSTOM:Extre",
+      "CUSTOM:Somo",
+      "CUSTOM:Vymmy",
+      "CUSTOM:Saulibiome",
+      "CUSTOM:Isopuubiom",
+      "CUSTOM:Silmabiome",
+      "CUSTOM:Tohkola",
+      "plains",
+      "desert",
+      "mountains",
+      "forest"
     ],
-    "spawnInDungeons": false
+    "spawnInDungeons": false,
+    "raidSpawnsCount": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      2
+    ],
+    "sensitiveToVibration": false,
+    "vibrationalEvents": []
   }
 }

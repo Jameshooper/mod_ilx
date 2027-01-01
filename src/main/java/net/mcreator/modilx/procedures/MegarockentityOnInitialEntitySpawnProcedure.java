@@ -1,20 +1,11 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.entity.Entity;
 
 public class MegarockentityOnInitialEntitySpawnProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure MegarockentityOnInitialEntitySpawn!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		entity.getPersistentData().putBoolean("stoned", (false));
+		entity.getPersistentData().putBoolean("stoned", false);
 	}
 }

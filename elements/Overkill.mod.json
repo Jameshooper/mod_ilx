@@ -1,33 +1,34 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Sword",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "oooooooovercringe",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Overkill",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Sword",
-    "harvestLevel": 5,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 5.0,
     "enchantability": 2,
     "damageVsEntity": 9999.0,
     "usageCount": 0,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [],
     "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onEntityHitWith": {
-      "name": "OverkillLivingEntityIsHitWithTool"
-    },
-    "onItemInUseTick": {
-      "name": "OverkillToolInHandTick"
-    }
+    "onEntityHitWith": "OverkillLivingEntityIsHitWithTool",
+    "onItemInUseTick": "OverkillToolInHandTick"
   }
 }

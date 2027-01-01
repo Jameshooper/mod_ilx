@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mod_ilx:hyhyliiniarmor_helmet",
+    "mod_ilx:nakriumarmor_armor_helmet",
+    "mod_ilx:timii_helmet",
+    "mod_ilx:itymarmor_helmet",
+    "mod_ilx:sytyr_helmet"
+  ]
+}

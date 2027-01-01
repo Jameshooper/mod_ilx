@@ -1,0 +1,508 @@
+{
+  "values": {
+    "mod_ilx:poop": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:lolo": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:ujee_wood_wood": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_log": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_planks": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_leaves": {
+      "burn_odds": 33,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_stairs": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_slab": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_fence": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ujee_wood_fence_gate": {
+      "burn_odds": 6,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylma_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vymmykasva": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:blood_wood": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_log": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_planks": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_leaves": {
+      "burn_odds": 48,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_stairs": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_slab": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_fence": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:blood_fence_gate": {
+      "burn_odds": 8,
+      "ignite_odds": 0
+    },
+    "mod_ilx:piiikki": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:kiemurakasva": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:kiem_1": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:kiem_2": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:kiem_3": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:tohko": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:tohkowood_wood": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_log": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_planks": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_stairs": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_slab": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_fence": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohkowood_fence_gate": {
+      "burn_odds": 10,
+      "ignite_odds": 0
+    },
+    "mod_ilx:tohko_2": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:hakaruoko": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:poukko": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:sakuruula": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:silmas_wood": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_log": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_planks": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_leaves": {
+      "burn_odds": 138,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_stairs": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_slab": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_fence": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmas_fence_gate": {
+      "burn_odds": 23,
+      "ignite_odds": 0
+    },
+    "mod_ilx:silmi": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:kuumasilma": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:potatomine": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:outowood_wood": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_log": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_planks": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_leaves": {
+      "burn_odds": 129,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_stairs": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_slab": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_fence": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:outowood_fence_gate": {
+      "burn_odds": 22,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_wood": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_log": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_planks": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_leaves": {
+      "burn_odds": 156,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_stairs": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_slab": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_fence": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ananas_wood_fence_gate": {
+      "burn_odds": 26,
+      "ignite_odds": 0
+    },
+    "mod_ilx:pineaple": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:ohko": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:vaara_wood": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_log": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_planks": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_leaves": {
+      "burn_odds": 12,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_stairs": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_slab": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_fence": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:vaara_fence_gate": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:nornoum": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:vaarapuska": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:lahkaruoko": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:issoojjuttu": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:vaa_2": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:vaareum": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:piikkipuska": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:vetro": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:lohkoum": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:krasa": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:lally_wood": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_log": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_planks": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_leaves": {
+      "burn_odds": 9,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_stairs": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_slab": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_fence": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:lally_fence_gate": {
+      "burn_odds": 2,
+      "ignite_odds": 0
+    },
+    "mod_ilx:ohioplanta": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:palapuu_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_leaves": {
+      "burn_odds": 120,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:kylmykasva": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "mod_ilx:saku_wood_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_wood": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:saku_wood_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:timsku_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "mod_ilx:palapuu_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "parent": "block/leaves",
   "textures": {
-    "all": "mod_ilx:blocks/uiu",
-    "particle": "mod_ilx:blocks/uiu"
+    "all": "mod_ilx:block/uiu",
+    "particle": "mod_ilx:block/uiu"
   }
 }

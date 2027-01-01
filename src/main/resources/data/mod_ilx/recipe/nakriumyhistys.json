@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "mod_ilx:nakriumarmor_armor_chestplate",
+  "addition": "mod_ilx:raketirepu_chestplate",
+  "result": {
+    "id": "mod_ilx:nakriumarmorratsku_chestplate"
+  }
+}

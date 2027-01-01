@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "ccc"
+  ],
+  "key": {
+    "a": "mod_ilx:glovadust",
+    "b": "mod_ilx:elektroniikka",
+    "c": "mod_ilx:blagaimnumingot"
+  },
+  "result": {
+    "id": "mod_ilx:glowelektroniikka",
+    "count": 1
+  }
+}

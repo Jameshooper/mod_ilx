@@ -1,7 +1,7 @@
 {
   "parent": "block/template_wall_side_tall",
   "textures": {
-    "wall": "mod_ilx:blocks/y65y",
-    "particle": "mod_ilx:blocks/y65y"
+    "wall": "mod_ilx:block/y65y",
+    "particle": "mod_ilx:block/y65y"
   }
 }

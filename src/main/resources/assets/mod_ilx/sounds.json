@@ -1,6 +1,5 @@
 {
   "hiihi_living_sound": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:hiihi_living_sound_oikee",
@@ -9,7 +8,6 @@
     ]
   },
   "katra_ambend": {
-    "category": "ambient",
     "sounds": [
       {
         "name": "mod_ilx:katra",
@@ -26,7 +24,6 @@
     ]
   },
   "katra_hurt/deadh": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:katraaaa",
@@ -35,7 +32,6 @@
     ]
   },
   "sakusound": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:sakuuuu",
@@ -44,7 +40,6 @@
     ]
   },
   "sauli": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:sauleus",
@@ -53,7 +48,6 @@
     ]
   },
   "piu": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:lasrgun_star_wars_blaster_4_id_1760_bsb",
@@ -62,7 +56,6 @@
     ]
   },
   "kuulalivingsound": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:kuulanam1",
@@ -75,7 +68,6 @@
     ]
   },
   "kuuulaliikkuu": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:kuulaliikkuu",
@@ -84,7 +76,6 @@
     ]
   },
   "kuulahurt": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:kuulaasattuu",
@@ -93,7 +84,6 @@
     ]
   },
   "murkanutlivingsound": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:murkanut1",
@@ -110,7 +100,6 @@
     ]
   },
   "murkaasattuu": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:murkaasattuu1",
@@ -119,7 +108,6 @@
     ]
   },
   "murkakuoli": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:murkdeath",
@@ -128,7 +116,6 @@
     ]
   },
   "oof": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:oof_-_roblox_-_quicksounds.com",
@@ -137,7 +124,6 @@
     ]
   },
   "crevate": {
-    "category": "hostile",
     "sounds": [
       {
         "name": "mod_ilx:reportingbody",
@@ -158,7 +144,6 @@
     ]
   },
   "impostor": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:impreveal-loud",
@@ -175,7 +160,6 @@
     ]
   },
   "kill": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:among-us-death-sound",
@@ -184,7 +168,6 @@
     ]
   },
   "nuke": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:tactical-nuke",
@@ -193,7 +176,6 @@
     ]
   },
   "boom": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:vine-boom",
@@ -202,7 +184,6 @@
     ]
   },
   "error": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:windows_error_-_quicksounds.com",
@@ -211,7 +192,6 @@
     ]
   },
   "tacobell": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:taco-bell-bong-sfx",
@@ -220,7 +200,6 @@
     ]
   },
   "fart/pooooping": {
-    "category": "hostile",
     "sounds": [
       {
         "name": "mod_ilx:fart-meme-sound",
@@ -229,7 +208,6 @@
     ]
   },
   "aiiooohohoooo": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:goofy-yell",
@@ -238,7 +216,6 @@
     ]
   },
   "explosion": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:explosion_old",
@@ -247,7 +224,6 @@
     ]
   },
   "bonk": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:bonk_betim8g",
@@ -256,7 +232,6 @@
     ]
   },
   "oof_kuolema": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:oof_slow_withreverb",
@@ -265,7 +240,6 @@
     ]
   },
   "oof_sattuu": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:oof_withreverb",
@@ -274,7 +248,6 @@
     ]
   },
   "lol_sounds_xd": {
-    "category": "block",
     "sounds": [
       {
         "name": "mod_ilx:bad-to-the-bone",
@@ -359,7 +332,6 @@
     ]
   },
   "notification": {
-    "category": "hostile",
     "sounds": [
       {
         "name": "mod_ilx:samsung-notification-sound-bass-boosted",
@@ -368,7 +340,6 @@
     ]
   },
   "gasgas": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:gas-gas-gaslqshort",
@@ -377,7 +348,6 @@
     ]
   },
   "big_explosion": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:big-explosion",
@@ -386,7 +356,6 @@
     ]
   },
   "baaaaaam": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:vine-boom-bass-boost-sound-effect",
@@ -395,7 +364,6 @@
     ]
   },
   "vineboom": {
-    "category": "block",
     "sounds": [
       {
         "name": "mod_ilx:vine-boom_1",
@@ -404,7 +372,6 @@
     ]
   },
   "disconnect": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:he-disconnected",
@@ -413,7 +380,6 @@
     ]
   },
   "errors": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:cut_y2mate_ooa5jnv",
@@ -422,7 +388,6 @@
     ]
   },
   "gasgas_long": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:gasgaslong",
@@ -431,7 +396,6 @@
     ]
   },
   "timilaulu": {
-    "category": "hostile",
     "sounds": [
       {
         "name": "mod_ilx:timiiiiiii",
@@ -440,7 +404,6 @@
     ]
   },
   "more_deathsounds": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:21sthumor",
@@ -477,7 +440,6 @@
     ]
   },
   "overkill": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:voicy_overkill_slap_battles",
@@ -486,7 +448,6 @@
     ]
   },
   "custom_death_sounds": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:aaaaaaaa-online-audio-converter_r9wavuo",
@@ -543,7 +504,6 @@
     ]
   },
   "ingr": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:angry-birds-theme-song-audiotrimmer-1",
@@ -552,7 +512,6 @@
     ]
   },
   "alarm": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:danger-alarm-sound-effect-meme",
@@ -561,7 +520,6 @@
     ]
   },
   "dreamhunt": {
-    "category": "music",
     "sounds": [
       {
         "name": "mod_ilx:dreamrunning_trim-1",
@@ -570,7 +528,6 @@
     ]
   },
   "thomas_da_tank": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:thomas_hbec3zv",
@@ -579,7 +536,6 @@
     ]
   },
   "shrek_hello": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:shrek-oh-hello-there_nhnozhy_1",
@@ -588,7 +544,6 @@
     ]
   },
   "shrek_music": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:somebodycenaplusoverkill",
@@ -597,7 +552,6 @@
     ]
   },
   "dog_doing": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:whatthedogdoing",
@@ -606,7 +560,6 @@
     ]
   },
   "x": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:tf_nemesis",
@@ -615,7 +568,6 @@
     ]
   },
   "time_stop": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:voicy_gods_hand_slap_battles",
@@ -624,7 +576,6 @@
     ]
   },
   "gasgas_tiny": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:gasgasshort",
@@ -633,7 +584,6 @@
     ]
   },
   "mailedlol": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:gotmail00-1",
@@ -642,7 +592,6 @@
     ]
   },
   "yoink": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:yoink-halo",
@@ -651,7 +600,6 @@
     ]
   },
   "biomemusicslabbattles": {
-    "category": "music",
     "sounds": [
       {
         "name": "mod_ilx:21sthumor",
@@ -672,7 +620,6 @@
     ]
   },
   "larrysyntyr": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:rattlebones_ascending.mp3",
@@ -681,7 +628,6 @@
     ]
   },
   "larry_pox": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:dry-bones-death",
@@ -690,7 +636,6 @@
     ]
   },
   "larryrage": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:bad-to-the-bone",
@@ -699,7 +644,6 @@
     ]
   },
   "tacomega": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:taco-bell_nasa3hb",
@@ -708,7 +652,6 @@
     ]
   },
   "windowsmega": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:windows-xp-startup-sound-bass-boosted",
@@ -717,7 +660,6 @@
     ]
   },
   "kaikupier": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:fart-with-reverb_1",
@@ -726,7 +668,6 @@
     ]
   },
   "aaaaaaaaaargh": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:goofy-rage",
@@ -735,7 +676,6 @@
     ]
   },
   "moaai": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:moai",
@@ -744,7 +684,6 @@
     ]
   },
   "slap": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:slap",
@@ -753,7 +692,6 @@
     ]
   },
   "ambush_jumpscare": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:ambush-jumpscare-from-roblox-doors-for-use",
@@ -762,7 +700,6 @@
     ]
   },
   "ambush": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:ambush-sound",
@@ -771,7 +708,6 @@
     ]
   },
   "killstreak_kill": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:voicy_slap_battles_killstreak_kill",
@@ -780,7 +716,6 @@
     ]
   },
   "killls5": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:streak5",
@@ -789,7 +724,6 @@
     ]
   },
   "kills50new": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:killllls50",
@@ -798,7 +732,6 @@
     ]
   },
   "kill_streak_50": {
-    "category": "player",
     "subtitle": "subtitles.kill_streak_50",
     "sounds": [
       {
@@ -808,7 +741,6 @@
     ]
   },
   "aud20230310": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:aud-20230310-wa0001_5",
@@ -817,7 +749,6 @@
     ]
   },
   "kill_streak_10": {
-    "category": "player",
     "subtitle": "subtitles.kill_streak_10",
     "sounds": [
       {
@@ -827,7 +758,6 @@
     ]
   },
   "kill_streak_100": {
-    "category": "player",
     "subtitle": "subtitles.kill_streak_100",
     "sounds": [
       {
@@ -837,7 +767,6 @@
     ]
   },
   "kill_streak_25": {
-    "category": "player",
     "subtitle": "subtitles.kill_streak_25",
     "sounds": [
       {
@@ -847,7 +776,6 @@
     ]
   },
   "kill_streak_75": {
-    "category": "player",
     "subtitle": "subtitles.kill_streak_75",
     "sounds": [
       {
@@ -857,7 +785,6 @@
     ]
   },
   "alarm2": {
-    "category": "master",
     "subtitle": "subtitles.alarm2",
     "sounds": [
       {
@@ -867,7 +794,6 @@
     ]
   },
   "oh_my_god": {
-    "category": "master",
     "subtitle": "subtitles.oh_my_god",
     "sounds": [
       {
@@ -877,7 +803,6 @@
     ]
   },
   "sonic_ded": {
-    "category": "player",
     "subtitle": "subtitles.sonic_ded",
     "sounds": [
       {
@@ -887,7 +812,6 @@
     ]
   },
   "scream": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:scream",
@@ -896,7 +820,6 @@
     ]
   },
   "huh": {
-    "category": "master",
     "subtitle": "subtitles.huh",
     "sounds": [
       {
@@ -906,7 +829,6 @@
     ]
   },
   "goofy_long": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:goofy-ahh-sounds_long_1",
@@ -915,7 +837,6 @@
     ]
   },
   "goofy_short": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:goofy-ahh-sounds_tiny_1",
@@ -924,7 +845,6 @@
     ]
   },
   "goofy_android": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:goofy-ahh-android-notification",
@@ -933,7 +853,6 @@
     ]
   },
   "samsung": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:samsung-notification-sound-bass-boosted_1",
@@ -942,7 +861,6 @@
     ]
   },
   "adios": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:adios",
@@ -951,7 +869,6 @@
     ]
   },
   "bobs": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:bobs",
@@ -960,7 +877,6 @@
     ]
   },
   "bob_scream": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:slap-battles-bobs-scream",
@@ -969,7 +885,6 @@
     ]
   },
   "overkillscream": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:overkillscream",
@@ -978,7 +893,6 @@
     ]
   },
   "you_are_going_to_brazil": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:brazil",
@@ -987,7 +901,6 @@
     ]
   },
   "toom_loud": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:toomlouder",
@@ -996,7 +909,6 @@
     ]
   },
   "toom_small": {
-    "category": "hostile",
     "sounds": [
       {
         "name": "mod_ilx:uno-reverse-biaatch",
@@ -1005,7 +917,6 @@
     ]
   },
   "cave2_but_loud": {
-    "category": "ambient",
     "sounds": [
       {
         "name": "mod_ilx:cave21",
@@ -1014,7 +925,6 @@
     ]
   },
   "nopee": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:nope_1",
@@ -1023,7 +933,6 @@
     ]
   },
   "tripmineboom": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:subspace-tripmine",
@@ -1032,7 +941,6 @@
     ]
   },
   "failspongebob": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:spongebob-fail",
@@ -1041,7 +949,6 @@
     ]
   },
   "omg": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:0.0000000001",
@@ -1050,7 +957,6 @@
     ]
   },
   "tablelol": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:oh-no-our-table",
@@ -1059,7 +965,6 @@
     ]
   },
   "omaesinderouy": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:omae-wa-mou-shindeirump3",
@@ -1068,7 +973,6 @@
     ]
   },
   "lego": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:lego-breaking",
@@ -1077,7 +981,6 @@
     ]
   },
   "metal_pipe_loud": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:metal-pipe_loudt",
@@ -1086,7 +989,6 @@
     ]
   },
   "fireinthehole": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:fire-in-the-hole-geometry-dash",
@@ -1095,7 +997,6 @@
     ]
   },
   "area_confirmed": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:gd-lobotomy-sound-6",
@@ -1104,7 +1005,6 @@
     ]
   },
   "new10killstreak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak10killss",
@@ -1113,7 +1013,6 @@
     ]
   },
   "new25killstrerak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak25kills.mp4",
@@ -1122,7 +1021,6 @@
     ]
   },
   "new50killstreak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak50kills.mp4",
@@ -1131,7 +1029,6 @@
     ]
   },
   "new100killstreak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak100kills.mp4",
@@ -1140,7 +1037,6 @@
     ]
   },
   "new250killstreak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak250kills.mp3",
@@ -1149,7 +1045,6 @@
     ]
   },
   "flashbang": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:boompro",
@@ -1158,7 +1053,6 @@
     ]
   },
   "flashbangbutloud": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:flasbangloud",
@@ -1167,7 +1061,6 @@
     ]
   },
   "blast": {
-    "category": "player",
     "sounds": [
       {
         "name": "mod_ilx:gaster_blaster_sound_effect_1_1",
@@ -1176,7 +1069,6 @@
     ]
   },
   "angry_harder": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:angry-roblox",
@@ -1185,7 +1077,6 @@
     ]
   },
   "pui": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:oohh_chinese_man_sound_",
@@ -1194,7 +1085,6 @@
     ]
   },
   "yippeee": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:glaggle_transform",
@@ -1203,7 +1093,6 @@
     ]
   },
   "yipehmh": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:hmhyipe",
@@ -1212,7 +1101,6 @@
     ]
   },
   "holmosound": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:holmooo",
@@ -1221,7 +1109,6 @@
     ]
   },
   "isthatafreekill": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:is_that_a_free_kill",
@@ -1230,7 +1117,6 @@
     ]
   },
   "hullusheep": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:01-the-screaming-sheep",
@@ -1239,7 +1125,6 @@
     ]
   },
   "badslaprageguit": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:badslaprage",
@@ -1248,7 +1133,6 @@
     ]
   },
   "cat_laugh": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:cat-laugh-meme-1",
@@ -1257,7 +1141,6 @@
     ]
   },
   "sonic": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:sonic-exe-scream",
@@ -1266,7 +1149,6 @@
     ]
   },
   "plop": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:plop-2",
@@ -1275,7 +1157,6 @@
     ]
   },
   "hiihi_hurt": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:hiihi_hut_sound",
@@ -1284,7 +1165,6 @@
     ]
   },
   "sakuuusattuuu": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:sakusattuu",
@@ -1293,7 +1173,6 @@
     ]
   },
   "metal_pipe": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:metal-pipe_normal",
@@ -1302,7 +1181,6 @@
     ]
   },
   "beachballriff": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:beach_ball_riff_-_creator_store",
@@ -1311,7 +1189,6 @@
     ]
   },
   "beachballhit": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:beach_ball_hit_-_creator_store",
@@ -1320,7 +1197,6 @@
     ]
   },
   "letter_a": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:sound-letter-a",
@@ -1329,7 +1205,6 @@
     ]
   },
   "ruler_snap": {
-    "category": "player",
     "subtitle": "subtitles.ruler_snap",
     "sounds": [
       {
@@ -1339,7 +1214,6 @@
     ]
   },
   "christmas_is_here": {
-    "category": "music",
     "subtitle": "subtitles.christmas_is_here",
     "sounds": [
       {
@@ -1349,7 +1223,6 @@
     ]
   },
   "get_out": {
-    "category": "hostile",
     "subtitle": "subtitles.get_out",
     "sounds": [
       {
@@ -1359,7 +1232,6 @@
     ]
   },
   "baldi_ambiend": {
-    "category": "hostile",
     "subtitle": "subtitles.baldi_ambiend",
     "sounds": [
       {
@@ -1377,7 +1249,6 @@
     ]
   },
   "all_seven_notebooks": {
-    "category": "master",
     "subtitle": "subtitles.all_seven_notebooks",
     "sounds": [
       {
@@ -1387,7 +1258,6 @@
     ]
   },
   "metal_clang_ouch": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:metal-bat-clang",
@@ -1396,7 +1266,6 @@
     ]
   },
   "here_comes_the_money": {
-    "category": "master",
     "subtitle": "subtitles.here_comes_the_money",
     "sounds": [
       {
@@ -1406,7 +1275,6 @@
     ]
   },
   "killstreak1000": {
-    "category": "music",
     "subtitle": "subtitles.killstreak1000",
     "sounds": [
       {
@@ -1416,7 +1284,6 @@
     ]
   },
   "new5killstreak": {
-    "category": "master",
     "sounds": [
       {
         "name": "mod_ilx:newkillstreak5kills.mp4",
@@ -1425,7 +1292,6 @@
     ]
   },
   "glitchsoundmod": {
-    "category": "player",
     "subtitle": "subtitles.glitchsoundmod",
     "sounds": [
       {
@@ -1439,7 +1305,6 @@
     ]
   },
   "dodge": {
-    "category": "player",
     "subtitle": "subtitles.dodge",
     "sounds": [
       {
@@ -1449,7 +1314,6 @@
     ]
   },
   "blast_procressing": {
-    "category": "neutral",
     "subtitle": "subtitles.blast_procressing",
     "sounds": [
       {
@@ -1459,7 +1323,6 @@
     ]
   },
   "stun_mastery": {
-    "category": "neutral",
     "subtitle": "subtitles.stun_mastery",
     "sounds": [
       {
@@ -1469,7 +1332,6 @@
     ]
   },
   "laughing_crowd": {
-    "category": "master",
     "subtitle": "subtitles.laughing_crowd",
     "sounds": [
       {
@@ -1479,7 +1341,6 @@
     ]
   },
   "failsound": {
-    "category": "neutral",
     "subtitle": "subtitles.failsound",
     "sounds": [
       {
@@ -1489,7 +1350,6 @@
     ]
   },
   "jebaited_use": {
-    "category": "neutral",
     "subtitle": "subtitles.jebaited_use",
     "sounds": [
       {
@@ -1499,7 +1359,6 @@
     ]
   },
   "smoke_alarm_beep": {
-    "category": "neutral",
     "subtitle": "subtitles.smoke_alarm_beep",
     "sounds": [
       {

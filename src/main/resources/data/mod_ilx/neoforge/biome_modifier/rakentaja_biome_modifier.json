@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "mod_ilx:kaupunki",
+  "spawners": {
+    "type": "mod_ilx:rakentaja",
+    "weight": 1,
+    "count": 1
+  }
+}

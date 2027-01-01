@@ -1,11 +1,12 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "fluid",
   "definition": {
     "name": "Almont Water",
     "bucketName": "Almont Water Bucket",
     "textureStill": "almontwaterstilltexture",
     "textureFlowing": "almontwaterflowingtexture",
+    "hasFog": false,
     "tintType": "No tint",
     "canMultiply": false,
     "flowRate": 5,
@@ -16,35 +17,25 @@
     "luminosity": 1,
     "density": 500,
     "viscosity": 500,
-    "isGas": false,
     "temperature": 300,
     "type": "WATER",
     "generateBucket": true,
-    "creativeTab": {
-      "value": "MISC"
-    },
+    "creativeTabs": [
+      "MISC"
+    ],
     "rarity": "COMMON",
-    "specialInfo": [],
+    "specialInformation": {
+      "fixedValue": []
+    },
     "resistance": 100.0,
     "luminance": 0,
     "lightOpacity": 1,
     "emissiveRendering": false,
     "tickRate": 10,
+    "ignitedByLava": false,
     "flammability": 0,
     "fireSpreadSpeed": 0,
     "colorOnMap": "DEFAULT",
-    "frequencyOnChunks": 1,
-    "spawnWorldTypes": [
-      "Surface",
-      "CUSTOM:Hekkora"
-    ],
-    "restrictionBiomes": [
-      {
-        "value": "CUSTOM:MagicalWoods"
-      }
-    ],
-    "onEntityCollides": {
-      "name": "AlmontWaterMobplayerCollidesBlock"
-    }
+    "onEntityCollides": "AlmontWaterMobplayerCollidesBlock"
   }
 }

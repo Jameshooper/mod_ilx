@@ -1,6 +1,6 @@
 {
   "parent": "item/handheld",
   "textures": {
-    "layer0": "mod_ilx:blocks/dfre"
+    "layer0": "mod_ilx:block/dfre"
   }
 }

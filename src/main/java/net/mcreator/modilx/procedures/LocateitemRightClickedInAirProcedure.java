@@ -1,190 +1,66 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.StopPotionEffect;
-import net.mcreator.modilx.potion.CooldownPotionEffect;
-import net.mcreator.modilx.ModIlxModVariables;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.Map;
-import java.util.Collections;
-import java.util.Collection;
-
 public class LocateitemRightClickedInAirProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure LocateitemRightClickedInAir!");
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure LocateitemRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure LocateitemRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure LocateitemRightClickedInAir!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure LocateitemRightClickedInAir!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity.isSneaking()) {
+		if (entity.isShiftKeyDown()) {
 			{
-				double _setval = x;
-				entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.pos1x = _setval;
-					capability.syncPlayerVariables(entity);
-				});
-			}
-			{
-				double _setval = y;
-				entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.pos2y = _setval;
-					capability.syncPlayerVariables(entity);
-				});
-			}
-			{
-				double _setval = z;
-				entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.pos3z = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				ModIlxModVariables.PlayerVariables _vars = entity.getData(ModIlxModVariables.PLAYER_VARIABLES);
+				_vars.pos1x = x;
+				_vars.pos2y = y;
+				_vars.pos3z = z;
+				_vars.markSyncDirty();
 			}
 		} else {
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == CooldownPotionEffect.potion)
-								return true;
+			if (!(entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(ModIlxModMobEffects.COOLDOWN))) {
+				if (!(entity.getData(ModIlxModVariables.PLAYER_VARIABLES).pos2y == 0)) {
+					if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.COOLDOWN, 120, 1, false, false));
+					if (world instanceof Level _level) {
+						if (!_level.isClientSide()) {
+							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:adios")), SoundSource.NEUTRAL, 20, 1);
+						} else {
+							_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:adios")), SoundSource.NEUTRAL, 20, 1, false);
 						}
 					}
-					return false;
-				}
-			}.check(entity))) {
-				if (!((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-						.orElse(new ModIlxModVariables.PlayerVariables())).pos2y == 0)) {
-					if (entity instanceof LivingEntity)
-						((LivingEntity) entity)
-								.addPotionEffect(new EffectInstance(CooldownPotionEffect.potion, (int) 120, (int) 1, (false), (false)));
-					if (world instanceof World && !world.isRemote()) {
-						((World) world).playSound(null, new BlockPos(x, y, z),
-								(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:adios")),
-								SoundCategory.NEUTRAL, (float) 20, (float) 1);
-					} else {
-						((World) world).playSound(x, y, z,
-								(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:adios")),
-								SoundCategory.NEUTRAL, (float) 20, (float) 1, false);
-					}
-					new Object() {
-						private int ticks = 0;
-						private float waitTicks;
-						private IWorld world;
-
-						public void start(IWorld world, int waitTicks) {
-							this.waitTicks = waitTicks;
-							MinecraftForge.EVENT_BUS.register(this);
-							this.world = world;
-						}
-
-						@SubscribeEvent
-						public void tick(TickEvent.ServerTickEvent event) {
-							if (event.phase == TickEvent.Phase.END) {
-								this.ticks += 1;
-								if (this.ticks >= this.waitTicks)
-									run();
-							}
-						}
-
-						private void run() {
-							if (entity.isAlive()) {
-								if (entity instanceof LivingEntity)
-									((LivingEntity) entity)
-											.addPotionEffect(new EffectInstance(StopPotionEffect.potion, (int) 80, (int) 1, (false), (false)));
-								if (entity instanceof LivingEntity)
-									((LivingEntity) entity)
-											.addPotionEffect(new EffectInstance(Effects.RESISTANCE, (int) 80, (int) 7, (false), (false)));
-								new Object() {
-									private int ticks = 0;
-									private float waitTicks;
-									private IWorld world;
-
-									public void start(IWorld world, int waitTicks) {
-										this.waitTicks = waitTicks;
-										MinecraftForge.EVENT_BUS.register(this);
-										this.world = world;
+					ModIlxMod.queueServerWork(40, () -> {
+						if (entity.isAlive()) {
+							if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.STOP, 80, 1, false, false));
+							if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 80, 7, false, false));
+							ModIlxMod.queueServerWork(30, () -> {
+								if (entity.isAlive()) {
+									{
+										Entity _ent = entity;
+										double _tx = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).pos1x;
+										double _ty = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).pos2y;
+										double _tz = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).pos3z;
+										_ent.teleportTo(_tx, _ty, _tz);
+										if (_ent instanceof ServerPlayer _serverPlayer)
+											_serverPlayer.connection.teleport(_tx, _ty, _tz, _ent.getYRot(), _ent.getXRot());
 									}
-
-									@SubscribeEvent
-									public void tick(TickEvent.ServerTickEvent event) {
-										if (event.phase == TickEvent.Phase.END) {
-											this.ticks += 1;
-											if (this.ticks >= this.waitTicks)
-												run();
-										}
-									}
-
-									private void run() {
-										if (entity.isAlive()) {
-											{
-												Entity _ent = entity;
-												_ent.setPositionAndUpdate(
-														((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																.orElse(new ModIlxModVariables.PlayerVariables())).pos1x),
-														((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																.orElse(new ModIlxModVariables.PlayerVariables())).pos2y),
-														((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																.orElse(new ModIlxModVariables.PlayerVariables())).pos3z));
-												if (_ent instanceof ServerPlayerEntity) {
-													((ServerPlayerEntity) _ent).connection.setPlayerLocation(
-															((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																	.orElse(new ModIlxModVariables.PlayerVariables())).pos1x),
-															((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																	.orElse(new ModIlxModVariables.PlayerVariables())).pos2y),
-															((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-																	.orElse(new ModIlxModVariables.PlayerVariables())).pos3z),
-															_ent.rotationYaw, _ent.rotationPitch, Collections.emptySet());
-												}
-											}
-										}
-										MinecraftForge.EVENT_BUS.unregister(this);
-									}
-								}.start(world, (int) 30);
-							}
-							MinecraftForge.EVENT_BUS.unregister(this);
+								}
+							});
 						}
-					}.start(world, (int) 40);
+					});
 				}
 			}
 		}

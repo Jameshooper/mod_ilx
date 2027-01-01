@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/ruutuni_ingot"
+    "layer0": "mod_ilx:item/ruutuni_ingot"
   }
 }

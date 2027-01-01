@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "plains",
+    "mod_ilx:tohkola",
+    "forest",
+    "mod_ilx:extre",
+    "mod_ilx:isopuubiom",
+    "taiga",
+    "nether_wastes"
+  ],
+  "features": "mod_ilx:potatomine",
+  "step": "vegetal_decoration"
+}

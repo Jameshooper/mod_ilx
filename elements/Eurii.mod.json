@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": true,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha1"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha1"
-      },
-      {
-        "value": "CUSTOM:Raha1"
-      },
-      {
-        "value": "CUSTOM:Raha1"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Raha1"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:Raha1",
+      "",
+      "CUSTOM:Raha1",
+      "CUSTOM:Raha1",
+      "CUSTOM:Raha1",
+      "",
+      "CUSTOM:Raha1",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Raha5"
-    },
+    "recipeReturnStack": "CUSTOM:Raha5",
     "name": "eurii",
     "namespace": "mod"
   }

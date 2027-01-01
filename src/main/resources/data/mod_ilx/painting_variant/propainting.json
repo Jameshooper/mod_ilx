@@ -1,0 +1,13 @@
+{
+  "asset_id": "mod_ilx:propainting",
+  "height": 2,
+  "width": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.mod_ilx.propainting.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.mod_ilx.propainting.author"
+  }
+}

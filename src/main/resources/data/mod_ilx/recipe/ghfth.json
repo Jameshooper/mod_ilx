@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "mod_ilx:itym",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:itymsword",
+    "count": 1
+  }
+}

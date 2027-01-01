@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "unadiosmaster",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.ARROW"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Itym"
-      },
-      {
-        "value": "Blocks.EMERALD_BLOCK"
-      },
-      {
-        "value": "CUSTOM:Itym"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Itym"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "Items.ARROW",
+      "",
+      "CUSTOM:Itym",
+      "Blocks.EMERALD_BLOCK",
+      "CUSTOM:Itym",
+      "",
+      "CUSTOM:Itym",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Locateitem"
-    },
+    "recipeReturnStack": "CUSTOM:Locateitem",
     "name": "recipe_for_mod_ilx_13",
     "namespace": "mod"
   }

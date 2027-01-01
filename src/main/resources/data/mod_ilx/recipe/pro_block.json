@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "key": {
+    "a": "minecraft:orange_concrete",
+    "b": "mod_ilx:nerdblock",
+    "c": "minecraft:black_stained_glass",
+    "d": "mod_ilx:blagaimnumingot",
+    "e": "mod_ilx:unobtainium"
+  },
+  "result": {
+    "id": "mod_ilx:proo",
+    "count": 1
+  }
+}

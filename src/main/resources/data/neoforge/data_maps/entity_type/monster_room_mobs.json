@@ -1,0 +1,19 @@
+{
+  "values": {
+    "mod_ilx:tellervo": {
+      "weight": 100
+    },
+    "mod_ilx:palikka": {
+      "weight": 100
+    },
+    "mod_ilx:nokka": {
+      "weight": 100
+    },
+    "mod_ilx:kaivostypi": {
+      "weight": 100
+    },
+    "mod_ilx:drretro": {
+      "weight": 100
+    }
+  }
+}

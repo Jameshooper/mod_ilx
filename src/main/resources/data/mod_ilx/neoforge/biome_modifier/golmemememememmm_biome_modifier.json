@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:vaikea",
+    "mod_ilx:ohiobiome",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:slapbattles"
+  ],
+  "spawners": {
+    "type": "mod_ilx:golmemememememmm",
+    "weight": 8,
+    "count": 4
+  }
+}

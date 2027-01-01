@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "swamp",
+    "mod_ilx:saulibiome",
+    "mod_ilx:isopuubiom"
+  ],
+  "features": "mod_ilx:hakaruoko",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:ore",
+  "size": 1,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:grass_block"
+      },
+      "state": "mod_ilx:susblock"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:cave_air"
+      },
+      "state": "mod_ilx:susblock"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:air"
+      },
+      "state": "mod_ilx:susblock"
+    }
+  ]
+}

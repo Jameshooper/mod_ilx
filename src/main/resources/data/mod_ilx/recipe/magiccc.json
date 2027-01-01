@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "huh",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:magicalium"
+  },
+  "result": {
+    "id": "mod_ilx:magicalium_block",
+    "count": 1
+  }
+}

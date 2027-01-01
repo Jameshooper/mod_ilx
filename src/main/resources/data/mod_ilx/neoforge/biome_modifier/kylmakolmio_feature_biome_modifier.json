@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "frozen_river",
+    "snowy_plains",
+    "mod_ilx:hyhyhy",
+    "mod_ilx:extre"
+  ],
+  "features": "mod_ilx:kylmakolmio_feature",
+  "step": "underground_structures"
+}

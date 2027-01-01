@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "blo",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bab",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:nerdblock",
+    "b": "mod_ilx:manfaceblock"
+  },
+  "result": {
+    "id": "mod_ilx:illusionblock",
+    "count": 1
+  }
+}

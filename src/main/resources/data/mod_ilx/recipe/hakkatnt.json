@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    " c ",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:tnt",
+    "b": "mod_ilx:hyyheli",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "mod_ilx:tnthakka",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hamstra",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bab",
+    " c "
+  ],
+  "key": {
+    "a": "mod_ilx:hamaham",
+    "b": "minecraft:water_bucket",
+    "c": "mod_ilx:sillitikku"
+  },
+  "result": {
+    "id": "mod_ilx:hamstrasword",
+    "count": 1
+  }
+}

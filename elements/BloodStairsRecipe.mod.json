@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 4,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:BloodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:BloodPlanks"
-      },
-      {
-        "value": "CUSTOM:BloodPlanks"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:BloodPlanks"
-      },
-      {
-        "value": "CUSTOM:BloodPlanks"
-      },
-      {
-        "value": "CUSTOM:BloodPlanks"
-      }
+      "CUSTOM:BloodPlanks",
+      "",
+      "",
+      "CUSTOM:BloodPlanks",
+      "CUSTOM:BloodPlanks",
+      "",
+      "CUSTOM:BloodPlanks",
+      "CUSTOM:BloodPlanks",
+      "CUSTOM:BloodPlanks"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:BloodStairs"
-    },
+    "recipeReturnStack": "CUSTOM:BloodStairs",
     "name": "blood_stairs_recipe",
     "namespace": "mod"
   }

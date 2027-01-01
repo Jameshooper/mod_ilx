@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "veryop",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "def",
+    " e "
+  ],
+  "key": {
+    "a": "mod_ilx:unoreverseblock",
+    "b": "mod_ilx:allnotebooks",
+    "c": "mod_ilx:warpspeed",
+    "d": "mod_ilx:pruprupikseli",
+    "e": "minecraft:blaze_rod",
+    "f": "mod_ilx:unobtainium"
+  },
+  "result": {
+    "id": "mod_ilx:ultimatepik",
+    "count": 1
+  }
+}

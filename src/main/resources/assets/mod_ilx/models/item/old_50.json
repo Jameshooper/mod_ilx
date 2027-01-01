@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/disc_for_50"
+    "layer0": "mod_ilx:item/disc_for_50"
   }
 }

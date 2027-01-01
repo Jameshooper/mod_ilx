@@ -1,36 +1,35 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Special",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "ryyu",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Directiontool",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Special",
-    "harvestLevel": 1,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 2.0,
     "enchantability": 2,
     "damageVsEntity": 1.4000000000000001,
     "usageCount": 0,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [],
     "immuneToFire": false,
+    "blockDropsTier": "STONE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onRightClickedInAir": {
-      "name": "DirectiontoolRightClickedInAir"
-    },
-    "onEntityHitWith": {
-      "name": "Tooolhit"
-    },
-    "onItemInUseTick": {
-      "name": "Toolinhand"
-    }
+    "onRightClickedInAir": "DirectiontoolRightClickedInAir",
+    "onEntityHitWith": "Tooolhit",
+    "onItemInUseTick": "Toolinhand"
   }
 }

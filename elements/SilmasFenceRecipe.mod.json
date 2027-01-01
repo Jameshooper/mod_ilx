@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 3,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": "CUSTOM:SilmasPlanks"
-      }
+      "",
+      "",
+      "",
+      "CUSTOM:SilmasPlanks",
+      "Items.STICK",
+      "CUSTOM:SilmasPlanks",
+      "CUSTOM:SilmasPlanks",
+      "Items.STICK",
+      "CUSTOM:SilmasPlanks"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:SilmasFence"
-    },
+    "recipeReturnStack": "CUSTOM:SilmasFence",
     "name": "silmas_fence_recipe",
     "namespace": "mod"
   }

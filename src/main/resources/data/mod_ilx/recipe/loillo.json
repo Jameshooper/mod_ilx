@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "b b",
+    "bbb"
+  ],
+  "key": {
+    "a": "mod_ilx:beemium",
+    "b": "mod_ilx:lola"
+  },
+  "result": {
+    "id": "mod_ilx:laala",
+    "count": 1
+  }
+}

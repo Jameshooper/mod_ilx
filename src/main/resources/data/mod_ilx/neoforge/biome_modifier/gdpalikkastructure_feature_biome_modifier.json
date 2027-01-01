@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:gd",
+  "features": "mod_ilx:gdpalikkastructure_feature",
+  "step": "surface_structures"
+}

@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/house"
+    "layer0": "mod_ilx:item/house"
   }
 }

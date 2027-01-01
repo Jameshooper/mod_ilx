@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:Nakrium"
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.STICK"
-      },
-      {
-        "value": ""
-      }
+      "CUSTOM:Nakrium",
+      "CUSTOM:Nakrium",
+      "",
+      "CUSTOM:Nakrium",
+      "Items.STICK",
+      "",
+      "",
+      "Items.STICK",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:NakriumnAxe"
-    },
+    "recipeReturnStack": "CUSTOM:NakriumnAxe",
     "name": "nakriumn_axe_recipe",
     "namespace": "mod"
   }

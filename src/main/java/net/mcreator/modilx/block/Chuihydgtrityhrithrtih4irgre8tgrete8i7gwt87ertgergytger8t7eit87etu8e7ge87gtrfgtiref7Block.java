@@ -1,94 +1,18 @@
-
 package net.mcreator.modilx.block;
 
-import net.minecraftforge.registries.ObjectHolder;
-import net.minecraftforge.common.ToolType;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.minecraftforge.api.distmarker.Dist;
+import net.minecraft.world.level.material.PushReaction;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.Block;
 
-import net.minecraft.world.World;
-import net.minecraft.world.IBlockReader;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.particles.ParticleTypes;
-import net.minecraft.loot.LootContext;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Item;
-import net.minecraft.item.BlockItem;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.client.Minecraft;
-import net.minecraft.block.material.PushReaction;
-import net.minecraft.block.material.Material;
-import net.minecraft.block.SoundType;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.Block;
-
-import net.mcreator.modilx.itemgroup.IlxItemGroup;
-import net.mcreator.modilx.ModIlxModElements;
-
-import java.util.Random;
-import java.util.List;
-import java.util.Collections;
-
-@ModIlxModElements.ModElement.Tag
-public class Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7Block extends ModIlxModElements.ModElement {
-	@ObjectHolder("mod_ilx:chuihydgtrityhrithrtih_4irgre_8tgrete_8i_7gwt_87ertgergytger_8t_7eit_87etu_8e_7ge_87gtrfgtiref_7")
-	public static final Block block = null;
-
-	public Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7Block(ModIlxModElements instance) {
-		super(instance, 204);
+public class Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7Block extends Block {
+	public Chuihydgtrityhrithrtih4irgre8tgrete8i7gwt87ertgergytger8t7eit87etu8e7ge87gtrfgtiref7Block(BlockBehaviour.Properties properties) {
+		super(properties.strength(1f, 55f).requiresCorrectToolForDrops().noCollision().speedFactor(1.2f).pushReaction(PushReaction.POPPED).instrument(NoteBlockInstrument.BASEDRUM));
 	}
 
 	@Override
-	public void initElements() {
-		elements.blocks.add(() -> new CustomBlock());
-		elements.items.add(() -> new BlockItem(block, new Item.Properties().group(IlxItemGroup.tab)).setRegistryName(block.getRegistryName()));
-	}
-
-	public static class CustomBlock extends Block {
-		public CustomBlock() {
-			super(Block.Properties.create(Material.ROCK).sound(SoundType.STONE).hardnessAndResistance(1f, 55f).setLightLevel(s -> 0).harvestLevel(1)
-					.harvestTool(ToolType.PICKAXE).setRequiresTool().doesNotBlockMovement().speedFactor(1.2000000000000002f));
-			setRegistryName("chuihydgtrityhrithrtih_4irgre_8tgrete_8i_7gwt_87ertgergytger_8t_7eit_87etu_8e_7ge_87gtrfgtiref_7");
-		}
-
-		@Override
-		public int getOpacity(BlockState state, IBlockReader worldIn, BlockPos pos) {
-			return 15;
-		}
-
-		@Override
-		public PushReaction getPushReaction(BlockState state) {
-			return PushReaction.DESTROY;
-		}
-
-		@Override
-		public List<ItemStack> getDrops(BlockState state, LootContext.Builder builder) {
-			List<ItemStack> dropsOriginal = super.getDrops(state, builder);
-			if (!dropsOriginal.isEmpty())
-				return dropsOriginal;
-			return Collections.singletonList(new ItemStack(Blocks.COMMAND_BLOCK));
-		}
-
-		@OnlyIn(Dist.CLIENT)
-		@Override
-		public void animateTick(BlockState blockstate, World world, BlockPos pos, Random random) {
-			super.animateTick(blockstate, world, pos, random);
-			PlayerEntity entity = Minecraft.getInstance().player;
-			int x = pos.getX();
-			int y = pos.getY();
-			int z = pos.getZ();
-			if (true)
-				for (int l = 0; l < 2; ++l) {
-					double d0 = (x + random.nextFloat());
-					double d1 = (y + random.nextFloat());
-					double d2 = (z + random.nextFloat());
-					int i1 = random.nextInt(2) * 2 - 1;
-					double d3 = (random.nextFloat() - 0.5D) * 1.699999998509884D;
-					double d4 = (random.nextFloat() - 0.5D) * 1.699999998509884D;
-					double d5 = (random.nextFloat() - 0.5D) * 1.699999998509884D;
-					world.addParticle(ParticleTypes.EXPLOSION, d0, d1, d2, d3, d4, d5);
-				}
-		}
+	public int getLightDampening(BlockState state) {
+		return 15;
 	}
 }

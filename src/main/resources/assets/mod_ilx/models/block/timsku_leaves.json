@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "mod_ilx:blocks/timsku_leaves",
-    "up": "mod_ilx:blocks/timsku_leaves",
-    "north": "mod_ilx:blocks/timsku_leaves",
-    "east": "mod_ilx:blocks/timsku_leaves",
-    "south": "mod_ilx:blocks/timsku_leaves",
-    "west": "mod_ilx:blocks/timsku_leaves",
-    "particle": "mod_ilx:blocks/timsku_leaves"
+    "down": "mod_ilx:block/timsku_leaves",
+    "up": "mod_ilx:block/timsku_leaves",
+    "north": "mod_ilx:block/timsku_leaves",
+    "east": "mod_ilx:block/timsku_leaves",
+    "south": "mod_ilx:block/timsku_leaves",
+    "west": "mod_ilx:block/timsku_leaves",
+    "particle": "mod_ilx:block/timsku_leaves"
   }
 }

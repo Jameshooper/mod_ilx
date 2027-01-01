@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "plains",
+    "desert"
+  ],
+  "features": "mod_ilx:pyramidebutbetter_feature",
+  "step": "surface_structures"
+}

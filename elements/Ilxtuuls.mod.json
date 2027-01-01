@@ -1,11 +1,10 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Ilxtuuls",
-    "icon": {
-      "value": "CUSTOM:Allaluul"
-    },
-    "showSearch": false
+    "icon": "CUSTOM:Allaluul",
+    "showSearch": false,
+    "hideTitle": false
   }
 }

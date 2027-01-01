@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:ohio"
+    },
+    "title": {
+      "translate": "advancements.ohio_advncment.title"
+    },
+    "description": {
+      "translate": "advancements.ohio_advncment.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ohio_advncment_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 19
+  },
+  "parent": "mod_ilx:vovolo"
+}

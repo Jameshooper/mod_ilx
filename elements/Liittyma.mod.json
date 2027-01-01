@@ -1,9 +1,11 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "painting",
   "definition": {
     "texture": "ased.png",
     "width": 32,
-    "height": 16
+    "height": 16,
+    "title": "Liittyma",
+    "author": "Unknown"
   }
 }

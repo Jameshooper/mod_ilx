@@ -1,8 +1,8 @@
 {
   "parent": "mod_ilx:custom/pontto",
   "textures": {
-    "all": "mod_ilx:blocks/tama",
-    "particle": "mod_ilx:blocks/tama",
-    "0": "mod_ilx:blocks/tama"
+    "all": "mod_ilx:block/tama",
+    "particle": "mod_ilx:block/tama",
+    "0": "mod_ilx:block/tama"
   }
 }

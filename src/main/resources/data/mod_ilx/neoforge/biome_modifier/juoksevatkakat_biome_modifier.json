@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "mod_ilx:kiemura",
+    "mod_ilx:kaupunki",
+    "mod_ilx:gypryt",
+    "plains",
+    "desert",
+    "mod_ilx:isopuubiom",
+    "mod_ilx:saulibiome",
+    "mod_ilx:lollomaha",
+    "forest"
+  ],
+  "spawners": {
+    "type": "mod_ilx:juoksevatkakat",
+    "weight": 1,
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "mod_ilx:sakupainting",
+  "height": 4,
+  "width": 4,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.mod_ilx.sakupainting.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.mod_ilx.sakupainting.author"
+  }
+}

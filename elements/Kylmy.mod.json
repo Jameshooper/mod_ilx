@@ -1,49 +1,59 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "dimension",
   "definition": {
     "biomesInDimension": [
-      {
-        "value": "frozen_river"
-      },
-      {
-        "value": "snowy_tundra"
-      },
-      {
-        "value": "CUSTOM:Hyhyhy"
-      },
-      {
-        "value": "CUSTOM:Extre"
-      }
+      "frozen_river",
+      "snowy_tundra",
+      "CUSTOM:Hyhyhy",
+      "CUSTOM:Extre"
     ],
+    "biomesInDimensionCaves": [],
     "worldGenType": "Normal world gen",
-    "mainFillerBlock": {
-      "value": "CUSTOM:Kyhylmastone"
-    },
-    "fluidBlock": {
-      "value": "Blocks.ICE"
-    },
+    "mainFillerBlock": "CUSTOM:Kyhylmastone",
+    "fluidBlock": "Blocks.ICE",
+    "seaLevel": 63,
+    "generateOreVeins": true,
+    "generateAquifers": true,
+    "horizontalNoiseSize": 1,
+    "verticalNoiseSize": 2,
+    "defaultEffects": "overworld",
+    "useCustomEffects": true,
+    "hasClouds": false,
+    "cloudHeight": 192,
+    "skyType": "NONE",
+    "sunHeightAffectsFog": false,
     "canRespawnHere": true,
     "hasFog": false,
-    "isDark": false,
+    "ambientLight": 0.5,
     "doesWaterVaporize": false,
-    "sleepResult": "ALLOW",
+    "hasFixedTime": false,
+    "fixedTimeValue": 0,
+    "coordinateScale": 1.0,
+    "infiniburnTag": "minecraft:infiniburn_overworld",
+    "enableCustomSkyboxTextures": false,
+    "enableCustomSunMoonTextures": false,
+    "bedWorks": true,
     "hasSkyLight": false,
     "imitateOverworldBehaviour": false,
-    "portalFrame": {
-      "value": "CUSTOM:Hyhhy"
-    },
-    "portalParticles": {
-      "value": "WHITE_ASH"
-    },
+    "piglinSafe": true,
+    "hasRaids": false,
+    "minMonsterSpawnLightLimit": 0,
+    "maxMonsterSpawnLightLimit": 7,
+    "monsterSpawnBlockLightLimit": 0,
+    "portalFrame": "CUSTOM:Hyhhy",
+    "portalParticles": "WHITE_ASH",
     "portalLuminance": 0,
-    "portalSound": {
-      "value": "block.portal.ambient"
-    },
+    "portalSound": "block.portal.ambient",
+    "enableIgniter": true,
     "igniterName": "Kylmy Portal Igniter",
-    "igniterTab": {
-      "value": "CUSTOM:Ilx"
+    "igniterRarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
+    "creativeTabs": [
+      "CUSTOM:Ilx"
+    ],
     "texture": "tryt",
     "portalTexture": "htyht",
     "enablePortal": true

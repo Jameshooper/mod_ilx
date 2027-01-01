@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "mod_ilx:poop",
+    "b": "#minecraft:planks"
+  },
+  "result": {
+    "id": "mod_ilx:slapbattlesdimension",
+    "count": 1
+  }
+}

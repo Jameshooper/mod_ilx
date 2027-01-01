@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mod_ilx:volcano_biome",
+  "features": "mod_ilx:volcanostructure_feature",
+  "step": "surface_structures"
+}

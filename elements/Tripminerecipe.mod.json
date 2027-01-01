@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "tripmine",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Digitalblock"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Digitalblock"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Loopingblock"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Digitalblock"
-      },
-      {
-        "value": "CUSTOM:Blagaimnumingot"
-      },
-      {
-        "value": "CUSTOM:Digitalblock"
-      }
+      "CUSTOM:Digitalblock",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Digitalblock",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Loopingblock",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Digitalblock",
+      "CUSTOM:Blagaimnumingot",
+      "CUSTOM:Digitalblock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Subspacetripmine"
-    },
+    "recipeReturnStack": "CUSTOM:Subspacetripmine",
     "name": "tripminerecipe",
     "namespace": "mod"
   }

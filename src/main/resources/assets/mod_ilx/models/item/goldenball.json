@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/retrte"
+    "layer0": "mod_ilx:item/retrte"
   },
   "display": {
     "thirdperson_righthand": {

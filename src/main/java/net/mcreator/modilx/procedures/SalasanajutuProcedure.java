@@ -1,54 +1,28 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
-import net.minecraft.client.gui.widget.TextFieldWidget;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.chat.Component;
 
-import net.mcreator.modilx.ModIlxModVariables;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.HashMap;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMenus;
 
 public class SalasanajutuProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure Salasanajutu!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("guistate") == null) {
-			if (!dependencies.containsKey("guistate"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency guistate for procedure Salasanajutu!");
-			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		HashMap guistate = (HashMap) dependencies.get("guistate");
-		if ((new Object() {
-			public String getText() {
-				TextFieldWidget _tf = (TextFieldWidget) guistate.get("text:sala_sana");
-				if (_tf != null) {
-					return _tf.getText();
-				}
-				return "";
-			}
-		}.getText()).equals("4243")) {
+		if (((entity instanceof Player _entity0 && _entity0.containerMenu instanceof ModIlxModMenus.MenuAccessor _menu0) ? _menu0.getMenuState(0, "sala_sana", "") : "").equals("4243")) {
 			{
-				double _setval = ((entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null)
-						.orElse(new ModIlxModVariables.PlayerVariables())).credits + 10);
-				entity.getCapability(ModIlxModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.credits = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+				ModIlxModVariables.PlayerVariables _vars = entity.getData(ModIlxModVariables.PLAYER_VARIABLES);
+				_vars.credits = entity.getData(ModIlxModVariables.PLAYER_VARIABLES).credits + 10;
+				_vars.markSyncDirty();
 			}
 		} else {
-			if (entity instanceof PlayerEntity && !entity.world.isRemote()) {
-				((PlayerEntity) entity).sendStatusMessage(new StringTextComponent("incorrect password!"), (false));
-			}
-			if (entity instanceof PlayerEntity)
-				((PlayerEntity) entity).closeScreen();
+			if (entity instanceof ServerPlayer _player)
+				_player.sendSystemMessage(Component.literal("incorrect password!"), false);
+			if (entity instanceof Player _player)
+				_player.closeContainer();
 		}
 	}
 }

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lotossa",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "mod_ilx:raha_1000",
+    "b": "minecraft:paper"
+  },
+  "result": {
+    "id": "mod_ilx:lotteryticked",
+    "count": 2
+  }
+}

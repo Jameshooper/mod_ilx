@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "infblock",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bbb",
+    "aba"
+  ],
+  "key": {
+    "a": "mod_ilx:unium",
+    "b": "mod_ilx:blagaimnumingot"
+  },
+  "result": {
+    "id": "mod_ilx:infinityblock",
+    "count": 1
+  }
+}

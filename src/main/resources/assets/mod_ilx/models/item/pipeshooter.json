@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "mod_ilx:items/piippola"
+    "layer0": "mod_ilx:item/piippola"
   },
   "display": {
     "thirdperson_righthand": {

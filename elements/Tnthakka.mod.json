@@ -1,37 +1,36 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "tool",
   "definition": {
+    "toolType": "Pickaxe",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "fgh",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Tnthakka",
-    "specialInfo": [],
-    "creativeTab": {
-      "value": "CUSTOM:Ilxtuuls"
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
     },
-    "toolType": "Pickaxe",
-    "harvestLevel": 7,
+    "creativeTabs": [
+      "CUSTOM:Ilxtuuls"
+    ],
     "efficiency": 4.0,
     "attackSpeed": 1.0,
     "enchantability": 2,
     "damageVsEntity": 4.0,
     "usageCount": 100,
-    "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
-      {
-        "value": "Blocks.TNT"
-      }
+      "Blocks.TNT"
     ],
     "immuneToFire": false,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onEntityHitWith": {
-      "name": "TnthakkaLivingEntityIsHitWithTool"
-    },
-    "onBlockDestroyedWithTool": {
-      "name": "TnthakkaBlockDestroyedWithTool"
-    }
+    "onEntityHitWith": "TnthakkaLivingEntityIsHitWithTool",
+    "onBlockDestroyedWithTool": "TnthakkaBlockDestroyedWithTool"
   }
 }

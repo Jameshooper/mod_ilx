@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "mod_ilx:unoreverseblock",
+    "b": "mod_ilx:uno_reverse"
+  },
+  "result": {
+    "id": "mod_ilx:legendaryreversecard",
+    "count": 1
+  }
+}

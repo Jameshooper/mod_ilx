@@ -1,240 +1,89 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.particles.SimpleParticleType;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.item.ItemStack;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.KillsPotionEffect;
-import net.mcreator.modilx.particle.EfefefectredParticle;
-import net.mcreator.modilx.item.KillstreakItem;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModParticleTypes;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
+import net.mcreator.modilx.init.ModIlxModItems;
 
 public class Onkilled2Procedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure Onkilled2!");
+	public static void execute(LevelAccessor world, Entity sourceentity) {
+		if (sourceentity == null)
 			return;
-		}
-		if (dependencies.get("sourceentity") == null) {
-			if (!dependencies.containsKey("sourceentity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency sourceentity for procedure Onkilled2!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		Entity sourceentity = (Entity) dependencies.get("sourceentity");
-		if (((sourceentity instanceof LivingEntity) ? ((LivingEntity) sourceentity).getHeldItemMainhand() : ItemStack.EMPTY)
-				.getItem() == KillstreakItem.block) {
-			if (world instanceof World && !world.isRemote()) {
-				((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:killstreak_kill")),
-						SoundCategory.NEUTRAL, (float) 4, (float) 1);
-			} else {
-				((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-						(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:killstreak_kill")),
-						SoundCategory.NEUTRAL, (float) 4, (float) 1, false);
-			}
-			if (world instanceof ServerWorld) {
-				((ServerWorld) world).spawnParticle(EfefefectredParticle.particle, (sourceentity.getPosX()), (sourceentity.getPosY()),
-						(sourceentity.getPosZ()), (int) 50, 1.2, 1.2, 1.2, 0.8);
-			}
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.BLINDNESS, (int) 20, (int) 1, (false), (false)));
-			if (sourceentity instanceof LivingEntity)
-				((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.NIGHT_VISION, (int) 20, (int) 1, (false), (false)));
-			if (!(new Object() {
-				boolean check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return true;
-						}
-					}
-					return false;
-				}
-			}.check(sourceentity))) {
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(KillsPotionEffect.potion, (int) 999999999, (int) 1));
-				if (sourceentity instanceof PlayerEntity && !sourceentity.world.isRemote()) {
-					((PlayerEntity) sourceentity)
-							.sendStatusMessage(new StringTextComponent((new java.text.DecimalFormat("##.##").format(new Object() {
-								int check(Entity _entity) {
-									if (_entity instanceof LivingEntity) {
-										Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-										for (EffectInstance effect : effects) {
-											if (effect.getPotion() == KillsPotionEffect.potion)
-												return effect.getAmplifier();
-										}
-									}
-									return 0;
-								}
-							}.check(sourceentity)))), (true));
-				}
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:tacobell")),
-							SoundCategory.NEUTRAL, (float) 9, (float) 1);
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == ModIlxModItems.KILLSTREAK.get()) {
+			if (world instanceof Level _level) {
+				if (!_level.isClientSide()) {
+					_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:killstreak_kill")), SoundSource.NEUTRAL, 4, 1);
 				} else {
-					((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:tacobell")),
-							SoundCategory.NEUTRAL, (float) 9, (float) 1, false);
+					_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:killstreak_kill")), SoundSource.NEUTRAL, 4, 1, false);
 				}
-				sourceentity.setCustomName(new StringTextComponent((new java.text.DecimalFormat("##.##").format(new Object() {
-					int check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == KillsPotionEffect.potion)
-									return effect.getAmplifier();
-							}
-						}
-						return 0;
-					}
-				}.check(sourceentity)))));
-			} else {
-				if (sourceentity instanceof LivingEntity)
-					((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(KillsPotionEffect.potion, (int) 999999999, (int) (new Object() {
-						int check(Entity _entity) {
-							if (_entity instanceof LivingEntity) {
-								Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-								for (EffectInstance effect : effects) {
-									if (effect.getPotion() == KillsPotionEffect.potion)
-										return effect.getAmplifier();
-								}
-							}
-							return 0;
-						}
-					}.check(sourceentity) + 1)));
-				if (sourceentity instanceof PlayerEntity && !sourceentity.world.isRemote()) {
-					((PlayerEntity) sourceentity)
-							.sendStatusMessage(new StringTextComponent((new java.text.DecimalFormat("##.##").format(new Object() {
-								int check(Entity _entity) {
-									if (_entity instanceof LivingEntity) {
-										Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-										for (EffectInstance effect : effects) {
-											if (effect.getPotion() == KillsPotionEffect.potion)
-												return effect.getAmplifier();
-										}
-									}
-									return 0;
-								}
-							}.check(sourceentity)))), (true));
-				}
-				if (world instanceof World && !world.isRemote()) {
-					((World) world).playSound(null, new BlockPos(sourceentity.getPosX(), sourceentity.getPosY(), sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:tacobell")),
-							SoundCategory.NEUTRAL, (float) 9, (float) 1);
-				} else {
-					((World) world).playSound((sourceentity.getPosX()), (sourceentity.getPosY()), (sourceentity.getPosZ()),
-							(net.minecraft.util.SoundEvent) ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("mod_ilx:tacobell")),
-							SoundCategory.NEUTRAL, (float) 9, (float) 1, false);
-				}
-				sourceentity.setCustomName(new StringTextComponent((new java.text.DecimalFormat("##.##").format(new Object() {
-					int check(Entity _entity) {
-						if (_entity instanceof LivingEntity) {
-							Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-							for (EffectInstance effect : effects) {
-								if (effect.getPotion() == KillsPotionEffect.potion)
-									return effect.getAmplifier();
-							}
-						}
-						return 0;
-					}
-				}.check(sourceentity)))));
 			}
-			if (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
+			if (world instanceof ServerLevel _level)
+				_level.sendParticles((SimpleParticleType) (ModIlxModParticleTypes.EFEFEFECTRED.get()), (sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), 50, 1.2, 1.2, 1.2, 0.8);
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 20, 1, false, false));
+			if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 20, 1, false, false));
+			if (!(sourceentity instanceof LivingEntity _livEnt12 && _livEnt12.hasEffect(ModIlxModMobEffects.KILLS))) {
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.KILLS, 999999999, 1));
+				if (sourceentity instanceof ServerPlayer _player)
+					_player.sendSystemMessage(Component.literal(
+							(new java.text.DecimalFormat("##.##").format(sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0))), true);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:tacobell")), SoundSource.NEUTRAL, 9, 1);
+					} else {
+						_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:tacobell")), SoundSource.NEUTRAL, 9, 1, false);
 					}
-					return 0;
 				}
-			}.check(sourceentity) > 10 && new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
+				sourceentity.setCustomName(
+						Component.literal((new java.text.DecimalFormat("##.##").format(sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0))));
+			} else {
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.KILLS, 999999999,
+							(sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) + 1));
+				if (sourceentity instanceof ServerPlayer _player)
+					_player.sendSystemMessage(Component.literal(
+							(new java.text.DecimalFormat("##.##").format(sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0))), true);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(sourceentity.getX(), sourceentity.getY(), sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:tacobell")), SoundSource.NEUTRAL, 9, 1);
+					} else {
+						_level.playLocalSound((sourceentity.getX()), (sourceentity.getY()), (sourceentity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("mod_ilx:tacobell")), SoundSource.NEUTRAL, 9, 1, false);
 					}
-					return 0;
 				}
-			}.check(sourceentity) < 75) {
+				sourceentity.setCustomName(
+						Component.literal((new java.text.DecimalFormat("##.##").format(sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0))));
+			}
+			if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) > 10
+					&& (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 75) {
 				if (Math.random() < 0.33) {
-					if (sourceentity instanceof LivingEntity)
-						((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.STRENGTH, (int) 999999999, (int) (new Object() {
-							int check(Entity _entity) {
-								if (_entity instanceof LivingEntity) {
-									Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-									for (EffectInstance effect : effects) {
-										if (effect.getPotion() == Effects.STRENGTH)
-											return effect.getAmplifier();
-									}
-								}
-								return 0;
-							}
-						}.check(sourceentity) + 1), (false), (false)));
+					if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 999999999, (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(MobEffects.STRENGTH) ? _livEnt.getEffect(MobEffects.STRENGTH).getAmplifier() : 0) + 1,
+								false, false));
 				}
 			}
-			if (new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
-					}
-					return 0;
-				}
-			}.check(sourceentity) > 25 && new Object() {
-				int check(Entity _entity) {
-					if (_entity instanceof LivingEntity) {
-						Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-						for (EffectInstance effect : effects) {
-							if (effect.getPotion() == KillsPotionEffect.potion)
-								return effect.getAmplifier();
-						}
-					}
-					return 0;
-				}
-			}.check(sourceentity) < 50) {
+			if ((sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) > 25
+					&& (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.KILLS) ? _livEnt.getEffect(ModIlxModMobEffects.KILLS).getAmplifier() : 0) < 50) {
 				if (Math.random() < 0.3) {
-					if (sourceentity instanceof LivingEntity)
-						((LivingEntity) sourceentity).addPotionEffect(new EffectInstance(Effects.SPEED, (int) 999999999, (int) (new Object() {
-							int check(Entity _entity) {
-								if (_entity instanceof LivingEntity) {
-									Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-									for (EffectInstance effect : effects) {
-										if (effect.getPotion() == Effects.SPEED)
-											return effect.getAmplifier();
-									}
-								}
-								return 0;
-							}
-						}.check(sourceentity) + 1), (false), (false)));
+					if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+						_entity.addEffect(
+								new MobEffectInstance(MobEffects.SPEED, 999999999, (sourceentity instanceof LivingEntity _livEnt && _livEnt.hasEffect(MobEffects.SPEED) ? _livEnt.getEffect(MobEffects.SPEED).getAmplifier() : 0) + 1, false, false));
 				}
 			}
 		}

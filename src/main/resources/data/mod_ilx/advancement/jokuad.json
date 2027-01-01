@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:joku"
+    },
+    "title": {
+      "translate": "advancements.jokuad.title"
+    },
+    "description": {
+      "translate": "advancements.jokuad.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "jokuad_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "mod_ilx:joku"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "mod_ilx:fruitsan"
+}

@@ -1,43 +1,23 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
 
-import net.mcreator.modilx.potion.IcefeetPotionEffect;
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
-import java.util.Collection;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 
 public class IcefeetPotionStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure IcefeetPotionStartedapplied!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
 		double slip = 0;
 		boolean speed = false;
-		slip = (new Object() {
-			int check(Entity _entity) {
-				if (_entity instanceof LivingEntity) {
-					Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-					for (EffectInstance effect : effects) {
-						if (effect.getPotion() == IcefeetPotionEffect.potion)
-							return effect.getAmplifier();
-					}
-				}
-				return 0;
-			}
-		}.check(entity));
-		if (entity.getMotion().getZ() > 0) {
-			if (entity.getMotion().getX() > 0) {
-				if (entity.getMotion().getZ() < 30) {
-					if (entity.getMotion().getX() < 30) {
-						entity.setMotion((entity.getMotion().getX() + slip), 0, (entity.getMotion().getZ() + slip));
+		slip = entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(ModIlxModMobEffects.ICEFEET) ? _livEnt.getEffect(ModIlxModMobEffects.ICEFEET).getAmplifier() : 0;
+		if (entity.getDeltaMovement().z() > 0) {
+			if (entity.getDeltaMovement().x() > 0) {
+				if (entity.getDeltaMovement().z() < 30) {
+					if (entity.getDeltaMovement().x() < 30) {
+						entity.setDeltaMovement(new Vec3((entity.getDeltaMovement().x() + slip), 0, (entity.getDeltaMovement().z() + slip)));
 					}
 				}
 			}

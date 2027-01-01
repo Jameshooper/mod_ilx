@@ -1,8 +1,9 @@
 {
   "parent": "block/stairs",
   "textures": {
-    "bottom": "mod_ilx:blocks/timsku_planks",
-    "top": "mod_ilx:blocks/timsku_planks",
-    "side": "mod_ilx:blocks/timsku_planks"
+    "particle": "mod_ilx:block/timsku_planks",
+    "bottom": "mod_ilx:block/timsku_planks",
+    "top": "mod_ilx:block/timsku_planks",
+    "side": "mod_ilx:block/timsku_planks"
   }
 }

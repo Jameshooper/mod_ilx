@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:Healingblock"
-      },
-      {
-        "value": "CUSTOM:Rainbowfrogblock"
-      },
-      {
-        "value": "CUSTOM:Healingblock"
-      },
-      {
-        "value": "CUSTOM:Illusionblock"
-      },
-      {
-        "value": "CUSTOM:Loopblock"
-      },
-      {
-        "value": "CUSTOM:Illusionblock"
-      },
-      {
-        "value": "CUSTOM:Grypriumbock"
-      },
-      {
-        "value": "CUSTOM:Digitalblock"
-      },
-      {
-        "value": "CUSTOM:Grypriumbock"
-      }
+      "CUSTOM:Healingblock",
+      "CUSTOM:Rainbowfrogblock",
+      "CUSTOM:Healingblock",
+      "CUSTOM:Illusionblock",
+      "CUSTOM:Loopblock",
+      "CUSTOM:Illusionblock",
+      "CUSTOM:Grypriumbock",
+      "CUSTOM:Digitalblock",
+      "CUSTOM:Grypriumbock"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:Satisfyingnium"
-    },
+    "recipeReturnStack": "CUSTOM:Satisfyingnium",
     "name": "satisfyingrecip",
     "namespace": "mod"
   }

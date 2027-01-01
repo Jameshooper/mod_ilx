@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:pakly"
+    },
+    "title": {
+      "translate": "advancements.insanekiller.title"
+    },
+    "description": {
+      "translate": "advancements.insanekiller.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "insanekiller_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 14
+  },
+  "parent": "mod_ilx:notbad"
+}

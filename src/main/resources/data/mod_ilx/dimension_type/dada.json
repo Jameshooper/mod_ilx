@@ -1,17 +1,44 @@
 {
-  "ultrawarm": false,
-  "natural": true,
-  "piglin_safe": false,
-  "respawn_anchor_works": true,
-  "bed_works": true,
-  "has_raids": true,
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "creative": {
+        "max_delay": 24000,
+        "min_delay": 12000,
+        "sound": "minecraft:music.creative"
+      },
+      "default": {
+        "max_delay": 24000,
+        "min_delay": 12000,
+        "sound": "minecraft:music.game"
+      }
+    },
+    "minecraft:gameplay/eyeblossom_open": true,
+    "minecraft:gameplay/creaking_active": true,
+    "minecraft:visual/cloud_height": 192,
+    "minecraft:visual/cloud_color": "#ccffffff",
+    "minecraft:visual/ambient_light_color": "#0a0a0a",
+    "minecraft:gameplay/can_start_raid": true,
+    "minecraft:gameplay/respawn_anchor_works": true
+  },
   "has_skylight": true,
   "has_ceiling": false,
+  "has_ender_dragon_fight": false,
   "coordinate_scale": 1,
   "ambient_light": 0,
-  "logical_height": 256,
-  "infiniburn": "minecraft:infiniburn_overworld",
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "timelines": [
+    "minecraft:villager_schedule",
+    "mod_ilx:dada_effects"
+  ],
+  "default_clock": "minecraft:overworld",
   "min_y": 0,
   "height": 256,
-  "effects": "mod_ilx:dada"
+  "logical_height": 256,
+  "monster_spawn_light_level": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 0,
+    "max_inclusive": 7
+  },
+  "monster_spawn_block_light_limit": 0,
+  "skybox": "overworld"
 }

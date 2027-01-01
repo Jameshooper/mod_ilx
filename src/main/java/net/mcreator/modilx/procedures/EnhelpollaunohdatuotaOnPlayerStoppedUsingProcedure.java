@@ -1,20 +1,15 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.item.ItemStack;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.core.component.DataComponents;
 
 public class EnhelpollaunohdatuotaOnPlayerStoppedUsingProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("itemstack") == null) {
-			if (!dependencies.containsKey("itemstack"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency itemstack for procedure EnhelpollaunohdatuotaOnPlayerStoppedUsing!");
-			return;
+	public static void execute(ItemStack itemstack) {
+		{
+			final String _tagName = "madsound";
+			final boolean _tagValue = false;
+			CustomData.update(DataComponents.CUSTOM_DATA, itemstack, tag -> tag.putBoolean(_tagName, _tagValue));
 		}
-		ItemStack itemstack = (ItemStack) dependencies.get("itemstack");
-		itemstack.getOrCreateTag().putBoolean("madsound", (false));
 	}
 }

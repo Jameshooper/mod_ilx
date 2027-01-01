@@ -1,45 +1,28 @@
 {
-  "_fv": 18,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      },
-      {
-        "value": "CUSTOM:LavaoDust"
-      }
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust",
+      "CUSTOM:LavaoDust"
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:LavaoBlock"
-    },
+    "recipeReturnStack": "CUSTOM:LavaoBlock",
     "name": "lavao_ore_block_recipe",
     "namespace": "mod"
   }

@@ -1,45 +1,28 @@
 {
-  "_fv": 28,
+  "_fv": 92,
   "_type": "recipe",
   "definition": {
     "recipeType": "Crafting",
-    "xpReward": 0.0,
-    "cookingTime": 200,
     "recipeRetstackSize": 1,
     "group": "almont",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      {
-        "value": ""
-      },
-      {
-        "value": "CUSTOM:MagicaliumBlock"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.POTIONITEM"
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": "Items.GLOWSTONE_DUST"
-      },
-      {
-        "value": ""
-      }
+      "",
+      "CUSTOM:MagicaliumBlock",
+      "",
+      "",
+      "Items.POTIONITEM",
+      "",
+      "",
+      "Items.GLOWSTONE_DUST",
+      ""
     ],
-    "recipeReturnStack": {
-      "value": "CUSTOM:AlmontWaterDrink"
-    },
+    "recipeReturnStack": "CUSTOM:AlmontWaterDrink",
     "name": "almontwaterrecipe",
     "namespace": "mod"
   }

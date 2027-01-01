@@ -1,322 +1,126 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.common.MinecraftForge;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.resources.Identifier;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.BlockPos;
 
-import net.minecraft.world.server.ServerWorld;
-import net.minecraft.world.gen.feature.template.Template;
-import net.minecraft.world.gen.feature.template.PlacementSettings;
-import net.minecraft.world.World;
-import net.minecraft.world.IWorld;
-import net.minecraft.world.GameRules;
-import net.minecraft.util.text.StringTextComponent;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.AxisAlignedBB;
-import net.minecraft.util.Rotation;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.Mirror;
-import net.minecraft.potion.Effects;
-import net.minecraft.potion.EffectInstance;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.LivingEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.potion.SlaproyaleinPotionEffect;
-import net.mcreator.modilx.ModIlxModVariables;
+import net.mcreator.modilx.network.ModIlxModVariables;
+import net.mcreator.modilx.init.ModIlxModMobEffects;
 import net.mcreator.modilx.ModIlxMod;
 
-import java.util.stream.Stream;
-import java.util.stream.Collectors;
-import java.util.function.Function;
-import java.util.Map;
-import java.util.List;
-import java.util.HashMap;
 import java.util.Comparator;
-import java.util.Collections;
-import java.util.Collection;
-import java.util.AbstractMap;
 
 public class SlaproyalePlayerEntersDimensionProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("world") == null) {
-			if (!dependencies.containsKey("world"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency world for procedure SlaproyalePlayerEntersDimension!");
+	public static void execute(LevelAccessor world, Entity entity) {
+		if (entity == null)
 			return;
-		}
-		if (dependencies.get("x") == null) {
-			if (!dependencies.containsKey("x"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency x for procedure SlaproyalePlayerEntersDimension!");
-			return;
-		}
-		if (dependencies.get("y") == null) {
-			if (!dependencies.containsKey("y"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency y for procedure SlaproyalePlayerEntersDimension!");
-			return;
-		}
-		if (dependencies.get("z") == null) {
-			if (!dependencies.containsKey("z"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency z for procedure SlaproyalePlayerEntersDimension!");
-			return;
-		}
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure SlaproyalePlayerEntersDimension!");
-			return;
-		}
-		IWorld world = (IWorld) dependencies.get("world");
-		double x = dependencies.get("x") instanceof Integer ? (int) dependencies.get("x") : (double) dependencies.get("x");
-		double y = dependencies.get("y") instanceof Integer ? (int) dependencies.get("y") : (double) dependencies.get("y");
-		double z = dependencies.get("z") instanceof Integer ? (int) dependencies.get("z") : (double) dependencies.get("z");
-		Entity entity = (Entity) dependencies.get("entity");
 		{
-			List<Entity> _entfound = world.getEntitiesWithinAABB(Entity.class,
-					new AxisAlignedBB(50 - (500 / 2d), 100 - (500 / 2d), 50 - (500 / 2d), 50 + (500 / 2d), 100 + (500 / 2d), 50 + (500 / 2d)), null)
-					.stream().sorted(new Object() {
-						Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-							return Comparator.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-						}
-					}.compareDistOf(50, 100, 50)).collect(Collectors.toList());
-			for (Entity entityiterator : _entfound) {
-				if (!(entityiterator instanceof PlayerEntity)) {
-					if (!entityiterator.world.isRemote())
-						entityiterator.remove();
+			final Vec3 _center = new Vec3(50, 100, 50);
+			for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(500 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+				if (!(entityiterator instanceof Player)) {
+					if (!entityiterator.level().isClientSide())
+						entityiterator.discard();
 				}
 			}
 		}
-		if (world instanceof World) {
-			((World) world).getGameRules().get(GameRules.DO_MOB_SPAWNING).set((false), ((World) world).getServer());
-		}
-		new Object() {
-			private int ticks = 0;
-			private float waitTicks;
-			private IWorld world;
-
-			public void start(IWorld world, int waitTicks) {
-				this.waitTicks = waitTicks;
-				MinecraftForge.EVENT_BUS.register(this);
-				this.world = world;
+		if (world instanceof ServerLevel _serverLevel)
+			_serverLevel.getGameRules().set(GameRules.SPAWN_MOBS, false, world.getServer());
+		ModIlxMod.queueServerWork(40, () -> {
+			{
+				Entity _ent = entity;
+				double _tx = 0;
+				double _ty = 150;
+				double _tz = 0;
+				_ent.teleportTo(_tx, _ty, _tz);
+				if (_ent instanceof ServerPlayer _serverPlayer)
+					_serverPlayer.connection.teleport(_tx, _ty, _tz, _ent.getYRot(), _ent.getXRot());
 			}
-
-			@SubscribeEvent
-			public void tick(TickEvent.ServerTickEvent event) {
-				if (event.phase == TickEvent.Phase.END) {
-					this.ticks += 1;
-					if (this.ticks >= this.waitTicks)
-						run();
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 400, 2, false, false));
+			if (world instanceof ServerLevel _serverworld) {
+				StructureTemplate template = _serverworld.getStructureTemplateManager().getOrCreate(Identifier.fromNamespaceAndPath("mod_ilx", "slaproyaleplace40"));
+				if (template != null) {
+					template.placeInWorld(_serverworld, new BlockPos(-21, 100, -21), new BlockPos(-21, 100, -21), new StructurePlaceSettings().setRotation(Rotation.NONE).setMirror(Mirror.NONE).setIgnoreEntities(false), _serverworld.getRandom(), 3);
 				}
 			}
-
-			private void run() {
-				{
-					Entity _ent = entity;
-					_ent.setPositionAndUpdate(0, 150, 0);
-					if (_ent instanceof ServerPlayerEntity) {
-						((ServerPlayerEntity) _ent).connection.setPlayerLocation(0, 150, 0, _ent.rotationYaw, _ent.rotationPitch,
-								Collections.emptySet());
-					}
+			ModIlxMod.queueServerWork(20, () -> {
+				for (int _i1 = 0; _i1 < 31 - world.players().size(); _i1++) {
+					SpawnrandomentityProcedure.execute(world, Math.random() * 40 - 20, 150, Math.random() * 40 - 20);
 				}
-				if (entity instanceof LivingEntity)
-					((LivingEntity) entity).addPotionEffect(new EffectInstance(Effects.SLOW_FALLING, (int) 400, (int) 2, (false), (false)));
-				if (world instanceof ServerWorld) {
-					Template template = ((ServerWorld) world).getStructureTemplateManager()
-							.getTemplateDefaulted(new ResourceLocation("mod_ilx", "slaproyaleplace40"));
-					if (template != null) {
-						template.func_237144_a_((ServerWorld) world, new BlockPos(-21, 100, -21),
-								new PlacementSettings().setRotation(Rotation.NONE).setMirror(Mirror.NONE).setChunk(null).setIgnoreEntities(false),
-								((World) world).rand);
-					}
-				}
-				new Object() {
-					private int ticks = 0;
-					private float waitTicks;
-					private IWorld world;
-
-					public void start(IWorld world, int waitTicks) {
-						this.waitTicks = waitTicks;
-						MinecraftForge.EVENT_BUS.register(this);
-						this.world = world;
-					}
-
-					@SubscribeEvent
-					public void tick(TickEvent.ServerTickEvent event) {
-						if (event.phase == TickEvent.Phase.END) {
-							this.ticks += 1;
-							if (this.ticks >= this.waitTicks)
-								run();
-						}
-					}
-
-					private void run() {
-						for (int index0 = 0; index0 < (int) (31 - world.getPlayers().size()); index0++) {
-							SpawnrandomentityProcedure.executeProcedure(Stream
-									.of(new AbstractMap.SimpleEntry<>("world", world), new AbstractMap.SimpleEntry<>("x", (Math.random() * 40 - 20)),
-											new AbstractMap.SimpleEntry<>("y", 150), new AbstractMap.SimpleEntry<>("z", (Math.random() * 40 - 20)))
-									.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
-						}
-						new Object() {
-							private int ticks = 0;
-							private float waitTicks;
-							private IWorld world;
-
-							public void start(IWorld world, int waitTicks) {
-								this.waitTicks = waitTicks;
-								MinecraftForge.EVENT_BUS.register(this);
-								this.world = world;
-							}
-
-							@SubscribeEvent
-							public void tick(TickEvent.ServerTickEvent event) {
-								if (event.phase == TickEvent.Phase.END) {
-									this.ticks += 1;
-									if (this.ticks >= this.waitTicks)
-										run();
-								}
-							}
-
-							private void run() {
-								{
-									List<Entity> _entfound = world.getEntitiesWithinAABB(Entity.class, new AxisAlignedBB(50 - (500 / 2d),
-											150 - (500 / 2d), 50 - (500 / 2d), 50 + (500 / 2d), 150 + (500 / 2d), 50 + (500 / 2d)), null).stream()
-											.sorted(new Object() {
-												Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-													return Comparator
-															.comparing((Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-												}
-											}.compareDistOf(50, 150, 50)).collect(Collectors.toList());
-									for (Entity entityiterator : _entfound) {
-										if (entityiterator instanceof LivingEntity)
-											((LivingEntity) entityiterator)
-													.addPotionEffect(new EffectInstance(Effects.SLOW_FALLING, (int) 400, (int) 1, (false), (false)));
-										if (entityiterator instanceof LivingEntity)
-											((LivingEntity) entityiterator).addPotionEffect(
-													new EffectInstance(SlaproyaleinPotionEffect.potion, (int) 999999, (int) 1, (false), (false)));
-										if (!(entityiterator instanceof PlayerEntity)) {
-											if (Math.random() < 0.5) {
-												if (Math.random() < 0.5) {
-													entityiterator.setCustomName(new StringTextComponent("stupid"));
-												} else {
-													entityiterator.setCustomName(new StringTextComponent("hevos hullu"));
-												}
-											} else {
-												if (Math.random() < 0.5) {
-													entityiterator.setCustomName(new StringTextComponent("voittaja"));
-												} else {
-													if (Math.random() < 0.5) {
-														entityiterator.setCustomName(new StringTextComponent("ultra pro"));
-													} else {
-														entityiterator.setCustomName(new StringTextComponent("noob"));
-													}
-												}
-											}
+				ModIlxMod.queueServerWork(1, () -> {
+					{
+						final Vec3 _center = new Vec3(50, 150, 50);
+						for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(500 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList()) {
+							if (entityiterator instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 400, 1, false, false));
+							if (entityiterator instanceof LivingEntity _entity && !_entity.level().isClientSide())
+								_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.SLAPROYALEIN, 999999, 1, false, false));
+							if (!(entityiterator instanceof Player)) {
+								if (Math.random() < 0.5) {
+									if (Math.random() < 0.5) {
+										entityiterator.setCustomName(Component.literal("stupid"));
+									} else {
+										entityiterator.setCustomName(Component.literal("hevos hullu"));
+									}
+								} else {
+									if (Math.random() < 0.5) {
+										entityiterator.setCustomName(Component.literal("voittaja"));
+									} else {
+										if (Math.random() < 0.5) {
+											entityiterator.setCustomName(Component.literal("ultra pro"));
+										} else {
+											entityiterator.setCustomName(Component.literal("noob"));
 										}
 									}
 								}
-								MinecraftForge.EVENT_BUS.unregister(this);
 							}
-						}.start(world, (int) 1);
-						ModIlxModVariables.WorldVariables.get(world).entititiesalive = 30;
-						ModIlxModVariables.WorldVariables.get(world).syncData(world);
-						MinecraftForge.EVENT_BUS.unregister(this);
-					}
-				}.start(world, (int) 20);
-				new Object() {
-					private int ticks = 0;
-					private float waitTicks;
-					private IWorld world;
-
-					public void start(IWorld world, int waitTicks) {
-						this.waitTicks = waitTicks;
-						MinecraftForge.EVENT_BUS.register(this);
-						this.world = world;
-					}
-
-					@SubscribeEvent
-					public void tick(TickEvent.ServerTickEvent event) {
-						if (event.phase == TickEvent.Phase.END) {
-							this.ticks += 1;
-							if (this.ticks >= this.waitTicks)
-								run();
 						}
 					}
-
-					private void run() {
-						if (entity.isAlive() && ModIlxModVariables.WorldVariables.get(world).entititiesalive <= 5) {
-							if (!(ModIlxModVariables.WorldVariables.get(world).entititiesalive <= 1)) {
-								for (int index1 = 0; index1 < (int) (ModIlxModVariables.WorldVariables.get(world).entititiesalive - 1); index1++) {
-									SpawnrandomentityProcedure.executeProcedure(Stream.of(new AbstractMap.SimpleEntry<>("world", world),
-											new AbstractMap.SimpleEntry<>("x", (Math.random() * 40 - 20)), new AbstractMap.SimpleEntry<>("y", 150),
-											new AbstractMap.SimpleEntry<>("z", (Math.random() * 40 - 20)))
-											.collect(HashMap::new, (_m, _e) -> _m.put(_e.getKey(), _e.getValue()), Map::putAll));
+				});
+				ModIlxModVariables.WorldVariables.get(world).entititiesalive = 30;
+				ModIlxModVariables.WorldVariables.get(world).markSyncDirty();
+			});
+			ModIlxMod.queueServerWork(500, () -> {
+				if (entity.isAlive() && ModIlxModVariables.WorldVariables.get(world).entititiesalive <= 5) {
+					if (!(ModIlxModVariables.WorldVariables.get(world).entititiesalive <= 1)) {
+						for (int _i1 = 0; _i1 < (int) (ModIlxModVariables.WorldVariables.get(world).entititiesalive - 1); _i1++) {
+							SpawnrandomentityProcedure.execute(world, Math.random() * 40 - 20, 150, Math.random() * 40 - 20);
+						}
+						ModIlxMod.queueServerWork(1, () -> {
+							{
+								final Vec3 _center = new Vec3(50, 150, 50);
+								for (Entity entityiterator : world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(500 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center)))
+										.toList()) {
+									if (!(entityiterator instanceof LivingEntity _livEnt20 && _livEnt20.hasEffect(ModIlxModMobEffects.SLAPROYALEIN))) {
+										if (entityiterator instanceof LivingEntity _entity && !_entity.level().isClientSide())
+											_entity.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 400, 1, false, false));
+										if (entityiterator instanceof LivingEntity _entity && !_entity.level().isClientSide())
+											_entity.addEffect(new MobEffectInstance(ModIlxModMobEffects.SLAPROYALEIN, 999999, 1, false, false));
+										if (!(entityiterator instanceof Player)) {
+											entityiterator.setCustomName(Component.literal("a"));
+										}
+									}
 								}
-								new Object() {
-									private int ticks = 0;
-									private float waitTicks;
-									private IWorld world;
-
-									public void start(IWorld world, int waitTicks) {
-										this.waitTicks = waitTicks;
-										MinecraftForge.EVENT_BUS.register(this);
-										this.world = world;
-									}
-
-									@SubscribeEvent
-									public void tick(TickEvent.ServerTickEvent event) {
-										if (event.phase == TickEvent.Phase.END) {
-											this.ticks += 1;
-											if (this.ticks >= this.waitTicks)
-												run();
-										}
-									}
-
-									private void run() {
-										{
-											List<Entity> _entfound = world
-													.getEntitiesWithinAABB(Entity.class, new AxisAlignedBB(50 - (500 / 2d), 150 - (500 / 2d),
-															50 - (500 / 2d), 50 + (500 / 2d), 150 + (500 / 2d), 50 + (500 / 2d)), null)
-													.stream().sorted(new Object() {
-														Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-															return Comparator.comparing(
-																	(Function<Entity, Double>) (_entcnd -> _entcnd.getDistanceSq(_x, _y, _z)));
-														}
-													}.compareDistOf(50, 150, 50)).collect(Collectors.toList());
-											for (Entity entityiterator : _entfound) {
-												if (!(new Object() {
-													boolean check(Entity _entity) {
-														if (_entity instanceof LivingEntity) {
-															Collection<EffectInstance> effects = ((LivingEntity) _entity).getActivePotionEffects();
-															for (EffectInstance effect : effects) {
-																if (effect.getPotion() == SlaproyaleinPotionEffect.potion)
-																	return true;
-															}
-														}
-														return false;
-													}
-												}.check(entityiterator))) {
-													if (entityiterator instanceof LivingEntity)
-														((LivingEntity) entityiterator).addPotionEffect(
-																new EffectInstance(Effects.SLOW_FALLING, (int) 400, (int) 1, (false), (false)));
-													if (entityiterator instanceof LivingEntity)
-														((LivingEntity) entityiterator).addPotionEffect(new EffectInstance(
-																SlaproyaleinPotionEffect.potion, (int) 999999, (int) 1, (false), (false)));
-													if (!(entityiterator instanceof PlayerEntity)) {
-														entityiterator.setCustomName(new StringTextComponent("a"));
-													}
-												}
-											}
-										}
-										MinecraftForge.EVENT_BUS.unregister(this);
-									}
-								}.start(world, (int) 1);
 							}
-						}
-						MinecraftForge.EVENT_BUS.unregister(this);
+						});
 					}
-				}.start(world, (int) 500);
-				MinecraftForge.EVENT_BUS.unregister(this);
-			}
-		}.start(world, (int) 40);
+				}
+			});
+		});
 	}
 }

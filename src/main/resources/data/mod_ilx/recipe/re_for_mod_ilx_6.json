@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "salama",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    " c ",
+    "ba "
+  ],
+  "key": {
+    "a": "mod_ilx:blagaimnumingot",
+    "b": "minecraft:blaze_powder",
+    "c": "mod_ilx:elektrikkiyr"
+  },
+  "result": {
+    "id": "mod_ilx:salama",
+    "count": 2
+  }
+}

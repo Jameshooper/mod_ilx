@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "mod_ilx:ancient_stuff",
+    "b": "mod_ilx:unobtainium",
+    "c": "mod_ilx:wandering_soul_item",
+    "d": "mod_ilx:clonerium",
+    "e": "mod_ilx:magicalium",
+    "f": "mod_ilx:vahai"
+  },
+  "result": {
+    "id": "mod_ilx:mobcloneritem",
+    "count": 1
+  }
+}

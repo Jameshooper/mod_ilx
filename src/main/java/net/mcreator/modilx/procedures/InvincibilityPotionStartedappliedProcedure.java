@@ -1,24 +1,15 @@
 package net.mcreator.modilx.procedures;
 
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.Entity;
-
-import net.mcreator.modilx.ModIlxMod;
-
-import java.util.Map;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
 
 public class InvincibilityPotionStartedappliedProcedure {
-
-	public static void executeProcedure(Map<String, Object> dependencies) {
-		if (dependencies.get("entity") == null) {
-			if (!dependencies.containsKey("entity"))
-				ModIlxMod.LOGGER.warn("Failed to load dependency entity for procedure InvincibilityPotionStartedapplied!");
+	public static void execute(Entity entity) {
+		if (entity == null)
 			return;
-		}
-		Entity entity = (Entity) dependencies.get("entity");
-		if (entity instanceof PlayerEntity) {
-			((PlayerEntity) entity).abilities.disableDamage = (true);
-			((PlayerEntity) entity).sendPlayerAbilities();
+		if (entity instanceof Player _player) {
+			_player.getAbilities().invulnerable = true;
+			_player.onUpdateAbilities();
 		}
 	}
 }

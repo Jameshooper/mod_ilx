@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "mod_ilx:megatnt"
+    },
+    "title": {
+      "translate": "advancements.mega_tn_toooh.title"
+    },
+    "description": {
+      "translate": "advancements.mega_tn_toooh.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mega_tn_toooh_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "mod_ilx:megatnt"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 3
+  },
+  "parent": "mod_ilx:fruitsan"
+}
